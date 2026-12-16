@@ -1,1 +1,22 @@
-.venv
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large model weights (>25 MB GitHub limit)
+models/indobert/*.safetensors
+models/indobert/*.bin
+models/indobert/*.pt

@@ -1,0 +1,711 @@
+﻿review_id,content,score,sentiment,predicted,correct,error_category
+62239f08-1e9e-42ef-8e5b-160c964c41c1,"saya menggunakan Dana cicil uang terpotong tapi TIDAK Ada aktivitas transaksi. Dana semakin lama semakin kurang ajar serius,",1,netral,negatif,False,"negasi,aspek_ganda"
+0bcd9bc2-f883-4d9c-88f2-2cb24a13fd72,no komen lagi limit dana instan di bekukan,1,negatif,positif,False,ambiguitas_umum
+8e54524f-b8e2-4235-8f72-c3b8edf0b42d,tidak aman uang terpotong langsung tanpa sepengetahuan saya padahal ada pin nya oleh google Play baru tidak di kembalikan dana saya pokoknya ini aplikasi dana tidak aman,1,positif,netral,False,"negasi,aspek_ganda"
+fb99ca25-f665-4eb9-9c0f-d3c87de871c4,kenapa dacil suda di lunasi sebelum jatih Tempo tapi status telat bayar,4,positif,negatif,False,aspek_ganda
+76b60105-a9f5-42dc-8f61-afb2de0f0232,kenpa sih buat transaksi susah bngt ini lagi butuh beli pulsa listrik gabisa sebel bngt,1,negatif,netral,False,ambiguitas_umum
+53a7447e-5611-43f2-bc46-623623fc3e98,makin mantap aja,5,netral,positif,False,ambiguitas_umum
+4229a42f-c9ae-4703-bea1-f671f4944ea9,tidak memuaskan karena kendala mulu,3,positif,netral,False,negasi
+cdbdf4fb-68fe-43e0-bdf6-76d50e97a787,aplikasi dana tidak bagus layanan sekarng tidak seperti dulu,1,positif,netral,False,negasi
+e0fd699f-cb44-47e8-b723-79689d9f9183,"sekarang tiap hari kalo ada transfer masuk kena potongan 500perek, jadi males pake dana mending pake rekening bank aja narik uang gampang ada kartu ATM juga, pake dana tarik uang y susah",1,netral,negatif,False,ambiguitas_umum
+1ecbb70a-0f9a-478d-a121-4b9b075a5993,"Tb' ada transaksi pembelian app, pdhl sama sekali tidak ada pembelian app. tolong segera BS SGR di bantu.",1,netral,positif,False,negasi
+c9a13686-a25b-409c-a40f-6b97fcabff31,kebanyakan kendala perbaiki asi,1,negatif,positif,False,ambiguitas_umum
+47266db8-be1f-4838-8f5d-9b0fac809b3d,sering kehilangan uang di apk ini,4,positif,negatif,False,ambiguitas_umum
+44c93ac1-85f3-4bc3-ae37-f6ddc17a0dae,bagus banget bsisa transaki tanap ribet,5,netral,positif,False,ambiguitas_umum
+b150408c-05f3-4e89-b8bc-606e0533cf6a,"cepat,mudah dan g ribet harus keluar rumah",5,positif,netral,False,ambiguitas_umum
+c1c2ac0f-0b4d-43d8-b50e-d9616b5d4637,"heran gw, duit gua ke sedot teruss ah ke tf google dll, gampang bgt terkait ke pembelian berlangganan apk dana ini 🙍‍♂️",2,negatif,positif,False,ambiguitas_umum
+ec3cb9f8-5d1a-4dc0-9091-29a268b2d572,saya ngisi saldo 100 uda masuk tiba tiba ilang gatau kemana chat diana ga direspon riwayat transaksi gada sama sekali kaya baru pertama download dana,1,negatif,netral,False,negasi
+56217e2a-92ed-4d0f-b94a-57f2629382c7,banyak kendala apk dana ini,5,positif,negatif,False,ambiguitas_umum
+f9f6f3d5-b3ae-43e3-b06c-be88f066ada1,"Saya sangat kecewa dengan DANA, saya telah melakukan transfer dari dana ke rekening bank, transaksi sudah berhasil dan saldo sudah terpotong namun belum ada saldo masuk ke rekening bank-nya, dan tidak menemukan jawaban dari kejadian ini padahal saya sudah bertanya pada Diana dan jawabannya hanya berputar-putar, tidak ada titik terangnya, mohon untuk DANA bisa ditingkatkan lagi agar tidak ada kejadian seperti ini lagi!",1,netral,negatif,False,"negasi,aspek_ganda"
+1dae1787-ec8c-4383-a155-a869b8a09d6e,aplikasi tidak bagus keseringan eror dan menelen saldo tanpa persetujuan dari saya,1,netral,negatif,False,negasi
+97768f07-fbd8-4b1f-9f72-dbf189dd9be6,apakah dana gangguan udah kepotong saldo ga masuk,3,netral,negatif,False,negasi
+bec4e1ee-8611-4fcd-8b47-f762c255e039,Respect nya dana cicil,3,netral,positif,False,ambiguitas_umum
+6aa9a769-d49c-42ae-a5ce-35014fc7dbe9,"keamanan kurang prvat, dan dana cicilan bikin resah",2,negatif,positif,False,ambiguitas_umum
+0589da4f-4fee-474b-8c5f-8d62f0dde6a7,"ini lama sekali proses pemulihan limit dananya, saya sudah chat semua layanan pelanggan tapi tidak ada sama Skali jalan keluarnya, semua tagihan sudah saya lunasi sejak lama sekali, saya itu pengguna aktif didana transaksi sudah berjuta2. tolonglah",1,netral,negatif,False,"negasi,aspek_ganda"
+67ec3372-00fd-4417-8aef-a64f865ccc0b,kenapa ada fitur nyicil sih? aku biasanya bayar langsung ini fitur kesannya maksa bgt buat kita harus nyicil . mohon lah fitur nyicil jangan di selipin pas kita mau transaksi . kasih opsi sndiri di menu utama .jangan pas kita mau transaksi .,2,negatif,netral,False,negasi
+1783b63e-1a5c-4818-82cb-e9fad58a1134,Aku kasih bintang 1 karena Sekarang dana makin ngeleg padahal jaringan ku bagus kuota internetnya pun msih ada..tapi saat lihat riwayat transaksi lama kali munculnya jadi makin gk suka,1,positif,netral,False,"negasi,aspek_ganda"
+b91d30dd-dd75-4778-8cb7-38ffa1a8618a,"aplikasi aneh kasih fitur dana cicil ,cuma sekali pakai selanjutnya tidak bisa lagi ,katanya harus melengkapi data padahal sudah lengkap,kalo ga niat kasih sekalian ga usah kasih fitur dana cicil",1,negatif,netral,False,"negasi,aspek_ganda"
+003199ea-f94e-4cf0-8123-c0d09831ecd4,makin kesini banyak kendala,5,positif,negatif,False,ambiguitas_umum
+989131c4-cc46-4143-9f2f-4e34c2660505,bagus banyak bug,5,netral,positif,False,ambiguitas_umum
+1dc16e2f-4dc1-47c5-a4ab-245882d01471,"SANGATT TIDAK BAIK,, PADA SAAT MAU TRANSAKSI NOTIFNYA MUNCUL, yah banyak orang lagi bertransaksi, coba lagi dalam beberapa menit..👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎",1,negatif,netral,False,negasi
+68ab96d9-4c37-4c4e-bf5a-761d839842b3,"tadinya sayaa kasih bintang 5. tapi sekarang saya kasih bintang 3. sebentar Dana sangat terpercaya. saya sdh lama menggunakan Dana, hanya saja beberapa bulan terakhir Dana cicil sayay gak bisa lalgi digunakan. padahal limit bertambah. Selalu gagal ketika digunakan untuk pembayaran. sebelumnyaa saya sudah pakai dana cicil 1x dengan limit langsung 500rb. 4x bayar (bukan 4 bulan yaa) tapi setiap tgl 13 dan 27. agak berat sih sebenernya, sempat komplain malah sekarang dana cicil ku dibekukan. paraah",3,negatif,netral,False,"negasi,aspek_ganda"
+83f2b9fa-b5e7-4c5f-91c2-db428e4c23a0,cukup bagus saya puas dengan layanannya,5,positif,netral,False,ambiguitas_umum
+592a4121-722a-405e-95b9-84e79a9baafd,"Lelet, pindah gopay aja",1,netral,negatif,False,ambiguitas_umum
+645aae55-653e-44c0-b9cd-e0d2f72d1718,pertamanya senang bgt karna sangat membantu..tapi kenapa akhir2 ini sering kena pembatasan...dan tdk tahu karna apa.Kalau mmg ada aturan2 pembatasan ..tolong diperjelas dgn bahasa awam ..agar kita bisa menghindari nya,2,positif,netral,False,"negasi,aspek_ganda"
+a800d15c-fd3a-42cc-99a5-30da00a0c0a9,makin kesini bukannya makin bagus malah makin gak beres! Transaksi selalu gagal padahal saldo udh kepotong!,1,netral,negatif,False,"negasi,aspek_ganda"
+8106bafe-d779-429b-a1e7-88edae5b29a7,mau buka dana bisnis stuk ga kelar kelar,3,netral,negatif,False,negasi
+3221c176-ebcc-45f2-9885-274791f97ed7,tlng di bantu dana saya ga bisa di upgred,4,negatif,positif,False,"negasi,sarkasme_atau_mismatch"
+8334955f-db9b-4e46-a338-468a1a72e7ce,aplikasi gampang gangguan,1,negatif,positif,False,ambiguitas_umum
+03b89098-7175-4a39-b729-87e2f7c4a1c2,ini kenapa ya dana kok no internet padahal kuota masih bisa buat internetan mohon perbaikannya,5,positif,netral,False,aspek_ganda
+bc73dcbc-c7bb-444c-adb8-8b13c5e0f447,"saya buat akun sudah lama,,dan saya aktif kan dana cicil di kasih limit cma 50rb,,ok gpp dan saya pakai 3x pinjam dan sdh lunas tepat wktu,,limit tetep gk berubah ttp 50rb,,kecewa saya sbgai pengguna lama,,sdgkan itu fitur dana instan saya ttp gk tersedia walaupun transaksi saya sdh bnyak,,dengan terpaksa saya tarik dana saya semua y,,saya pindah kan ke rekening lain y,, dan saya uninstal apk ini,,mengecewakan buat nasabah lama yg kayak saya",1,negatif,netral,False,negasi
+585ad60d-fc66-4bc3-bc8b-6217aca8f29d,perbaiki lagi bos,3,netral,positif,False,ambiguitas_umum
+5784ebbf-9753-4f9c-89c5-84d160ba3fa1,tapi duit saya hilang,5,positif,negatif,False,aspek_ganda
+8c0a554e-47c8-4bc9-9400-6e0cf799b1bd,aplikasi bisnis tidak bisah dibuka padahal ada dana yang mau saya tarik. tolong Bagnya diperbaiki.,1,negatif,netral,False,"negasi,aspek_ganda"
+b805f998-ea2d-4e5d-8663-cf860efb4a8e,"sumpah ini aplikasi sudah mulai curang, sudah mulai bermasalah.. ak mau tf dan lagi perlu cepat.. malah yg jawab BOT.. dan i i uang ngk bisa di TF.. tolong diperbaiki buff²..",1,positif,netral,False,ambiguitas_umum
+a29a39b9-7b76-4275-bca4-9e6d93c451bb,suka loading lama mungkin karena jaringan,5,netral,positif,False,ambiguitas_umum
+04feb6b3-3013-469b-9f8c-a20baffe997a,ada gangguan kah dana.? pembayaran lewat qris. saldo sdh kepotong tapi di penjual belum masuk dana nya.,4,positif,negatif,False,"negasi,aspek_ganda"
+af07d0e0-842c-4334-a7ee-31238503f653,"kenapa dari pagi hingga sekarang saya mau mencairkan kacang1500 dalam mini game senilai Rp.3000,- kok belum tersedia terus ya???",1,negatif,netral,False,negasi
+d9ea7373-bb34-499a-b1ac-20ec322eaa7c,ini kenapa setiap mau login pake kuota udah pake wifi juga udah tapi kena kendala jaringan terus tapi ke akun dana lain bisa seolah nuduh bukan kita pemilik akun tersebut terus di persulit udah ambil pusing lusa ini gua bawa ke jalur hukum atas penyalah gunaan wewenang seenaknya menyulitkan pemilik akun DANA,1,negatif,netral,False,"negasi,aspek_ganda"
+c55dc28c-2526-4479-b2f4-2ab90c2e64b4,aplikasi dana jelek bngt sya tidak meminjam dana cicil knpa sya jadi meminjam sya tidak mau tanggung jawab membayar nya sya sudah berkali² membayar nya trs tpi ttp kaya gitu lagi padahal sya tidak meminjam nya jngn tagih sya karna sya tidak mau membayar nya,1,negatif,netral,False,"negasi,aspek_ganda"
+04795a77-18b0-4eea-9e65-c980fe64972a,dana sekarang sering gangguan kacau,3,netral,negatif,False,ambiguitas_umum
+8ac9b000-e5f5-4cea-b8da-a7f1de76f009,3 bulan dana cicil saya di bekukan. tidak ada informasi apapun tentang dana cicil saya. padahal semua tagihan sudah saya bayar semua.,5,netral,negatif,False,"negasi,aspek_ganda"
+93d4cc6b-b1fc-41a3-a2ff-0b923e98516c,kenapa dana gw berhenti gk bisa login,4,positif,negatif,False,negasi
+bb1904b6-c2ca-43aa-b631-2dc0f084f2ba,dana skrg sudah tidak aman baru kemarin saya kehilangan salah sebesar 360000..dan saya meminta bantuan respon nya tidak bgtu cepat dn sampai skrg pokoknya kecewa saya pakai aplikasi dana,1,positif,netral,False,negasi
+7d58c004-c69c-4e69-b47c-e021cf1ffeab,"maf sebelumnya untuk dana cicil yg telah saya ambil dan akhirnya dah bisa dikembalikan mohon maf sebenarnya, untuk akun dan perangkat saya di Apk dana ini sya minta sukur karna ini bisa membantu dalam kesusahan.",5,positif,negatif,False,ambiguitas_umum
+24f0e4a2-b8c3-4e6d-acce-cd631436b140,"aplikasi rudet,ini mau dipake bayar qris saldo berkurang pembayaran belum diproses,buka riwayat tidak bisa,mau chat cs gak bisa,bug nya super banget mana gue gak bawa cash",1,negatif,netral,False,negasi
+aafe4cb4-c79f-4ef3-8c41-cbbd4597cff0,tolong saya butuh buat premium aplikasi jangan di persulit,5,positif,negatif,False,negasi
+2d13c8fd-af3f-495e-ac7e-f575b830a4f7,"percuma pakai dana padahal pengguna lama banget, transaksi puluhan juta, dana instan aja gada limite pdahal transaksi banyak",3,netral,negatif,False,aspek_ganda
+20e35ffd-ed1a-4dfb-a24d-68e08359eecb,"Habis di update versinya,, untuk pembelian token listrik kenapa nama jadi titik titik pdhl sebelomnya ada nama tiap kita ketik no IPEL nya. Jangan diubah donk jadi titik titik",4,positif,negatif,False,negasi
+5d921e24-ca07-4448-8fc7-4e1e928d5cb2,"ada yg sama gak sih ? sudah tf dari dana ke rekening bank , saldo sudah kepotong tpi diaktivasinya masih tulisan proses , sudah ditunggu 1×24 jam tpi sama . setelah itu ada notifikasi transaksi gangguan disuruh menghubungi pihak diana digital asistent. disuruh nunggu 3×24 jam . tpi tdk ada kejelasan , sudah menghubungi lewat email dan dm ig nya juga tdk ada kejelasan ? apakah sekarang sebobrok inikah apk dana ?",1,negatif,netral,False,negasi
+74769833-a903-4ce4-ae7a-5d88efcc3a5d,kenapa fitur dana cicil dan aktivitas tidak dbuka ?? sudah beberapa hari ini sebelum nya normal dan lancar,5,positif,netral,False,negasi
+de471b1f-5ae1-4d72-9c17-28f809a39c5e,apk koncet. banyak bag nya mau ngisi token listrik aja eror,1,netral,negatif,False,ambiguitas_umum
+6314d09d-f36a-476c-84ad-0eb300107f92,Dana cicil saya tidak dapat di gunakan lagi padahal saya sudah membayar tagihan trus limit saya juga ada tapi tidak bisa di pakai sama sekali,1,negatif,netral,False,"negasi,aspek_ganda"
+ad38e0c5-1cb9-4c1f-a7ec-b4b5025d6daa,akun dana ku kok rada ngelag,3,netral,negatif,False,ambiguitas_umum
+120b6208-d45a-4e37-bb32-c6437305d531,hilang fiturnya dan emas gk bisa di buka mohon di perbaiki,3,netral,negatif,False,negasi
+079f42fb-a4e3-448b-aaaa-fdc51b53f67d,kenapa mau faceid malah gelap sih,3,netral,negatif,False,ambiguitas_umum
+fbb1298d-a890-4987-8794-c15d5c4aaa29,"sekarang engk bisa, install beh",2,negatif,positif,False,ambiguitas_umum
+65d92000-94b3-4243-aed7-d20d5139c7c4,betulin dong dana cicil sya... limit kok di bekukan pdhal GK ada tunggakan,4,positif,netral,False,negasi
+644701f7-4308-41d7-830d-8ca90dc7ad68,sering ganguan,5,positif,negatif,False,ambiguitas_umum
+b8da232f-d1eb-4f56-824a-ff05b4823079,"apk bagus cuma kadang kalo kirim ke bank lemotnya minta ampun, tapi lainnya udah bagus sih",5,positif,netral,False,aspek_ganda
+fb21d3e5-2900-486f-b231-4fb9a68e3440,kok saldo ku ke sedot sendiri,3,netral,negatif,False,ambiguitas_umum
+d13887fd-8d3c-4c9a-b40d-da533711ec94,ah tlat bayar tagihan 3 hari aja dana cicil udah di bekukan,4,netral,negatif,False,ambiguitas_umum
+82e8cae4-c0a6-402e-b163-e8c755340b04,kok Dana saya di buka gk bisa kenapa ya. klo mau di buka apliksi Dana ya balik lgi. itu knpa y. tolong di cek donk... makasih.... apa karena hp ya....,5,positif,netral,False,negasi
+a188a43c-c766-44f6-9e5b-e0ef581f0ec7,kenapa nggak bisa pakai limit yah,5,positif,negatif,False,negasi
+c3ca82c0-ce08-4493-bcb1-c2e653af964e,mantap biasa di percaya,5,netral,positif,False,ambiguitas_umum
+1c985bfd-7895-4ad7-ab4a-b25adc7b8bf9,tidak bisa beli pulsa listrik dan liat riwayat transaksi. padahal udah di update dan hapus instal berkali kali,1,negatif,netral,False,"negasi,aspek_ganda"
+daa350bc-8a08-4358-9c5f-2f64709d14c0,app problematik.,1,negatif,positif,False,ambiguitas_umum
+36f69bdd-d3a7-4f7e-9d35-633d9b098bef,mau pemindahan akun dana aja di persulit,1,netral,negatif,False,ambiguitas_umum
+fc9e7363-ff45-45ae-b2a2-defc6468219e,"tolong jangan keseringan maintenance, soalnya pas lagi belanja mau bayar pake dana jadi susah, mending kalo maintenance kasih deskripsi waktu maintenance nya biar penggunaan tau kapan harus ga pake dana",3,negatif,netral,False,negasi
+afc84bce-0d92-407c-a38e-621f9ae78832,"apk DANA emang luar biasa, Poko nya terima kasi ada nya apk ini saya dengan sangat mudah untuk bertransaksi,,,, semangat terus dan tolong di pertahan kan lagi jangan sampai kendor",5,netral,positif,False,negasi
+2494d67e-a288-4205-bd75-b5aa4e1b8568,"akun dana cicil di bekukan , bagaimana aktif kan lagi , semua sudah lunas ,",5,positif,negatif,False,ambiguitas_umum
+ee4a5681-9bf4-4edb-8c39-77e01cb1d441,"apk ini sudah tak jberguna, pake bekukan dana cicil segala.",1,negatif,netral,False,ambiguitas_umum
+cc222556-64c9-40f1-9e78-30331fd29276,makin kesini makin tolol aplikasi gak berguna setiap pembayaran lewat qris selalu ada kendala,1,positif,negatif,False,negasi
+0c5ca89a-041f-4649-a23e-6c5560559f5c,"aplikasi ini tidak aman, saya baru saja top up 1.500.00 awalnya aman aman, saat saya pulang dari kerja uang saya kepotong 500rb, saat saya cek di bagian riwayat ada bekas top up saham. saya tidak pernah melakukan hal tersebut dan saat saya ingin refund tidak bisa, saya sarankan pakai gopay/ovo/seabank lebih aman dari pada aplikasi ini",1,positif,netral,False,negasi
+00712bfd-33f4-4a4b-9ab6-2c7036bbabcd,"najis pake ini apk lg ,,mending pake gopay",1,negatif,netral,False,ambiguitas_umum
+4f6481a8-3660-40bb-a7b7-4e7cb18d74ac,"dana cicil limit tersedia tapi bila digunakan tidak bisa,kalo macam itu ngak usah kasih limit kan lgi bgus",1,negatif,netral,False,"negasi,aspek_ganda"
+b71ab1fd-462d-484c-a5ba-c60ec7e1d83a,"kenapa dana instan saya tidak bisa diajukan lagi ? padahal saya sering buat transaksi Lo , tolong di perbaiki",5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+3b547915-de6b-4fbc-97e5-92eda1229d54,Akun saya di sadap mlh minta update terbaru padahal sering update,4,positif,negatif,False,aspek_ganda
+2adffb81-e5c6-44bd-a27e-a90438013d58,"sangat bermanfaat dari pada gopayy, saldoku hilang gitu aja di gopayy",5,netral,positif,False,ambiguitas_umum
+825ad203-12bd-4308-bc06-20f799bd7d3b,jam berapa selesai ganguan,5,positif,negatif,False,ambiguitas_umum
+bbf17393-7fe3-4e1c-a61d-bed4777a632c,"tidak rekomen,,soalnya kebanyakan gangguan,mending pake dompet lain saja",1,netral,negatif,False,negasi
+80be579c-9d7b-4a80-97d6-0389202a8116,jika pembayaran itu menggunakan sandi atau sidik jari,3,netral,positif,False,ambiguitas_umum
+aa2351d8-7e2e-4410-927e-333b747471b3,aplikasi ini sering amat gangguan lah saldo kepotong tpi gak masuk cek aktivitas muter aj komplen ke diana gak masuk2 giliran masuk diananya gak nyambung ah susah komplen saldo kemana ini saldo kepotong tpi gak masuk trs aja kyagini,1,netral,negatif,False,negasi
+51293dc9-2df3-4fa4-8518-b161f56580d6,kalau bisa mau ngirim uang jangan pakai OTP,5,positif,negatif,False,negasi
+9f408a75-a209-401d-8af7-8ea6917f84f1,dana gangguan nya bikin saya emosi..kapok saya pake dana klw kaya gini,2,negatif,netral,False,ambiguitas_umum
+f1d7f19d-6229-4ad3-92f6-aacb021b9537,kenapa dana error terus. pembayaran sukses saldo udah di ambil uang nya ke no tujuan gak sampai,1,netral,negatif,False,negasi
+e9f249b2-ffbd-4021-b2ee-cebc15f28ec0,pindah dari dana gak bner pelayanan nya masa dana instan pilih pilihan pelanggan.. ganti ke ewalet lain yg punya keadilan.,1,negatif,netral,False,negasi
+f0c50df7-83d8-4691-bb60-2baacf33ee79,"izin, baru buat akun baru, udh premium juga tapi kenapa nama akun nya ga ada ya, wktu mau isi saldo?",4,netral,negatif,False,"negasi,aspek_ganda"
+a6c2adae-25d2-4f50-847a-1c474d6fb991,meujeuh euy,3,netral,positif,False,ambiguitas_umum
+47867abb-5667-4bef-8e75-f35b6e94a712,ini dana knapa lgi ko aku bayar qris GK masuk saldo nya ..tolong dong di bnerin,5,positif,negatif,False,negasi
+9f5a2058-1817-4c63-aea9-8f7c9f29b0c8,"1 minggu dana tidak dapat digunakan, hubungi CS tetap tidak membantu.",1,positif,netral,False,negasi
+47db19b0-3bfd-4299-9a3a-76c0080b2d26,"ini dana knpa ya, sinyal ada, tpi ga bisa', loading terus",2,negatif,netral,False,negasi
+a7c2f241-4423-4bf1-81dd-99e6e03e9217,mantap memang dana error uang jadi hilang,1,netral,positif,False,ambiguitas_umum
+29faa2c4-27d8-4b10-98a0-ee47248a8846,"langganan tanpa pengetahuan sering terjadi, ini sangat merugikan bagi pengguna",1,negatif,positif,False,ambiguitas_umum
+c936a870-dbe2-4c5e-baa7-3f6b6a7cbe62,"⭐ 1 BINTANG Saya kecewa karena saldo DANA saya terpotong otomatis Rp83.250 untuk transaksi Google–CapCut tanpa persetujuan saya. Mohon pihak DANA segera memeriksa transaksi ini, memberikan penjelasan, dan membantu proses pengembalian dana saya. Saya berharap ada solusi nyata dari tim DANA. Terima kasih.",1,positif,netral,False,ambiguitas_umum
+ccfaad46-7796-4d2d-a19e-6a40aa215673,gangguan ga bisa beli kuota,1,negatif,netral,False,negasi
+f708c77b-e004-40c5-84a4-8add59ffaa28,akhir2 ini dana banyak ganguan slau sistim elor,5,positif,negatif,False,ambiguitas_umum
+ce58920d-e33c-498c-83c9-9af8a3ed0825,"dikit2 gangguan, pas bayar belanjaan pakai qris saldo udah ke potong, tapi ga masuk ke pembayaran nya aneh.saldonya ga balik lagi malu maluin aja lu",2,netral,negatif,False,"negasi,aspek_ganda"
+e54527c9-9fd6-4d58-979c-17d0ef4cc25e,dompet digital mempermudah kita transaksi dimana saja,5,netral,positif,False,ambiguitas_umum
+9d94f141-5d40-422a-beb5-7460e85af0a0,dana instant belum bisa dipakai ...udah setahun transaksi terus tiap hari kok tetep belom bisa dipakai... apa nunggu sampai tua baru bisa...,5,positif,netral,False,negasi
+56cb9ae1-05dc-4ff3-a1df-fc1ff1648e5f,APLIKASI GA JELAS! DANA CICIL GUA SELALU DI TOLAK TRS!!!,5,positif,negatif,False,negasi
+09799e0f-7ba9-4c19-b782-6584ca8583b3,"saya tidak bisa beli lagi token listrik lewat apk dana ,knp y",5,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+c22fa36e-6ded-47af-91ce-ecfc7ba7cb4c,"tolong dong admin dana, ini kenapa saya gak bisa buka aktivitas, padahal saya udah ngikutin cara cara yang sudah di kasih tau, padahal jaringan saya selalu bagus",1,netral,positif,False,"negasi,aspek_ganda"
+42a07b26-0a41-4eeb-887e-367f20018d2c,"jangan pernah nyimpen duit di dana,gmpang ilang nyaa,terus lapor"" kesana kesini,jawaban nya cuma itu"" ajaa ,lebih baik nyimpen di ovo atau gopay ajaa ,dari pada dana",1,negatif,netral,False,"negasi,aspek_ganda"
+a952ba3c-0113-4e2f-a836-c008875f8988,gangguan terus saya melakukan transaksi saldo Sdh kepotong cuma blm masuk gimana ini,3,netral,negatif,False,aspek_ganda
+b52d5169-a698-4f7b-977e-1890e7356ae2,"sangat kecewa akhir akhir ini setiap buka dana check aktifitas, mau beli token, mau buka yang lain... KOSONG, tidak bisa di tampilkan. apalagi yang bagian dana cicil. bagaimana mau bayar dana cicil jika setiap di klik tidak terbuka. hanya kosong/ loading. sudah di instal ulang, sudah matikan HP. tetap sama.",3,negatif,netral,False,negasi
+4585ddd0-780c-4687-aedf-cf00f055d3da,banyak gangguanya,5,positif,negatif,False,ambiguitas_umum
+855ab050-e4bc-494e-9b70-cb0f774dba36,kenapa aplikasih dana semakin kesini semakin lemot ya. tolong dong diperbaiki. mau cek tagihan aja gak muncul' lemot banget. udah di update berapa kali tapi masih lemot aja. apa disengaja atau gimana sih.,1,netral,negatif,False,"negasi,aspek_ganda"
+7c7c26e8-7192-4290-bc4f-5e0b5fc2799e,"fitur dana tiba tiba hilang, bahkan untuk membayar tagihan dana cicil pun tidak bisa",1,negatif,netral,False,negasi
+8a0919d5-b119-464c-84a4-64da394b55f2,ok kali bah,5,positif,negatif,False,ambiguitas_umum
+0170ae8b-5e0f-4caf-b5b8-b420190f93d8,bagus tapi uang gak bagus kosong,5,netral,positif,False,"negasi,aspek_ganda"
+67c5ff78-01cb-45b7-993f-1f8cad541e91,"terlalu sering gangguan perasaan akun dana sekarang ini, update bukan tambah bener tapi tambah sering bug. pakai QRIS saldo sudah berkurang tapi di penerima tidak ada, cek aktivas gak bisa keterangan layanan ini lg disiapin biar kamu makin nyaman. kan konyol",1,negatif,netral,False,"negasi,aspek_ganda"
+71354dca-0ad8-44c1-bbda-dcf94b61fc8a,dana gangguan trus ... aplikasi Laen gak prnah gangguan dana hampir stiap Minggu gangguan aja...h,1,netral,negatif,False,negasi
+3be0f15f-a89a-484f-8012-6eeadc7e7786,"apa lagi lah dana, banyak eror nyaa, QR udah gak bisa padahal udah di kirim sukses dana berkurang tapi ngak masuk tujuan apa lah,klo emng gak bisa jngan lah di telan dulu dana nya, tolak minimal klo ganguan, makin ksini makin kaya tarik",1,negatif,netral,False,"negasi,aspek_ganda"
+1b671b59-a4e3-4b95-a559-7ce9b36d740e,gimana sih kak saya udah bayar tagihannya sampai saya lebihin juga kenapa masih ada tagihan juga,1,negatif,netral,False,ambiguitas_umum
+7f7b26cc-3a58-46f3-a54e-3f7a13b99677,akun dana sulitnya doloe,5,positif,negatif,False,ambiguitas_umum
+f4486575-914c-416c-b746-96a9b62c3c71,"di jam tertentu tiap hari... ingat tiap hari pasti gangguan..... sangat perlu meng uninstall aplikasi ini berganti dng aplikasi yg lain.. ovo ,gopay, sea bank yg lebih baik.. jujur aplikasi ini sangat buruk..",1,negatif,netral,False,ambiguitas_umum
+379a1ca5-54f2-4d43-959e-2b5aca882986,Makin update makin ga ribet pindah personal sama bisnis. lanjutkan,5,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+ae5a651c-a6c4-44ee-9eff-17be6180a5c3,Dana ga jelas masalah terus sama riwayat transaksi nya ga bisa di bukaa gimana mau kasih bukti transferan nya,1,negatif,netral,False,negasi
+0f3f3e6c-23fa-4c57-9178-2c975d9c59bc,"Bagus, aku pake dah lama",5,netral,positif,False,ambiguitas_umum
+1b3e3525-f8e0-4acc-929b-29c0c8ac5158,aplikasi ini sedang bermasalah,5,positif,negatif,False,ambiguitas_umum
+f2c2cd5c-2592-441f-96d9-83d8eeacc105,apk nggak bisa di percaya masak saldo gua hilang anjir gua top up tgl 10 November 2026 dan pd tgl 11 November 2026 saldonya masih ada dan nggak ada transaksi apapun tiba² saldonya hilang lebih baik jangan download atau kalian akan ngerasain hal yg sama seperti gua,1,positif,negatif,False,negasi
+59879fb5-097b-4243-afba-29ee39e2dd0b,kenapa tdk bisa di install,5,positif,negatif,False,negasi
+f1076f06-9844-4135-b0a5-84e938ad4fe5,"tadi aku ngisi robux di dana 20k terus dana aku berkurang tapi robux nya gak ada masuk masuk hampir 7 jam terus ada pemberitahuan ""pembayaran tidak dapat dilakukan"" terus jika tidak dapat dilakukan kenapa dana aku berkurang aku gak mau tahu pokonya tanggung jawab",1,netral,negatif,False,"negasi,aspek_ganda"
+fa447868-dfd6-4e96-9159-08aa1bdd21d6,kenapa setiap login akun dana selalu mental ..keluar sendiri,5,positif,negatif,False,ambiguitas_umum
+02f5266d-d4cd-4428-ab23-128e606331b3,nama pasosbnya sering ganti sendiri,3,netral,negatif,False,ambiguitas_umum
+a3d523b0-fc16-4b94-b5f4-0a4e52460e08,luara biasa sangat membantu,5,netral,positif,False,ambiguitas_umum
+22fc3664-dbca-4ef8-ada7-47a73c39201b,Terlalu sering terjadi kendala diaplikasinya jadi labih di teliti lagi,3,netral,negatif,False,ambiguitas_umum
+d7fad998-7cac-4f09-a4de-c73ccf149c17,amburadul,1,negatif,positif,False,ambiguitas_umum
+a2f7dd60-7b3d-4f38-82ed-72884a3b5e66,Saldo TDK BS digunakan sudah pengaduan berkali-kali. terima uang bisa tp buat pembayarannya TDK bis,1,negatif,netral,False,negasi
+5e680573-1278-4901-ae05-9d8b6a331366,"DANA instan udh lunas sblm waktunya knp mau pake lg GK bisa, dana makin gk jelas",5,positif,negatif,False,negasi
+45206622-fc8e-4532-9d9d-421ccf4bcffd,KENAPASIH BANYAK SEKALI KENDALA KENDALA NYA PADA SAAT TRANSAKSI,1,negatif,positif,False,ambiguitas_umum
+c1b4e13a-67e4-4f45-a057-16258985dfb4,sekarang sering gangguan ngga kayak dulu ribeet,3,netral,negatif,False,ambiguitas_umum
+2356d75b-d00b-4e5c-9c17-23b684b5aabb,kurang kurangin kendalanya,3,netral,negatif,False,ambiguitas_umum
+096d0f1e-573c-4d80-a317-913d25b14604,ga ada cara buka pembekuan paylater ? padahal sudah transaksi trus di dana sampai pernah limit,5,netral,negatif,False,"negasi,aspek_ganda"
+6b01322f-c4f9-4b6b-bce1-368555bf8ea6,aplikasi aneh sudah 3 bulan gak ada centang biru aktivasi dana cicil,2,netral,negatif,False,negasi
+00e0c603-9f3e-4df9-977c-eae0d2176446,ni apk gajelas bangat buat yg sering transaksi berulang ulang dalam sehari jangan pake apk ini karna kalo sudah berulang kali transaksi sistem akan mendeteksi ke hal yg ane dan ga mau membayar tagihan walaupun saldo lu banyak padahal lagi buru¹ sistem bikin ribet🥱 (bikin Susa orang),5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+e20aec2c-f953-4519-b6bf-f4a718fbac6f,dana instan nyah tidak aktif2,5,positif,negatif,False,negasi
+d3ef1c17-079e-45cd-a99b-9a468b51ee03,tidak bisa meinditifikasi Wajah saya,1,negatif,netral,False,negasi
+32038052-0923-4a15-8ee8-9fa7487acee8,dana saya di bekukan masih ada saldo ny kok gak ada pengembalian saldo,1,netral,negatif,False,negasi
+1b9b1088-f117-47c9-82b3-1a175a2c08c1,nda bisa beli pulsa listrik,2,negatif,positif,False,ambiguitas_umum
+688a75a2-b78d-445c-bb61-4b0dd30cebd8,dari jam 1 sampai jam 2 katanya banyak yg bertransaksi mohon menunggu masih juga belum bisa,1,negatif,netral,False,negasi
+e2c38d1d-2b8a-48a2-8454-e77107f850e2,SDH tdknyaman transaksi SDH 2 hari TDK diproses pertanyaan saya kerja nya PD ngpain ada keluhan ditk lngsung ditangani,2,negatif,netral,False,negasi
+78bcfa06-ca73-4210-bc88-89c8b8b98dd9,sering banget erorr mau pinda ke apk lain malas daftar lagi hadeh dana tolong dong jangan erorr teruss,3,netral,negatif,False,negasi
+9ded8254-cc01-4c2a-985e-c264be87ec9c,dana semakin kacau,1,negatif,netral,False,ambiguitas_umum
+44e29be1-bd69-40f9-8120-79bcfbd93cb1,"semakin lama semakin gak jelas nih aplikasi, masak mau buka aktivitas aja tidak bisa padahal sinyal stabil",1,negatif,netral,False,"negasi,aspek_ganda"
+203de9dd-04bb-4657-9802-9a9fd371c1d9,"Saya sudah melunasi tagihan saya tapi kenapa dana cicil masih di bekukan udah ada 5 bulan nggak di buka kembali mohon maaf saya kasih bintang 1,,udah ini dana udah nggak bagus lagi gaes",1,positif,netral,False,"negasi,aspek_ganda"
+091343e0-ee3a-4b4c-8a6f-e222040aca8a,sering banget trobel padahal ya cuma buat liat riwayat biar bisa foto bukti transaksi tapi gabisa,5,positif,netral,False,aspek_ganda
+ad96ac09-950b-433b-ba69-7eb580769865,apk dana ini kenapa ya setiap mau buka aplikasi kok gak bisa masuk padahal sudah terverivikasi berkali kali dicoba tetep gak bisa masuk sebelumnya gk pernah begini tolong penjelasannya kak,5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+62da5d90-9c88-4985-ac7e-29aee086ab88,ok sudah bisa buka dana cicil lagi,4,positif,negatif,False,ambiguitas_umum
+a99a821d-cb92-4864-af46-6e8a7d78a035,dana Kurang ajar mau narik Saldo Ke seabank aja Di persulit kesalahan system lah terlalu sering mencoba lah,1,netral,negatif,False,ambiguitas_umum
+662473e8-88a8-496d-98fc-000fea57f470,Alat Pembayaran dan kirim DANS Gak Ribet alias Praktis,5,netral,negatif,False,negasi
+05c48468-24c8-4bbe-aa1a-2dc79a1cd99f,gangguan trus dananya,5,positif,negatif,False,ambiguitas_umum
+4845b091-15dd-4077-bf07-a1ee8e9320c7,oy benerin dong nih aplikasi masa transaksi QR di SPBU saldo udah ke potong tapi transaksi gagal pas mau cek historis loading doang dan mau chat bantuan sama juga ga bisa,1,negatif,netral,False,"negasi,aspek_ganda"
+e5d04391-8d75-4b25-bfa6-4d37b97bace6,ini gmna sih udah topup dana tapi saldo gk masuk masuk,1,negatif,netral,False,"negasi,aspek_ganda"
+1b995932-d568-42e5-a963-b12a9ab08751,tolong perbaiki lagi layanannya masa saldo udh berkurang tapi transferannya belum masuk,4,positif,negatif,False,"negasi,aspek_ganda"
+87275b73-d002-4d38-b58f-427b2e2dfbd3,mending pakai seabank woi dana gaje,1,negatif,netral,False,ambiguitas_umum
+4a06fa74-6e40-44e3-836e-ea3f005f01c2,"aplikasi aneh tiba tiba gabisa masuk,macet kenapa sih udah gwa kosongin semua penyimpanan lohhh",1,negatif,netral,False,ambiguitas_umum
+8c0fb86d-3aed-4ec2-a4fd-1b608b395485,capek lama2 pake aplikasi ini . buka detail transaksi gak bisa2 ampe disangka blum bayar gua ma orang . gua hapus nih aplikasi,1,negatif,netral,False,negasi
+48d4cc01-0e32-495a-b021-197396c2514e,Sering banget ganguan nya akhir akhir ini,5,positif,negatif,False,ambiguitas_umum
+9c704f65-24e1-4f0c-8cef-f22098192f21,"gada akun ttersambung tiap hari dan tiba tiba ada akun tersambung 24k, aneh",3,netral,negatif,False,ambiguitas_umum
+6f30f087-a00b-403c-aa40-3c0b61826c26,apk tidak berguna semuanya tolong jangan pakai .apk ini sudah memotong uangku sekitar Rp 300 tanpa sepengetahuan saya.dan saya coba chat bantuan hanya boot yg Jawab.gak ada membantu sama sekali lama-lama apk ini gak guna tiap Minggu raut uangku kisanan Rp70 ribuan Ingat tiap Minggu jadi mulai sekarang jangan pakai dana,1,positif,netral,False,negasi
+50d7eb3e-1a03-491f-aaa6-dbd67922146a,fitur dana cicil ku gak bisa aktifasi,5,negatif,positif,False,"negasi,sarkasme_atau_mismatch"
+0fba66b8-2191-41fe-95ee-5265bff2e536,biar kebaca kenapa saya gabisa aktivasi dana cicil ya,5,positif,negatif,False,ambiguitas_umum
+641d9d3d-8b17-44e5-98d5-439635ef93cd,tolong kenapa dana saya melakukan transaksi tersendiri ya padahal saya gak pernah buat bill tapi saya lihat di bill ada transaksi yang tidak saya ketahui soalnya ini membuat saya rugi dengan menyedot saldo saya tolong di perketat tentang pembayaran agar pemakai merasa lebih nyaman dan tenang soalnya saya sudah sempat membatalkan tetapi tetap muncul kembali setelah saya isi dana/saldo,1,positif,negatif,False,"negasi,aspek_ganda"
+25b39763-db4e-41cb-a3d0-5972d9abfae8,kenapa ya abis transfer tidak ada riwayat transfer dana nya padahal sudah success,2,netral,negatif,False,"negasi,aspek_ganda"
+de5d3e0e-e823-423f-89bd-215aa4be1fc4,"tolong kasih ketentuan yg jelas. maximal transaksi perhari berapa kali, dan maximal transaksi melalui qris berapa kali... jangan ujuk"" bilang ada transaksi tidak wajar",1,negatif,netral,False,negasi
+2c302ce6-324a-409d-b0f7-972c470d9225,aplikasi ini selalu ada bug padahal saya di TF ada notifikasi tapi duitnya ga ada,2,netral,negatif,False,"negasi,aspek_ganda"
+1d212fd9-cbcc-4db4-a781-34e7260a54df,kenapa penghapusan akun saya prosesnya lama bangt. udah mau 1 bulan masih proses aja. krjanya gmna sh klia.?,2,netral,negatif,False,ambiguitas_umum
+1f0496d3-5fdb-46b9-8c2f-dc4ae0fe75e5,"aplikasi sampah , banyak kendalanya , mending gopay",1,negatif,netral,False,ambiguitas_umum
+ccf88fb1-cb6a-44d5-b78d-45458e9b1263,aplikasi kikir,2,negatif,positif,False,ambiguitas_umum
+62b4082c-45c5-4f12-a706-e4a1545dbca4,"PELAYANAN BURUK , SERING TRANSAKSI TAPI LIMIT DANA CICIL STACK 100RIBU TERUS , DANA INSTAN MUNCUL TAPI CUMA JADI PAJANGAN ...MENDING PINDAH EWALLET !!",1,negatif,netral,False,aspek_ganda
+7d573c95-87cf-4d54-bf42-ddf02b341ef1,"tolong dong untuk pihak dana, kan kartu saya yang di pakai untuk nomor dana hilang dan hp keriset, untuk masuk lagi ke akun dana kenapa ribet ya suruh masukin pin udah saya masukin dan sukses, suruh login pakai wajah juga udah berhasil tapi kenapa masih di mintai kode OTP yang dikirim melalui SMS atau panggilan telepon, pas di klik ada pilihan nomor hilang tetep aja gak bisa katanya harus masuk dulu ke akun dananya sedangkan nomor sudah hilang gimana menerima OTP nya. tolong jangan di persulit..",2,negatif,netral,False,"negasi,aspek_ganda"
+2e23e52f-6341-4fd2-bf51-ce3a3ea7ef8d,"gak safety Banget ni Dana, akun saya ditangguhkan dengan alasan aktifitas mencurigakan yang berkaitan dengan penipuan🙄, padahal saya jarang transaksi pake dana(dipake pas darurat aja) dan udah sebulan kebelakang saya gak pernah transaksi apapun, sekarang tiba-tiba kena suspend",1,netral,negatif,False,"negasi,aspek_ganda"
+8a9aee15-e2c5-464a-b5a0-2fee489b8fc1,kenapa sekarang dana sering banget gangguan,5,positif,negatif,False,ambiguitas_umum
+de250f4f-aefc-43aa-a3f4-ee95c52b7b71,"tolong,, saya tidak bisa mengakses fitur aktifitas. padahal sya ingin mengirim bukti transfer ke orang yang saya transfer kan. tpi selalu saja berputar putar padahal membuka aplikasi lain bisa,, berarti jaringan dan data saya kuat. saya juga sudah mengupdate aplikasi nya,, tpi tetap seperti itu. tolong di respon. terimakasih",3,netral,negatif,False,"negasi,aspek_ganda"
+b5b3b206-118e-468e-8dc0-8b7028a97393,Kenapa harus verifikasi wajah sih????? login buat nambahin sidik jari aja gak bisa! gaada metode lain kah?? kamera gw buram!,1,netral,negatif,False,negasi
+de8bb145-5cc0-4e92-98c3-9a728f0422d9,ewallet jagoan akusih dr gadis sampe skrg dan fiturnya jg makin nambah banyak apalagi skrg udh ada paylaternya seneng bngt jd kebantu disaat boke tp token abis wkwk thanks dana,5,positif,netral,False,ambiguitas_umum
+930bd0be-dd64-4a34-8ba0-2577e6c97130,"tolong dong di perbaiki lagi dana nya, dikit dikit pending",3,netral,negatif,False,ambiguitas_umum
+e8805175-cecf-4568-92e4-ac01190c45a1,"saldo dana terpotong begitu transaksi,tapi tidak masuk dengan penerima? sedangkan riwayat transaksi tidak ada ? tolong kembalikan saldo saya",1,netral,negatif,False,"negasi,aspek_ganda"
+82f9cd77-624c-4f77-b78c-3b74a4c97c0a,hapus riwayat teransaksi di dana,1,negatif,netral,False,ambiguitas_umum
+f91e2580-545a-4017-818e-06c4079809e5,percumah sekali ada fitur dana cicil tetapi sering dibekukan sementara,4,positif,negatif,False,aspek_ganda
+aeef5310-da66-41f8-b303-b23ade304c27,"apasih dana,isi saldo gk masuk masuk,dari si pengirim udh sukses masuk,tapi di dana ku kaga ada,udh coba berbagai macam cara masih gada hadeuh korup banget",1,positif,netral,False,"negasi,aspek_ganda"
+fe393ac5-38f9-4ef9-b8c4-a766fdb0b640,aplikasi apa ini bos dana cicil ga bisa di pake tapi cuman gara-gara telat bayar tapi kan Uda melinasi tunggakan semua,1,negatif,netral,False,"negasi,aspek_ganda"
+2c93764d-c30a-463b-9cee-ceef5282c694,"sangat bagus dan tidak lemot ,, hanya sedikit kecewa karena setiap mau beli paket pulsa selalu ngebleng...semoga bisa lebih baik lagi",5,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+4877c0ee-5f79-4cfa-a11f-d2098e726224,gmna ini min saya transaksi Qris saldo ilang tapi blum masuk ke akun penjuanya. lagi ga megang cash lagi bangke emng tolong di perbaiki lagi geh klo masih gangguan/eror tolong kasih notif klo kek gini gmna coba saldo udh kepotong tapi ga masuk ke Abang penjualnya.,5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+f136f63b-d353-480f-8622-59ac27e61e3e,"aplikasinya sering eror,masak GK ada penanganan apa2,udah lapor dan coba berbagai cara juga tetap GK bisa,menu2 nya kebanyakan eror nya, aplikasi yg sangat mengundang emosi ,jadi susah mau ngisi ini itu, transfer ini itu ,kalo GK jelas kek gini bagus musnahkan aja aplikasi ini😡",1,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+d938bfee-d3b3-4e41-b430-a84828cb2aac,sering ilang duit gue,3,netral,negatif,False,ambiguitas_umum
+bffb40cc-6913-44af-b4b3-0a3101ddc4d7,"hilang uang dari aplikasi ini hampir 1jt, tanpa ada transaksi, tiba tiba hilang aja tu duit",1,netral,negatif,False,ambiguitas_umum
+5258b331-84e1-4a2d-bcac-ff72912b0389,"kalau ngadain event voucher yang niat lah, masak udah beli voucher waktu mau digunain dana kepotong voucher gak bisa dipakai, chat cs bilang 3 hari kerja tapi seminggu jg gak ada kabar, saldo hilang voucher hilang",1,netral,negatif,False,"negasi,aspek_ganda"
+04a78819-c223-4d14-9c64-6b3d2a1c64da,"sangat kecewa ketika bertransaksi pake qris diproses tapi saldo tidak masuk ke tujuan lalu dana saldo langsung terpotong, riwayat tidak ada",1,netral,negatif,False,"negasi,aspek_ganda"
+69fb2b96-7b52-4e48-8c79-b8b63deb485a,aku kasih bintang 5 tapi tolong Diana cek akun saya limit 50 pas mau bayar minyak atau mau belik paket data ko di tolak / tidak bisa aneh banget,5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+c3dca331-eefa-440c-87d0-905a91612851,dana cicil gak nambah limitnya,4,positif,negatif,False,negasi
+a3de0eed-ed1e-4ceb-ad13-2c22634376f7,apus,1,negatif,positif,False,ambiguitas_umum
+b0d2c521-8069-4620-b74b-cf3c9ab77bb2,ga aman kali karna bisa di transaksikan google secara otomatis aku hilang 500 ribu😒😒,1,positif,netral,False,negasi
+9fccad7b-11d8-43cf-82cb-3b7eb9cf1536,sy kasi 4 dulu.. ya,4,positif,negatif,False,ambiguitas_umum
+a0e9a4b9-90f8-404f-8d89-37204b2e5500,aplikasi saya bermasalah ketika mengunakan paket data layan tidak aktif mau transaksi bagaimana masak harus pake wafi trus,5,positif,negatif,False,negasi
+11e94c02-0cf2-4ba0-85ea-8b6aa001c3ae,dana bermasalah,4,positif,negatif,False,ambiguitas_umum
+af97b025-e362-4fa3-9fc0-2c6a4ab03725,"Aktivasi dana cicil saya di tolak terus, mohon bantuan nya",5,positif,negatif,False,ambiguitas_umum
+ddb1eb31-89b9-4d3e-8ca3-a550e52627e6,dana cicil udah saya lunasin malah di bekukan aneh saya udah lunas ko tagihan saya di email gak di bales apaan,1,negatif,netral,False,negasi
+8c804192-c927-4e03-a0b6-6423c76e0ed0,dana cicil nggak bisa digunakan padahal hampir setiap hari transaksi,3,netral,negatif,False,"negasi,aspek_ganda"
+47a3f3d9-4a72-4489-8ba3-a5118e52bf49,"Sistem dana cicil ini gimana? aku gada tagihan apapun saldo dana di bekukan, ga jelas bener bikin fitur, kalau ga niat bikin dana cicil ga usah deh, sampah bener",1,negatif,netral,False,negasi
+1465a96a-f959-45de-b4f0-a0bd4e87d39f,setan transaksi gris saya gak masuk tapi saldo saya terpotong cek diriwayat gak ada dan pusat bantu gak bisa makin lama makin sial dana ni,1,negatif,netral,False,"negasi,aspek_ganda"
+d2807d96-6006-451a-a76a-8239b488eac4,bobrok sistim dana,1,negatif,positif,False,ambiguitas_umum
+1d5edea9-6116-4f0b-a13b-cf44a02e9d6d,"banyak kendala seperti uang tiba¹ hilang,ga aman no rekomen",1,positif,netral,False,negasi
+ce3f6924-a7a9-433c-aad7-eae0304e093b,aplikasi dana tolong diperbaiki banyak erornya kalau liat traksasi gak bisa,1,negatif,netral,False,negasi
+53ae019c-d139-48f2-8352-dc8148fe2078,dana instan saya di bekukan sudah 5 bulan belum di buka kalo bisa buka lah kembali,1,negatif,netral,False,negasi
+ce6918a7-3e7e-41d9-874a-bb5bae9afb26,saldo hilang tiba-tiba padahal setelah top up saya tidak melakukan aktivitas apapun lagi.,1,positif,netral,False,"negasi,aspek_ganda"
+bc5195e9-f6be-48ad-a1ab-dc597fd667ee,"Aplikasi ini buat uang saya hilang ratusan ribu karena transaksi yang tanpa seizin saya, selalu utamakan konfirmasi sandi dari pemilik akun untuk segala transaksi",1,negatif,positif,False,ambiguitas_umum
+6d855b4c-ecc4-414e-b3dd-d10d1a093370,"aplikasi gak aman, apa gunanya Verifikasi Wajah sama Pin? tiba2 saldo saya kepotong otomatis 200.000, aneh aplikasi, saran saya jangan nyimpen saldo di Aplikasi Dana, Sangat tdk Aman!!!",1,positif,netral,False,negasi
+a5aaf18d-08e3-4696-8b02-70889ba8ad6a,tapi sayang limit dana cicinya gak bisa,5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+6a3f7290-8c51-4f9c-a2d0-963a6b9b06fa,kenapa sekarang dana sering gangguan,5,positif,negatif,False,ambiguitas_umum
+6f677be4-1b56-481f-b41c-6fca0ac1d729,dana lagi mengalami gangguan kah min?,4,positif,negatif,False,ambiguitas_umum
+67c9d4e8-ea29-4ad7-9a54-4544e6be42a2,Akses ke halaman aktivitas sangat lama & daftar aktivitas tidak muncul. Halaman detil transaksi juga loading lama tidak muncul. Padahal jaringan bagus dan kuota aman. Mohon dicek dan perbaiki. Terimakasih.,4,positif,netral,False,"negasi,aspek_ganda"
+96c136ad-9447-4592-877d-de42454b9b1e,jangan simpan banyak uang di apk ini kalo duit hilang atau akun yg hilang GK bisa di proses,1,negatif,netral,False,negasi
+d580fac7-0225-48cc-aa27-ba11fd9e4f15,lagi lagi no internet lgi kadang bisa kadang gk,1,negatif,netral,False,negasi
+4babebac-674a-48f4-9619-adbddb76a8f9,sering topup sring blnja pls listrik data transfer berjuta2.ttep aja ga bisa pakai dana instan..gliran butuh banget gabsa bisa..mnding ga ush ada dana instan aja..prcuma ..peraturannya hrus sering pakai dana cicil.sring topup blnja pulsa data listrik transfer.sama aja hasilnya pembodohann,3,netral,negatif,False,negasi
+5641b2c1-98ec-4094-b5bc-6022673c830b,"ga bisa jelasin maaf,tapi apk ny bagus kokkk",5,netral,positif,False,"negasi,aspek_ganda"
+23b00d20-6af8-4581-a03e-c4738ece7209,coba perbaiki saat menambahkan email tampilan putih saat ingin menambahkan email,5,positif,netral,False,ambiguitas_umum
+59f91e26-1d05-47d3-98f1-42d4d037bb60,makin mantap aja dana ini,5,netral,positif,False,ambiguitas_umum
+c9f3cead-fa10-48e7-9a7b-8f5712e6af96,min dana instant tolong di aktifkan min. dana cicil di bekukan tagihan gak ada,2,netral,negatif,False,negasi
+199243da-8432-4b50-9aff-87a93a47f6c0,dana masukan bisa hilang,5,positif,negatif,False,ambiguitas_umum
+e7713aae-dac9-4a2a-8cf8-6778ebe48d23,kakak knap dana cicil saya ga bisa dipke sih pdahal ga punya utang...,5,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+4c2b4f3e-e331-4687-b45e-a029ff66dfbf,kok dana cicil saya dibekukan padahal sudah melunasi angsuran,3,netral,negatif,False,aspek_ganda
+04e96dd0-707e-4960-b9f3-0e0bdf7fddb8,woh dana gua udh oke apk dana tahunan tapi skrng knp setelah ganti hp gua mau coba login GK bisa bangke pin udah bener vertifikasi wajah udah bener terus di alihkan ke otp tapi otp nya GK di kirim2 dari kemarin udah cobain chat Diana sama sekali GK ngebantu,1,positif,netral,False,"negasi,aspek_ganda"
+cbe7592e-922d-4445-81bb-aac44866d33c,gimana cara ngirim uang ke bak,4,positif,negatif,False,ambiguitas_umum
+fc734e7a-53c4-484a-b1db-61d7b1620411,"Sebenernya ini apk bagus cuman mudah dihack, kalau ada yg kena penipuan atau uang ilang tiba"" tuh penanganannya kurang mantep sh, dan terlebih lagi sering banget akun punyaku dicoba masuk sama orang lain, tolong ya pihak dana upgrade dana supaya lebih aman🙏 dan sampe sekarang masih sama kek gitu, buat masuk ke akun dana susahnya minta ampun, padahal itu akun saya sendiri, harus verifikasi posisi kamera ke muka, udah sesuai tetap aja susah, dananya gampang ilang lagi, chat ke Diana ngga membantu",1,positif,netral,False,aspek_ganda
+a2b14920-4089-4f90-be4f-b0903b8032ce,"saya membeli paket data disini, tapi paketnya gak masuk masuk padahal uangnya udah terpotong dan bacaan transaksinya berhasil, saya ajukan ke dana tapi dana nya tidak memproses dari pagi sampai malam dan hanya memberi respon harap tunggu sebentar",1,negatif,netral,False,"negasi,aspek_ganda"
+b2c93e71-5af9-4aea-84c4-684cb6ee2ffc,Aplikasi ga bagus bisa bisa nya uang tertarik tanpa ada minta pin dengan jumlah yang banyak tertarik tiktok coin ... bisa di laporkan aplikasi Dana ini,1,positif,netral,False,negasi
+c4a3999c-1419-492c-a7b8-2db92f1ed65e,customer service berbelit dan tidak membantu,1,positif,netral,False,negasi
+933690a5-d0a2-43c1-a488-83c4a03c97b1,"pelayanan dana kini makin buruk, saya buka Aktivitas/ riwayat transaksi di bilang error terus padahal sudah selang beberapa jam saya tunggu namu masih saja error, ganti ke ovo aja atau yang lain aja gaes",1,netral,negatif,False,aspek_ganda
+ad041eac-c062-4a8f-9179-69d1de28ecdb,setelah Di update sudah tidak bs di buka LG Di hape jadul sy. Terima kasi dana atas ketidak nyamanan ini. rip dana,1,negatif,positif,False,negasi
+a9d8d6f1-66a3-48e4-9674-9583f3da6e1e,aduhh knp sih ganguan mulu mau transsaksi gx jadi jadi tolong perbaiki lah,3,netral,negatif,False,ambiguitas_umum
+99775d2e-7912-4b23-8119-448f7f58597c,tiba tiba uang kena potong tidak ada cicilan dan tidak pernah terhubung ke apk lain dan aktivitas tidak bisa di lihat,1,netral,negatif,False,negasi
+f1c59976-ecd3-4b7c-884c-8ef86d8c1462,ga usah nge spam notifikasi GUNAKAN DANA LEWAT ALYPAY .. setiap menit muncul terus notif nya.. nge spam bener dah,1,negatif,netral,False,negasi
+3e542d66-8574-4587-90ff-33fde650ba32,dana kok gitu yaa dana cicil guaf bekukan udh hampir 1 tahun padahal udh GK ad hutang dan cicil tapi tetep d bekukan tolong ya d perbaiki,5,positif,netral,False,"negasi,aspek_ganda"
+81755ed8-70e1-4a25-aeee-c3f113cead09,dana ini knpa sih. uang ku hilang terus kalau aku nyimpen di dana,1,negatif,netral,False,ambiguitas_umum
+8780b5b1-fcb1-4280-a11f-789349d2c3a3,luarbiasa,5,positif,netral,False,ambiguitas_umum
+3a7729d5-0172-4ea4-9484-4233c420c953,"mau beli token listrik ga bisa dibuka menunya, gw kira sinyal gw. pas gw buka menu yang lain pada gampang langsung muncul. KALO EROR KASIH PEMBERITAHUAN BOS",1,negatif,netral,False,negasi
+bb0f8aea-f1b8-4682-b0c1-4d841d91fbe3,Saya beli kuota di aplikasi ini tapi sudah satu hari belum masuk uang ke ambil kuaota nggak ada,1,negatif,netral,False,"negasi,aspek_ganda"
+a03c1f41-3987-4c4d-a3f4-6a159a4a9d01,pelayanan busuk .. fitur dana cicil ga bisa di pake buat apa di pajang bikin emosi,1,negatif,netral,False,negasi
+26e38087-4929-4d5c-833f-f7f553db81e2,gak bia transfer apalagi bayar lewat qris atau semacamnya dengan kata melebihi batas transaksi,2,negatif,netral,False,negasi
+9b18382e-a757-443f-9494-5b5e03976dc6,udah susah sekarang pake dana mau lihat transaksi pengiriman aja gak bisa di bukak. dan pengaturan nya gak ada hilang aja gitu....,1,netral,negatif,False,negasi
+54e0b966-868a-4b49-b984-594b80c3eee7,saya menilai aplikasi ini buruk karena setiap saya melakukan transfer berhasil tapi aktifitas dan detail transaksi selalu abu abu dan tidak muncul saya harap aplikasi ini segera melakukan riset kembali perbaikan nya kerena Sagat tidak bagus selain itu saya juga pernah kehilangan uang di aplikasi ini padahal saya tidak berlangganan apapun tapi uang saya hilang mohon pihak yang bersangkutan meninjaunya kembali perbaikan sangat sangat tidak rekomendasi,1,netral,negatif,False,"negasi,aspek_ganda"
+b6b40814-eff4-42ca-a715-774d0dd51693,"mau TF KE bank lain, app DANA terlalu banyak bersandiwara.! Exceed api limit!!!!!",1,negatif,positif,False,ambiguitas_umum
+3e0ce09e-4e05-4846-8dd3-731d3531d464,kasih bintang 2 karna saya top up malah tidak masuk saldo nya 200rb melayang dah,2,positif,netral,False,negasi
+d510a100-f963-4e96-bbd7-9af18d4290cd,"maksudnya DANA cicil apa ya? saldo saya berusan kepotong teman saya ngirim 12k tapi yang masuk cuma 6k, padahal kalo saya bayar sesuatu selalu lunas pas nominal yang harus dibayar",1,negatif,netral,False,aspek_ganda
+8ee86ed3-1235-4647-8beb-1d8161492010,"ternyata naro uang di dana sangat tidak aman ,masa tiba tiba ada transaksi pembayaran Instagram sedangkan saya sendiri ga suka main Instagram,kan aneh ada potongan bayar Instagram",1,positif,netral,False,negasi
+427ff39a-c89e-494f-9b4e-eca95dca61db,banyak gangguan nya makin ke sini jadi makin bagus banyak gangguan nya terimakasih,1,positif,netral,False,ambiguitas_umum
+d69c2940-c728-4d36-93cc-6fb61071a677,Kok setelah di update kode qr nya gk kluar,3,netral,negatif,False,negasi
+c30492ff-f901-4ec0-91a1-8cd01a7b3054,"mau penghapusan data susah banget, disistem estimasi penghapusan 24x7 sampe berbulan"" masih blm kehapus dipake upgrade premium pake nomor baru ktp gak bisa kedaftar padahal nomor lama udh gak aktif. tanya chat muter"" gak ada solusi.",1,negatif,netral,False,"negasi,aspek_ganda"
+7589a273-b48a-4c03-8e9a-564595998ac9,makin kesinih apk dana makin kacau..banyak gangguan..bikin gak nyaman pengguna,1,positif,netral,False,negasi
+e174e16a-32a5-467d-9857-74f9e183371d,saya isi saldo tapi ga masuk padahal yang ngirim udah berhasil tapi saldonya ga masuk masuk ke akun dana saya tolong di perbaiki ya wahai WNI,5,positif,negatif,False,"negasi,aspek_ganda"
+34fd2760-55a6-4328-a155-ea6743bc2649,"dana penyimpan uang tapi banyak judinya GEM2 ga pantas kaya anak2, di pancing ke untungan2 menipu,",1,negatif,netral,False,"negasi,aspek_ganda"
+fbea37d0-908d-400e-9e66-3f07e7a98f0b,dana instan saya gak ada limit nyaa . padal sering transaksi beli pulsa paket pulsa liStri dan dana cici saya limit nya gak bisa up apk sampah,1,negatif,netral,False,negasi
+92d0392f-2583-4c0c-a9ce-69a4c893e55b,bagus aplikasi nya sangat membantu tidak pake ribet,5,positif,netral,False,negasi
+a9b421bc-1674-4a12-aeb1-a2b769693c60,"kenapa DANA CICIL saya hilang,sampai kapan",3,netral,positif,False,ambiguitas_umum
+4fcbc9ea-f5f1-413c-9527-832a4d3f8163,dana cicil nya aneh bayar udah tepat waktu tapi sudah di bayar limit di bekukan,1,negatif,netral,False,aspek_ganda
+919b2bd0-8fa5-40d1-958a-96da2a856ec2,"Dari Kemarin Tidak Bisa Mengakses Dana Cicil,Dana Instan, Riwayat Dan Membeli Pulsa Listrik.. Pinjaman Dana Cicil Saya Sudah Hampir Jatuh Tempo Tapi Tidak Bisa Diakses, Nanti Dikira Saya Tidak Mau Bayar.Coba Uninstall Lalu Download Lagi tapi Dana Cicil Dan Dana Instan Malah Hilang Total.. Tolong Segera Di Perbaiki Sistemnya Sebelum Pinjaman Dana Cicil Saya Jatuh Tempo.",5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+87339817-9f29-4a00-90a2-c34565d34cc2,sering troble apalagi pas butuh banget,4,positif,negatif,False,ambiguitas_umum
+4221874d-9ee1-4fcb-aa98-b52006457d88,"Miris, saya melakukan transaksi pembelian voucher token listrik di jam 21.40, saldo sudah terpotong namun status di aplikasi pln masih belum terbayar, customer service robot sangat tidak berguna, alhasil gelap gelapan hingga jam 1 malam, lucunya saldo sudah terpotong tetapi transaksinya belum berhasil. E wallet terburuk yang pernah saya temui, sangat banyak drama, langsung uninstall mendingan seabank.",1,positif,netral,False,"negasi,aspek_ganda"
+6b9dc3c6-2b54-4acb-b964-7db8ef8ad977,"dana cicil sudah di lunasi malah di bekukan.. padahl ga pernah telat...... mohon bantuan nya.. ⭐ 1 dulu yaa, karena belum ada perubahan !!!",1,negatif,netral,False,negasi
+9243b63c-fe3d-45e5-995c-c0307b2d305e,"Sering eror udah transaksi tapi bukti di aktifitas ngga ada,saldo udah terpotong tapi ngga masuk gimana si ini tolong di perbaiki lagi klo mau rating nya baguss",1,negatif,netral,False,aspek_ganda
+058b5741-6615-4c66-9094-cc343bb4785e,aplikasi sering bermasalah terus saldo juga kadang ada yang masuk ada yang kagak mohon tindak lanjutan ya,1,negatif,netral,False,ambiguitas_umum
+81d2bd92-fa90-49a2-962e-fea167873616,DANA CICIL nya Ngk bisa di pakek,4,positif,negatif,False,ambiguitas_umum
+4cb20e20-8f6d-4f4f-9c24-7c3dee941416,kenapa ada iklan slot yah di dana?,1,negatif,positif,False,ambiguitas_umum
+4e46f9ba-521e-4db3-84ac-e2d8716223f2,trasfer uang kemana saja sangat mudah,5,netral,positif,False,ambiguitas_umum
+ec00210c-6b3a-48fa-a466-7595beec2b2a,saat di buka agak berat apknya,3,netral,negatif,False,ambiguitas_umum
+4cc924fd-a8d0-4506-84ce-27766bd0acb5,"ooyy min poke Dana gue ngeblank, mana ada tagihan di dalem, kalo kena denda DANA yg tanggung yah",5,positif,netral,False,ambiguitas_umum
+8c183e9c-5628-412d-82f9-63f8747edfae,sayah gak tau cara nyah tolong dong kasih tau cara maug nya,3,netral,negatif,False,negasi
+8d7e41aa-e99e-4e22-8b39-e80b4eb01eb1,knp dana aku tidak bisa bertransaksi TDK dpt memuat,5,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+6eee2a9f-e1fe-4cdb-8c9c-eced809a3f85,sayangnya dana instan ga muncul pdhl lg butuh banget dana cicil saya ayqr juga tepat waktu,5,positif,negatif,False,negasi
+753451b7-6251-4263-ace6-754077f7ab1e,"bs ga si gausa pake dana premium kalo mau tf tf gitu.. ribet tauga, apalagi yg harus send nomkr ortu. sedangkan ortu ku aja gapakai dana 💔 sedih",2,netral,negatif,False,negasi
+7774d8a4-58a7-4340-8c6e-b098b71a400a,"udah dari lama pakai Dana, tp sekarang mau belibpaket dan buka aktivitas atau menu nya. lelet banget ! sinyal,paket padahl tdk ad problem. buka aplikasi lain okok aja. huh...",2,negatif,netral,False,negasi
+766ce4a3-8213-4b11-af90-5ce4145a750e,ini applikasi banyak minus nya,1,negatif,positif,False,ambiguitas_umum
+85d8bf79-a57c-4073-b041-f97266a5b349,"kadang bermasalah jelek banget sekarang pas melakukan transaksi malah gabisa padahal saldo nya udah kepotong, dana ngga bagus jangan pakai soalnya menyusahkan",1,netral,negatif,False,"negasi,aspek_ganda"
+4d5c6c1e-46ed-4449-9c81-ed8771f3233f,danacicil dibekukan padahal sudah melakukan pelunasan,3,netral,negatif,False,aspek_ganda
+8170aefa-fb5c-443a-82a3-9c7484d81dda,kaaacaaaauuu sering gnagguan nya . pindah ..pindah ... ewallet lain.. paraahhh,1,negatif,netral,False,ambiguitas_umum
+c2e1a53a-1df7-42e9-a0de-8a25cc199ad2,dana kayanya mau bangkrut semua pengguna dana instan nya dibekukan aplikasi kacau mungkin sebentar lagi ada pindah semua pengguna nya,1,negatif,netral,False,ambiguitas_umum
+4c3622d3-ff64-430c-af42-62a822437968,Terima aksih,3,netral,positif,False,ambiguitas_umum
+2c3b64c7-6b17-4be9-bd30-dd89f58874c3,tolong di perbaiki no dana gw udah GK aktif kan otomatis kode otp GK masuk kan KLO di suruh nunggu trus kpan jadinya mending pake gopay lebih aman,2,positif,netral,False,negasi
+aefa659a-18b9-4251-be51-85d06081be14,banyak notifikasi,5,positif,negatif,False,ambiguitas_umum
+40cff45f-09b8-4354-8d83-19e4eb75dc6b,aplikasi makin kesini makin GX bener banyak gangguan'y..,1,negatif,netral,False,ambiguitas_umum
+67301135-ee1d-4f28-951a-00caa6f5388d,"parah dana sekarang ganti nomor yang hilang sudah 8 tahun saja tidak bisa di pulihkan , padahal di akun nomor lama tersebut ada saldo 😢 cuman akun tersebut gak permenium , saya hanya hafal nomor lama saya dan pin nya tapi harus pakai OTP 😭 tolong pihak terkait untuk solusi nya .jgn hanya terdiam",1,negatif,netral,False,"negasi,aspek_ganda"
+f3ad93ab-897b-4adb-a0c3-a2cc26923c62,3 dulu kaang ngelike,3,netral,negatif,False,ambiguitas_umum
+5e7d7a04-1818-4242-988f-efe4e9deb74e,"masalah dana cicil gimana sih masih di bekukan padahal udah bayar ,ga rekomen deh apk ini",1,negatif,netral,False,"negasi,aspek_ganda"
+9cf3fcf1-90b8-4183-9d06-97ca8a7e8803,"Aman,cepat,ngga Ribet",5,positif,netral,False,ambiguitas_umum
+55f9a34c-10d8-40e1-b8ad-63e358326ffc,"tolong keamanannya di tingkat, saya saldo 115.000 tapi sisa 44.000 setelah beli pulsa 10.000, saya tidak punya cicilan atau playlater di dana dan tolong kembalikan sisa saldo danaku. saya sudah beberapa kehilangan saldo di dana.",2,negatif,netral,False,"negasi,aspek_ganda"
+95c49a35-789a-48eb-b6c6-70d850368a61,dana cicil saya ga bisa bisa nih gimana padahal udah ada pemberitahuan kalo udah bisa tpi te tep g bisa gajelas,2,negatif,netral,False,"negasi,aspek_ganda"
+654af3ff-cab3-4a6e-a4af-fc805ba4f90b,"uang saya di dana bisnis 105.000 kok hilang min tolong penjelasannya , pdahal tidak ada riwayat penarikan , sudah saya kirim bukti screenshoot nya kak di media sosial resmi DANA DI INSTAGRAM",2,netral,negatif,False,negasi
+3e76a896-ce96-4d10-98e3-477b9c2b628d,kapan dana cicil saya bisa di aktipkan. padahal dana udh sering limit,2,negatif,positif,False,aspek_ganda
+1138caa5-3654-4060-9e20-b5447e7edca7,bagus banget bisa di tf kemana aja dan bank manapun,5,netral,positif,False,ambiguitas_umum
+08c3f6a2-36a9-4718-a161-ce6217e2f8aa,"saya melakukan pembayaran gagal tapi saldo saya sudah terpotong, tolong ini bagaimana uang saya lenyap 50k gutu aja",1,netral,negatif,False,aspek_ganda
+4903a950-e305-441a-9d0e-2d9c266e0480,dana sekarang makin kagak jelas update terus tapi fitur makin g ada guna nya sekarang nyimpen dana makin g aman saya investasi beli emas tapi saldo kagak ada mau jual emas lagi kagak bisa aneh,1,positif,netral,False,aspek_ganda
+7e2ea4b1-f254-4d28-99f0-9a2f9026b21e,makin kesini makin gajelas,1,negatif,netral,False,ambiguitas_umum
+77d1018b-791b-42ff-b56f-d98a7d7d16e9,4 dulu,4,positif,negatif,False,ambiguitas_umum
+1185e2b2-2157-4b68-906e-934a0a6239f1,harga paket data mahal,3,netral,negatif,False,ambiguitas_umum
+c2f4bbdd-0f63-4ec9-bb00-ad24e0e8cda1,top up 20 ribu sampai sekarang nggak masuk kenapa sih dana sering ganggu kayak gini lagi butuh banget ini,1,positif,netral,False,negasi
+218cfc08-d916-453d-a11f-2ee1bafd1401,"dana benar2 tidak aman,masa dlm bbrp bulan ada potongan otomatis 21rb. bisa terhubung ntah ke pembayaran yg kita tidak tau dan tidak pernah punya cicilan tiba2 saldo di dalam berkurang. dana gada tanggung jawab ditanya apa malah jawab apa dan di suruh apa. nyesel aku pake ini gada solusi pengembalian dana yg tiba2 terpotong 😡😡",1,positif,netral,False,negasi
+f77d6fba-dd9d-4074-99ac-aafc9d7dfb8d,kenapa saya ngisi tidak masuk? bukti transfer saja di kasih. tapi tidak masuk dana.,4,netral,negatif,False,"negasi,aspek_ganda"
+e6c63f0c-c812-4403-8d8a-0b16c993689c,👍👍👍👍👍👍👍👍👍👍. gimanani dana saya barusan ambil uwang keluar koq nominalnya aja yg kuran sacek di temen saya gaq msuk2,5,netral,negatif,False,ambiguitas_umum
+3ed2b013-35cb-495c-9004-0c0cff31f820,sangat tidak di rekomendasikan👿 saya membeli token listrik di tanggal 12/11/2026 dan status masih dalam proses selama 4 hari. pengembalian saldo tidak ada dan nomor token tidak ada👿sistem nya sangat buruk,1,netral,negatif,False,negasi
+14843828-d061-47a3-a335-36a056112d80,paylate g nambah..,3,netral,negatif,False,ambiguitas_umum
+580079c0-ccf8-4a9c-b9d7-b9a39e48b378,susah mau buat premium udah pake kartu KK asli ngotot bilang palsu udah pake KIA juag ribet serba ribet,1,negatif,netral,False,ambiguitas_umum
+2ee0cbc9-e751-476e-a616-158796f9acce,jangan pakai apk ini apk tidak aman duit hilang gk tau kemana,1,positif,netral,False,negasi
+201ec22f-3529-4386-b72b-15010b168e25,premium,5,positif,negatif,False,ambiguitas_umum
+2eebb9a0-fad2-4dd6-ab2b-d2660b62b499,saya kasih bintang 3.karena ada 1 app yang tiba2 mengambil uang saya di app ini tanpa konfermasi dlu ke saya.saya kecewa sama app dana ini,3,negatif,netral,False,ambiguitas_umum
+bfd0e2a8-98f3-42eb-ab76-37041c544837,"dana sudah tidak aman duit gw tau"" hilang",1,positif,netral,False,negasi
+f7adc535-0169-402d-b3cb-cd64f5b64411,"Dari awal pake aplikasi Dana sampai sekarang, pengajuan Dana cicil di tolak terus, tolong hapus data saya, Saya akan coba aplikasi lain, siapa tau di acc kalo di aplikasi lain",1,negatif,netral,False,ambiguitas_umum
+821245c8-0052-47e1-8f05-83782db055f5,"dana cicil gua gak bisa di pake, padahal ada limit 200k, kalo bisa di pake lagi saya kasih bintang 5",1,negatif,netral,False,"negasi,aspek_ganda"
+2dc166af-cc63-4e2b-9d63-5a0f6103fa08,"dana nya kenapa euy,mau di pake 🗿",5,positif,negatif,False,ambiguitas_umum
+1a4169dc-cb8e-46ba-b927-940e90f1de78,sayangnya knpa dana cicilku GK BSA dibuka!!,4,positif,negatif,False,negasi
+52f44ae6-a899-4d9d-a5e9-cad9e6f4f9cd,makin update.. makin rusak suka berhenti tiba2 ketika transaksi,1,netral,positif,False,ambiguitas_umum
+b1cddb3e-c522-427c-9b16-fcbfc441c63a,"bertahun2 pake dana, transaksi tiap hari, giliran dapat dana cicil cuma 75rb,ada dana instan belum bisa di pake,orang yang pake dana sebulan ngga transaksi malah dapat dana cicil 200 sampe 500 RB dan sekarang malah dapat dana instan juga,berasa ngga adil,gimana sistem pemberian dana ini,yang jarang bahkan ngga transaksi sama sekali malah dapat dana cicil gede dan dapat juga dana instan,gua kasih bintang 5 biar loe tau,kalau aplikasi loe itu busuk",5,positif,netral,False,"negasi,aspek_ganda"
+7681b1fd-48c8-42f1-9441-f2a29c7d0f3e,Gimana sih Dana ini uang di akunku terkuras 765000 padahal ga ada cantumin ke akun google sama sekali tolong segera di konfirmasi ajuan pengembalian dana saya yaa,1,netral,negatif,False,"negasi,aspek_ganda"
+d3d8e2de-e00e-4834-bcc3-a920497f664b,kenapa apk setiap kali di buka selalu relog sendiri,3,netral,negatif,False,ambiguitas_umum
+41027fc7-79f7-4484-97a1-8853c2320107,woi dana kenapa sudah verivikasi wajah tetep engak bisa,5,positif,negatif,False,ambiguitas_umum
+a6efdbe4-e2d4-4473-89f2-952826329f69,sampai kapan ini gangguan,3,netral,negatif,False,ambiguitas_umum
+facb7181-01b5-485c-bdc1-4b4a2a5d5bb5,"klo lagi maintenance semua transaksinya tutup dlu jangan di buka, aplikasi lagi maintenance tapi sistem qrisnya tetap terbuka pas sudah transaksi lewat qris ke aplikasi lain di dana sudah berhasil terkirim tapi di aplikasi lain uangnya tidak masuk.. sangat merugikan!!!!",1,negatif,netral,False,"negasi,aspek_ganda"
+77bd69ed-e153-4e00-bdb7-17d225c8aa2d,dana cicil saya tidak dapat d gunakan,3,netral,negatif,False,negasi
+44969896-0806-4d0b-bf51-c66696ce7f19,tidak sopan,1,negatif,netral,False,negasi
+7a8f3561-fa6e-48a2-907e-03d5c5894519,dana sekrang sering gangguan bayar lampu gangguan,5,positif,negatif,False,ambiguitas_umum
+c00134f2-74d6-49cf-bd47-d6fac1366434,sangat mengecewakan. sudah 5 tahun saya menggunak app ini. malah dapat limit dana cicil 100 ribu. pas telat bayar 2 hari langsung dilunasi malah limit dibekukan sementara. admin nya jelek. cuma dibales pake robot. tidak ada solusi sama sekali,1,negatif,netral,False,"negasi,aspek_ganda"
+100a0a48-6d43-4884-aebc-02f39673bbae,Saya heran aplikasi sebesar dana kok ngak ada fitur langsung cetak,3,netral,negatif,False,ambiguitas_umum
+8a92cb3c-ac79-4c6b-84d1-58d682674ffc,kecewa saya aku top up ini udh asli akun saya tapi ko ga bisa? udh diulangi berkali kali lo! kenapa sih kata informasi terjadi bug saldo masi 5k top up yang 3k tapi ko ga bisa? udh asli ini akun saya,2,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+0e5be04f-9d30-4afa-9e0f-c9e8f05f93c1,apk curang saya beli kuota internet tidak masuk percumah buat transaksi gak bisa di andalkan,1,negatif,netral,False,negasi
+203173da-9926-4eee-a4e0-c722abaec5d8,"customer service dana emang gitu ya, chat Diana suruh bikin pengaduan lewat email, pas ngirim email disuruh chat customer service Diana. kaya dioper oper doang ngga dibantu nyari solusi.",1,negatif,netral,False,ambiguitas_umum
+dfd64ff6-0cb2-4997-b667-6a36caa1535f,"gajelas nih, masa pas mau narik di dana bisnis ngga muncul gambar padahal sinyal gw bagus ngga lag sama sekali, tolong dong pihak dana gimana ini saya mau narik buat beli asap",5,positif,netral,False,aspek_ganda
+567b6878-d6c1-48b5-b129-58a31b354741,gangguan terus gak niat bikin aplikasi.,1,negatif,netral,False,negasi
+38c56bae-7e63-40d4-b603-135db24ffe8e,"udah bagus tapi sayang sering ngebug, saya ingin melakukan tarik saldo dari bisnis ke personal, malah ngebug, padahal sinyal bagus kuota juga aman, udah di update ke versi terbaru juga tetap aja ngebug, tolonglah di perbaiki lagi",1,positif,netral,False,aspek_ganda
+294f289c-7902-4f81-9029-0848c3d1fa23,diaplikasi dana sangat membantu is the beste pokonya selagi GK yg penipuan mah klu penipuan GK saya kasih bintang 5,5,netral,positif,False,negasi
+25aceba2-bc2d-42fd-abab-6ad31bbacc58,aplikasi DANA kenapa tidak bisa di isi EMAIL.butuh penjelasan nya.sudah berbagai cara tetap tidak bisa .,2,negatif,netral,False,negasi
+4990e5c0-325b-4d4f-a6e6-a90b5f5f1dcb,apk ngk jelas duit hilang sendiri di notif ngk ada transaksi udah ngk aman di dana keamanan lemah,1,positif,netral,False,ambiguitas_umum
+70c83b75-fe7a-4da6-910c-853e9a676b41,tida bisa masuk k dana,3,netral,negatif,False,ambiguitas_umum
+fa653ae0-0c8a-4c9c-a362-d97145aed68f,kok menu aktivitas nya sering ganguan ya,3,netral,negatif,False,ambiguitas_umum
+f1fe18da-9426-4b72-948a-b615620687c8,"sumpah aplikasi dana makin ke sini makin ga jelas, transaksi, uangnya ke kuras, ke kirim ga ada, aneh.",1,netral,negatif,False,negasi
+4cf09f3a-4821-4a96-9f6f-aa3523335914,gak rekomen bgt sih pakai dana uang saya hilng terus hari ini ilng 40rb dan itu gak tau kmn dan di cek di pesan itu gak ada transaksi kmn nya kalian yg mau donwlond ini hati² ya,2,netral,negatif,False,negasi
+feb9419a-0efb-44e6-a3a0-b32a1c5b1146,kirim pakai dana mudah tanpa ribet,5,netral,positif,False,ambiguitas_umum
+b7195b26-fb5d-4727-944f-1a04abc025b6,dana cicil saya bermasalah trus,5,positif,negatif,False,ambiguitas_umum
+d411f650-1597-4fe6-94fd-4f31c47b23d8,"kenapa saldo saya yg di ambil oleh orang tak di kenal tidak bisa kembali lagi, gimana maksudnya ini. kenapa gak bisa balik lagi, padahal saya sudah membuat laporan dan setelah menunggu lebih dari 1 Minggu malah gak bisa di balikin. menurut gua jangan pakai dana kalo mau menyimpan uang besar. saldo gua hilang 500 ribu di dana dan gak bisa di balikin. emang gak bener dengan keamanan dana ini.",1,negatif,netral,False,"negasi,aspek_ganda"
+daaf7cb2-3a67-427a-877a-76262550594a,kenapa fitur dana pinjam saya tidak muncul iya,5,positif,negatif,False,negasi
+9357e0c3-bc30-41e4-89a7-c44009213282,sebetulnya bagus tp kok jelek ya,1,netral,positif,False,ambiguitas_umum
+5cc05400-37eb-4c52-950c-5baf279a8341,tolong updatenya jangan ketinggian....jadi banyak pengguna dana yang tidak bisa lagi login setelah di update... karena ketinggalan zaman hp nya.... jadi pada incompatible..banyak hp sudah tidak support lagi buat ngejalanin dananya...jangan membuat orang3 buat ganti hp terus dong...,1,negatif,netral,False,negasi
+351ac251-6b18-4287-8920-106b85029df5,kebanyakan gangguan bayar qris blm sukses udah ilang saldonya,1,positif,netral,False,ambiguitas_umum
+31d81009-4abe-41d9-b3fd-eb8011669c5c,"Dana cicil di bekukan padahal hanya sementara tapi gak di buka""",5,positif,negatif,False,"negasi,aspek_ganda"
+dc2aaedd-dec0-4b31-b929-a24e81c66f28,"setelah update 0 dan 000 di keyboard ketuker, jadi sering typo, tolong di perbaiki kembali beberapa kali hampir sama nominal bayar",1,negatif,netral,False,ambiguitas_umum
+c0774427-0e49-4080-9f9b-877f4e4dbed8,saldo hilang tidak ada jawaban,1,netral,negatif,False,negasi
+d27b9121-5a25-4c8f-88bb-6c647bffecaa,kenapa ya setiap mau tansfer kebank selalu ada kendala tolong diperbaiki lah,3,netral,negatif,False,ambiguitas_umum
+5b0232f0-fbcd-4120-b399-4528f7a423b9,sangat bermanfaat untuk transaksi,3,netral,positif,False,ambiguitas_umum
+f6109991-d55c-4d6f-b90a-df0759eb025b,kasih bintang 5 saja lah walupun kagaa bisa rasain dana cicil,5,netral,positif,False,ambiguitas_umum
+abef414e-0b36-4d65-b4c4-b4c1e3407d53,sering error terus limit dana cicil memang segitu saja y,2,netral,negatif,False,ambiguitas_umum
+8df76ba3-70d0-4e98-b1dd-8b9c45b16ad7,kenapa enggak bisa transfer,5,positif,negatif,False,ambiguitas_umum
+5288ce6f-0c60-4d80-b1a9-e58d42190472,apk aneh. kadang kalau kita sering ngisi dana. suka di potong sendiri. ya walaupun ngak banyak si. cuma 1000 rp tapi itu berarti bagi gw yang ngisi pas-pasan,2,positif,netral,False,aspek_ganda
+8162fc19-f399-460e-a27e-c0390efeaa39,min dana gw kok nggak bisa pakai dana cicil,3,netral,negatif,False,negasi
+760038ac-d281-4684-a503-657c5ad89b72,apk ngak jelas ini banyak kali gangguan nya kita sebagai pengguna jadi tidak nyaman dan takut mengaitkan akun lainnya ke dana,1,positif,netral,False,negasi
+3f1417b3-5b81-455f-bf53-2f6404edb853,maaf kak knpa ya akun dana cicil saya slalu di bekukan padahal pembayaran slalu tepat untuk. sayang sekali dana sekarang tidak seperti dulu.,4,positif,negatif,False,"negasi,aspek_ganda"
+dbe0acca-1510-4a51-881c-2203cdf5fdc3,sekarang jadi GK bisa kirim ke e-walet sih,4,positif,negatif,False,negasi
+94534326-28a4-4ce2-a904-21f1207688d3,"Bagaimana cara memulihkan dana cicil yang dibekukan.??? berkali-kali saya mencoba menghubungi costumer service dana tidak pernah berhasil, tolong permudahkan jangan dipersulit, terimakasih.",1,negatif,netral,False,negasi
+55ab94a7-d8e5-4981-9a3e-b3aecf9c0db7,knpa dana saya sllu no signal,1,negatif,positif,False,ambiguitas_umum
+6ae2ef55-32e2-4eb7-a35c-dd1064799ef1,"SDH 4 hari ... mengajukan keluhan ,tidak bisa ligat history/ aktivasi...dan tidak bisa masuk ke fitur dana cicil...,di suruh update ulang .ehhh mlh hilang sekalian fitur dana cicil nya .. sampai skrng...blm dapet solusi nya",1,negatif,netral,False,negasi
+bb6e7184-22a8-45c3-b7c2-8d314698563f,"ini bermasalah kok jadi sering ya? uang saya berapa yang sudah dalam proses gak kembali ya? walau nominal gak besar banget tapi ini menurut saya sih kacau, harus ada perbaikan lah dari dana",2,negatif,netral,False,"negasi,aspek_ganda"
+42983844-63fd-4813-a8ac-4d2ddb3973b1,ini knpa aku TF dari BCA ke DANA tapi ke DANA gk ada masuk padahal dari BCA udh berhasil dan nonya juga gk salah ? kemana saldo saya larinya ? kalo kaya gini orang ragu pake apk ini,2,negatif,netral,False,"negasi,aspek_ganda"
+f6f06615-db7e-42d3-8efd-f93a5aaf3df6,Tolong untuk aktivasi dana instant,5,positif,negatif,False,ambiguitas_umum
+3b31764a-7d83-4274-b9e7-e502a87110d7,"gw heran SM dana sekarang dana cicil sementara di beku kn Mulu padahal da limit dan udah GK ada tunggakan ,prnah tlat TPI kan dah sethn yg lalu masak masih ja GK BS anehh makin GK jelas",1,negatif,netral,False,"negasi,aspek_ganda"
+1d79d69c-d19a-4f3e-9116-c67dd83e9a2f,TOLONG YANG PUNYA APK INI. KELUARIN DANA INSTAN ATAU GAK MASA PEMBAYARAN LANCAR TRANSAKSI TERUS PAYLETER GAK NAIK LIMIT NYA,5,positif,netral,False,negasi
+f3581cc3-3c94-44ee-8779-419bba621e6f,sangat bagus tapi ga bisa pake dana cicil,5,netral,positif,False,"negasi,aspek_ganda"
+f0e19ddf-3ace-43bd-9781-e108f7d47c83,"sudah sering di update, sering di gunakan transaksi, sudah di pakai bertahun², sktr 5 thnn, tapi tetap aja, mau di buka susahnya minta ampun, harus hotspot, padahal kuota saya banyak.. malu²in..... Dana instan & dana cicil, g prnh di aktifin.. payah...payah ..",1,netral,negatif,False,aspek_ganda
+7ccb9561-f4a6-4c47-96a5-ffe15d286cc6,lebih murah biaya admin lebih cepat tanpa ribet 👍👍👍,5,netral,positif,False,ambiguitas_umum
+971971fb-fbb4-42e7-ae57-f1797755b76c,isi pulsa transaksi diproses sudah lebih dari satu jam tapi belum ada perubahan. tolong dibantu tindak lanjuti.,2,negatif,positif,False,"negasi,aspek_ganda"
+84d0f624-81ce-4837-86b2-d9755b97fe10,"gimana sih ini, nomor utama saya kan sudah lama hilang, lalu saya mau pindahkan DANA PREMIUM ke akun kedua, eh malah gabisa, gimana, tolong dong jelaskan. ohya tolong di jawab, nomor gua udh hilang dan mati, pas gua mau narik dana goals, kok malah di suruh ketik otp? kan nomor nya udh hilang?, udh gitu pas pake pin tuh saldo ga ketarik lagi, gimana si ini",1,negatif,netral,False,negasi
+4368be48-7181-4936-b04f-3408794a6672,APK ANEHHHHH TIBA² UANG HILANG GAJELAS,1,negatif,netral,False,ambiguitas_umum
+37255ca6-18cc-4bdc-880d-52f31d77b039,"aplikasi koplak dana cicil sudah di lunasin malah di bekukan,,, aplikasi aneh mending uninstall aplikasi ga jelas",1,negatif,netral,False,negasi
+c556fab6-bd64-453e-8303-233da655a276,cukup aman saya suka,5,positif,netral,False,ambiguitas_umum
+7e9a2662-39e5-4dec-8eea-8b280e0bed8f,bintang 1,1,negatif,netral,False,ambiguitas_umum
+46060cf8-7d40-410f-b979-07867ba7026b,apk gajelas gua buka mini games malah black screen kocak,5,positif,negatif,False,ambiguitas_umum
+d7b9c05c-bdd3-43b9-a966-afe547b437eb,saran dari saya pengguna dana paling lama saya kan berbisnis lewat Kris kalau bisa nada dering penerima itu sebutin nominal gitu biar enggak bolak-balik saya harus memeriksa masuk apa enggak dengan sesuai dagangan saya gitu kayak go-pay kayak shopee pay semua itu mengucapkan nominal gitu,3,negatif,netral,False,ambiguitas_umum
+7cc5be65-dde7-43d4-97ba-28ca5538720d,hilangkan admin,3,netral,negatif,False,ambiguitas_umum
+f1b689a0-380b-45e6-a726-dd06fb450875,"gangguan aja, saldo ngurang tapi belum masuk ke yg dikirim",1,netral,negatif,False,"negasi,aspek_ganda"
+c1f735ab-d873-4460-82e0-0ebdfef3e876,"mau verifikasi login kebetulan malam hari pake verif wajah,cuma modal cahaya lampu ga kedetect sistem verif dana terlalu gelap. harus nunggu siang supaya lebih terang kena cahaya matahari,settingan mu benerin bos",1,negatif,netral,False,"negasi,aspek_ganda"
+bded4405-cadb-4e4b-b9f1-865ad1864c24,giman nih dana eror dua kali transaksi bayar qris gak ada yg masuk tapi saldo terpotong...,2,netral,negatif,False,"negasi,aspek_ganda"
+403b63d2-f013-4c31-bc89-c95ac28fe0c4,perbaiki dlu itu sistem transaksi nya ada aja masalahnya kadang tidak bisa di buka lh,1,netral,negatif,False,negasi
+c17f2bfa-1dda-46d5-867c-115ef4cd991d,"Kalau hapus akun itu jangan bertele-tele, saya tidak punya hutang, tidak pernah pinjol, tidak pernah ada masalah dan saldo sudah saya kosongkan tapi kenapa penghapusan akun dipersulit, saya bisa laporkan anda ke OJK!!!!!!!!! Apa maksud anda sengaja mempersulit penghapusan akun?",1,negatif,netral,False,"negasi,aspek_ganda"
+b46cf144-d75c-48f2-8333-776da76df1bb,tolong dong hentikan untuk fitur DANA CICIL tuh gimana cara hentikannya padahal sy sendiri gak mengaktifkannya tiba2 aja gitu itu fitur nyala.... TOLING HENTIKAN DANA CICILNYA,1,netral,positif,False,"negasi,aspek_ganda"
+fb243ca8-c6e2-4618-85e0-edcb9c1fec6c,"aplikasi bagus, tapi tolong aplikasi dana saya eror, tdak bisa lihat aktifitas dan kelolo sistem juga",5,netral,positif,False,aspek_ganda
+11358cc0-7652-4870-a8b2-e8d25a9827ed,dana ilang 600rb aduh,1,negatif,positif,False,ambiguitas_umum
+451c170b-a6f9-4d74-89c3-1b7c253668ed,udah gak jelas lagi dana sekarang masak top up saldo tol gak masuk sama bayar pakek qris juga gak masuk malah hilang riwayat transaksinya gimana sih dana gak jelas,1,positif,negatif,False,negasi
+43a19252-24ab-4793-aa13-82f29bbbb36c,"apk nya eror tak bisa buka menu bayar tagihan dan tak bisa cek history riwayat transaksi,tolong lah diperbaiki.",1,negatif,netral,False,ambiguitas_umum
+7dc33bfe-428a-4101-942f-835cd924f282,menu utama kadang ngk mau louding,3,netral,negatif,False,ambiguitas_umum
+4ee7badc-4cc7-41bd-8443-6ed1bc7153ae,dana instan tidak bisa di gunakan padahal limit sudah tersedia transaksi pake dana rutin tidak ada cicilan,5,netral,negatif,False,"negasi,aspek_ganda"
+79680559-f437-440a-ae78-db3d9cf6d3d3,"tolong perbaiki lagi saat sedang banyaknya transaksi, prioritaskan itu saja dulu.",4,netral,negatif,False,ambiguitas_umum
+19afb5e2-4e65-4828-9583-8c954b093213,Kotak masuk dana sangat jorok! Sebaiknya buatkan tombol untuk menghapus kotak masuk. Ditambah lagi notifikasi hal-hal yang tidak terlalu penting. Tolong ya! Jika itu tidak penting gak usahlah kirim segala macam! Notifikasinya sangat membosankan...,1,negatif,netral,False,negasi
+07918917-01a3-4ff9-bfe5-339b92202dd0,"buat pihak dana, saya atas nama RIZKI tadi malem beli paket kuota sampe sekarang masih dalam proses terus, sedangkan saldo udah ke potong, mohok di perbaiki",5,positif,netral,False,ambiguitas_umum
+123f0094-3dc3-4189-9921-6b80d0627f2a,apa yang terjadi pada dana? gak bisa bertransaksi malam ini?,1,negatif,netral,False,negasi
+c7621387-a771-4596-8c98-521c7cda2400,dana istan tidak aktif,5,positif,negatif,False,negasi
+a25d1eaf-101e-4e8a-8656-7bb72cba8a10,"woiiii danaa gimanaa sih erorr mulu jadi apk,,saya lagi tf uangg palah ga masuk uangnya terus ga ada bukti tfnya lagii,,teruss uang saya juga kesedot lagiii gimanaaa sihhhh,,kalo lgi eror yaa minimal uangnya jangan hilanggg lhhhh udah uangnya ga masukk ke orang yg ditf ga ada bukti tfnyaa gimana sihhh,,,niat bikin apk ga sihhh",1,netral,negatif,False,negasi
+577a1020-90be-4706-93da-68025865fbc5,"sengaja biar pada di baca sama kalian apk ganguan terus,duit tiba² sering ilang",4,positif,negatif,False,ambiguitas_umum
+f253f446-4a38-4a84-af93-d5f1899d8242,saya kecewa dana saya hilang 55000 ga prnh ikutin nabung rutin kok ini maen potong aja.. sumpah kecewa bngt,1,netral,negatif,False,negasi
+e954f8a7-08c5-41dd-ab4c-c931c6ed0f7b,dana+ bohong semua... anjirr. gada imbalanya.. Kalo mau tahanan 10000 terus terang aja. pake iming iming imbalan.,1,netral,negatif,False,ambiguitas_umum
+d1cf3254-e0ab-48e5-b92b-8c3c14c13550,APLIKASI GA JELAS BANYAK BANGET GANGUAN DARI JAM 9 SAMPE SKRNG MASIH GA BISA AJA GANGUAN MULU MAU BUAT BAYAR' JADI GA BISA,1,netral,negatif,False,negasi
+5dbf9821-5b7c-4825-8b3a-c35576b03fad,aplikasi nya di buka gak bisa gimana ini,3,negatif,netral,False,negasi
+6e53088b-cce2-4b35-8303-2adb02554865,bagus dan enak aplikasinya dan lain kali di benerin lah yg masih ada kurang aja kaya transfer ke orang,5,netral,positif,False,ambiguitas_umum
+fb97cd55-1ffe-49a7-89f6-1ea69338856e,"aplikasi DANA mulai merugikan , disaat seseorang sedang genting ingin cepat transaksi malah terjadi error bahkan itu terus berlanjut.. tujuan pakai qris agar lebih instan & cepat malah jadi penghambat pembayaran.. bikin MALU",1,netral,negatif,False,ambiguitas_umum
+c2caf89e-8b97-4634-a4f6-1f5e26cfd02f,Setelah di update byk fitur yg tidak bisa di buka. misalnya untuk buka fitur dana cicil tidak bisa padahal sy hrs byr Ken sdh masuk jatuh tempo. Aplikasi DANA skrg kurang berguna,2,netral,negatif,False,"negasi,aspek_ganda"
+00946c56-1e2c-4d60-820d-e79ac7e6dfe4,woi dana makin kesini makin aneh gangguan terus hdeh,2,negatif,netral,False,ambiguitas_umum
+20c941a0-06b6-4f18-9db3-32b45169c26a,puas mengunakan dana kirim ke bank lain adm sedikit kadang juga nggk ada,5,positif,netral,False,ambiguitas_umum
+0e4aa7de-a04e-4ee0-801d-3ce6faef6626,"kenapa ni dana tiap buka aplikasinya mau cek aktifitas atau menu apapun muter mulu. pdhl sinyal Wifi bagus sinyal internet kartu bagus. udah hampir satu minggu kya gini mulu, update aplikasi udah knp ini min",5,positif,netral,False,ambiguitas_umum
+34fef56d-9b03-4c5d-823b-839f0104b3e0,jangan sampai ada pencurian saldo,5,positif,negatif,False,negasi
+5f3801bf-8156-49d8-b66e-7dbaf61abeee,"hati-hati uang suka hilang, kalau di claim di lempar sana lempar sini, gak jelas.",1,positif,negatif,False,negasi
+82a9a2b1-eaa9-4f5a-8a4b-c3240cb51766,ini parah ni... masak hampir setiap hari selalu maintenen seperti ini...??? semakin kesini knp semakin parah aja ..???,1,netral,negatif,False,ambiguitas_umum
+8296e126-e0a2-4388-a1fc-73c301cffbda,"bagus bangt respons buat dana dan admin nya. saya tadi gk sengaja berlangganan di apk lain, nah saya mencoba untuk mengembalikan uang tersebut, nah gk sampe 1 jam dana udah di kembalikan. ini aplikasi bagus, tingkatin yah jgn samoe orng orng kecewa. makasih dana respon cepat nya✌😁",5,positif,netral,False,negasi
+6527030b-78ef-489a-8824-e7b53f63bc89,"scam, pengguna lama transaksi terus menerus, beli pulsa belanja bahkan top up game, dana cicil sampe saat ini blm ad info resmi pengajuan lolos, kocak bgt udh 2 bulan ini ttp gabisa, jgn nyari untung sendiri dong, minimal bisa dipake juga fitur nya, dsr scam",1,negatif,netral,False,sarkasme_atau_mismatch
+8c668e4d-a9c5-4954-98b9-9bda49504b5d,"katanya jika dana cicil telat bayar maka harus menunggu 50 hari, lhaaa saya ampir 4 bulan lamanya limit dana cicil saya masih dibekukan , bener bener gak berguna fitur fitur dana ini",1,positif,netral,False,negasi
+956f1577-785a-4ec1-b3c0-0536ba774153,"kenapa dana nggak bisa sistem pembayaran ,saya isi dana Alfamart tapi bukti bayaran sudah saya dibuang,, tempat lain, bisa sukses,saya beli kue' kering, orang sedang menunggu saya , nggak bisa, saya cari tempat bayaran lain, bayaran",1,positif,netral,False,"negasi,aspek_ganda"
+9c4f7ba2-320a-44b9-a0ce-ca4978d5c587,"fitur dana cicil nya tolong di perbaiki, saya sudah melunasi cicilan tapi dana cicil saya masih di bekukan. tolong perbaiki metode pembayaran dana cicil saya",5,positif,netral,False,aspek_ganda
+74e5a6db-7949-42b6-9674-589e257e7745,penambahan kartu sudah tidak bisa kah?,5,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+468463da-86e1-4536-8c9b-f8f138311b99,Apa sih dana ini mau top up game aja nggak bisa malah bilang hal mencurigakan iya gue tau dana ngawasin gue iya nggak sampai jegah gue juga ini alasan gue nggak suka pakek dana lebih milih Gopay cobah aja yang top up pin gue saldo nggak salah amit amit pakek dana,1,positif,netral,False,negasi
+779b45e5-a873-4bb6-a5dd-d5af15b56e89,kenapa blm bisa dana cicil saya,1,negatif,positif,False,ambiguitas_umum
+ca70e71b-fd60-4152-b827-3cdc04623e76,Katanya jaringan tidak setabil terus,1,negatif,netral,False,negasi
+3801e6eb-1ae9-43c6-a215-1c0e0f7ec33e,kenapa dana cicil aku di bekukan,5,positif,negatif,False,ambiguitas_umum
+aec46eec-c3b5-4c94-9405-733076858f08,banyak penipuan dikira verifikasi sama admin cs dana eh penipuan.. untung cuman 200rb uang engga kembali minta lagi 600rb.. semoga aplikasi ini tidak terulang ke hack atau bisa dibajak yang lain semoga bermanfaat ketemu nanti di kehidupan selanjutnya.,1,negatif,netral,False,"negasi,aspek_ganda"
+a44c60d8-cb1e-492c-8c6d-9d96c2007dcc,"Fitur dana cicil tidak saya tidak bisa di gunakan, sayang sekali. Apa penyebabnya",5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+21932f50-caf6-494d-9a18-ccc1ab66388f,knpa dana gangguan tolong segera di perbaiki min...,5,positif,negatif,False,ambiguitas_umum
+ddc3b10a-2043-4ce6-9811-4ea8000fe818,limit dana cicilnya pelit amat. dana inatan ju gx ada limitnya padahal transaksi sudah banyak,5,positif,negatif,False,aspek_ganda
+451736d3-51df-454b-b420-31bbfb69ee29,kenapa sering kali maintance akhir akhir ini,3,netral,negatif,False,ambiguitas_umum
+4e370e51-e67c-43a7-bac6-6297e4423c78,"UDAH GAK LAYAK LAGI BUAT TRANSAKSI, TIAP HARI GANGGUAN, SALDO KEPOTONG TAPI GAK MASUK!! YANG PALING BENER EMANG MAKE GOPAY AJA, DANA GAK LAYAK!",1,netral,negatif,False,"negasi,aspek_ganda"
+3f824898-fee5-4694-b096-711e22b702e8,"eror terus, transaksi sukses saldo sudah terpotong tapi belum masuk. apk cacat",1,netral,negatif,False,"negasi,aspek_ganda"
+aec24719-4acf-4b0d-bc17-2c0d6fbf2b84,mengapa gk ada tulisan keamanan data,1,negatif,netral,False,negasi
+881d7d07-244c-4cf0-9649-d86afe176951,"aplikasi kagak jelas saldo gw tiba-tiba ilang, bikin laporan juga kagak ngaruh bukannya ngebantu malah pembayaran berhasil apaan coba, stop udah gw pake aplikasi ini mulai sekarang",1,negatif,netral,False,ambiguitas_umum
+e6855fe8-63b9-47d4-82f1-c1fd7de7b89e,kenapa suka sulit buka aktivitas,5,netral,positif,False,ambiguitas_umum
+48535f94-c43d-4896-a592-c56f92e51397,dana banyak kali sekarang pemeliharaan sistem...di saat malam pula lagi....kenapa gak disaat dini hari,5,positif,negatif,False,negasi
+07a2cc15-d9eb-4d08-b42d-0789e9058b53,mau hapus akun saja ribet banget verifikasi wajah nya,1,netral,negatif,False,ambiguitas_umum
+6cbe7302-b1e9-432b-8e96-19676422baaf,udah pilih opsi nomor tidak aktif masih maksa krm otp via SMS,4,positif,negatif,False,negasi
+a94a9494-0c56-4b4a-94e2-eb6afb63442a,aplikasi dana memang tidak merugikan dan cara transfer uang lebih cepat dan tidak rumit,5,netral,positif,False,negasi
+837bab94-26ad-48ae-bbc1-e271324d8a9b,hallo kk mohon bantuanya saya punya aplikasi DANA pdana Bagian DANA CICIL KOK ngga bisa ke buka yah terus kalau ngga bisa kebuka gimna saya mau bayar tagihanya ?,4,positif,negatif,False,ambiguitas_umum
+784f575c-9171-4ba9-b407-e31650e1668a,"mau upgrade ke dana premium ga bisa2, padahal jaringan bagus pas mau update loading trus ga bisa. pas transfer lewat QR jg gagal karena gara2 sedang bnyk org yg sedang transaksi katanya 🙄",1,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+5c4e7564-1c6b-428d-ad84-ae84809cd745,"saldo ud balik, sistem ud normal, kaga ada notif alipay+ lagi, setelah ku instal ulang, ty admin the best",5,positif,negatif,False,ambiguitas_umum
+e1fd8f7d-68aa-4ccc-8917-4228b02ba441,"gajelas banyak bug, suka delay, kadang gabisa kirim ewallet benerin dah tuh apk klo abis update gajelas mulu",1,netral,negatif,False,ambiguitas_umum
+b8f7e238-020e-4cb6-8275-c324eaa1f00e,kenapa dana cicil saya g bisa padahal udah nunggu 1 tahun lebih,1,negatif,netral,False,aspek_ganda
+27771c66-5829-400a-9cda-d9b650c8c978,"dana adakah aplikasi terbaik, kenapa harus ada biaya admin pas transfer uang😔",5,positif,netral,False,ambiguitas_umum
+dd59d4f9-daff-460b-975c-af53b4e0a626,"apa ya, ini kok dana nya aneh harus verif wajah saat login? biasanya kode kan?",5,positif,netral,False,ambiguitas_umum
+6c41a0f8-2105-47fc-865c-18cccb5e07c8,kecewa saya top up ke dana dari agen udah sukses tapi di dana gc masuk masuk dari kemarin sampai sekarang Chet cs gc ada solusi sama sekali kesel dulu suka pakek dana eeh sekarang malah di giniin dah sakit butuh uang malah gc masuk kesel padahal saya chek ber kali kali no sama pun,2,positif,netral,False,aspek_ganda
+019b146a-f292-4c3c-bd5d-66a9b1f92fcd,"knp ini aplikasi dana tiba "" di pulih kan sdh berapa kali coba tdk bisa",2,negatif,netral,False,negasi
+97db6984-423b-4d58-8e96-5471060853c7,"knpa punyaku kode QRnya nggak fungsi,nggak tersedia",5,positif,negatif,False,negasi
+0919affb-ad30-4b4c-a8a3-d6f327aea9c6,"aplikasinya bagus mudah di pahami buat pemula, atau yg mau jualan pulsa token secara rumahan,, tapi sering gangguan tolong lah di perbaiki jangan gangguan mulu kasian kita yg gak punya dompet digital lain kalau mau transaksi gangguan gini",3,positif,netral,False,"negasi,aspek_ganda"
+5e65f9af-8087-4108-b232-1e59eddd251c,tidak ada fitur dana cicilnya padahl sudah premium akun saya,1,netral,negatif,False,negasi
+c415c57a-08c4-4d55-b692-491e7343ca82,hati di dana jangan buka dana cicil... nanti saldo kita akan terpotong sendir sebesar 11.200 setiap 1 minggu sekali...padahal tidak ada meminjam,1,netral,negatif,False,"negasi,aspek_ganda"
+e09b79ac-42e5-4677-a1bc-64724b2fdd92,Diana bukan kasih solusi malah tambah ribet,1,negatif,netral,False,negasi
+97d4dc81-109d-4108-aa28-ea8ce459db38,sudah lama pakai dana bagus,5,netral,positif,False,ambiguitas_umum
+6e94ac93-ff7c-4fef-a668-b7608246f9ec,tapi ko GK mau dana cicilnya,5,positif,netral,False,"negasi,aspek_ganda"
+dd737e9e-d14f-4de5-815a-69a76139e994,"HALLO kak admin kenapa dana sangat sulit,kalau bikin akun baru,karna akun yg lama terblokir/lupa no yg lama hilang",1,negatif,netral,False,ambiguitas_umum
+2a7702b9-28d5-4619-93cd-5d1397ebea21,tolong lah. kalo emang lagi eror g bisa transaksi mending di buat transaksi gagal aja. ini udah keseringan pas transaksi saldo kepotong tapi g masuk di rekening tujuan. udah berkali kali kaya gitu dan gak ada pengembalian dana.,2,netral,negatif,False,"negasi,aspek_ganda"
+d70d4d57-ae1f-4d35-a058-605db58404d3,sebenarnya fitur dana cicil di akun saya kegunaannya apa kalau ga bisa dipakai..mohon buat apk dananya diperjelas ya..saya juga udah banyak keluar uang disini..katanya syaratnya harus terus isi ulang selama sebulan setelah di variasi fitur dana cicilnya..tapi udah 3bulan ga ada juga..jadi buat kalian tolong diperjelas,1,netral,negatif,False,"negasi,aspek_ganda"
+744a07c2-e524-452a-89b5-60bcd4d00365,transaksi sering gangguan jika untuk transaksi pembelian mendadak tidak bagus KLO sering gangguan bikin GK nyaman walaupun transaksi sekecil apa pun KLO sering gangguan sih tidak nyaman,3,positif,netral,False,negasi
+2b471690-6fc4-41bb-acfa-1c7afd1d113f,tolong dibenerin lagi masa stuck di logo kalo buka dana bisnis,3,netral,negatif,False,ambiguitas_umum
+c67b0fc4-c229-48a6-a267-84c6629a5079,"proses refund lama,tidak cepat tanggap",1,netral,negatif,False,negasi
+d48d8d1a-a54b-424e-aae7-778a632c3059,"Kalau top up jangan potong saldo lah, udah duit paspasan juga malah di potong dalam aplikasi",3,positif,netral,False,negasi
+c3cf5387-bb56-4ea5-a76c-f382a99636cd,mmtap,3,netral,positif,False,ambiguitas_umum
+346628f4-f70d-4193-a603-b8c07a96221e,dana transaksi ko sa bisa di buka tolong perbaiki dengan bnr,2,negatif,positif,False,ambiguitas_umum
+1fc6ef27-7d95-4069-a11a-a930b4739631,bagaimana ini akun dana ku gk bisa dipakai buat isi token dan pulsa layar putih gitu aja padahal jaringan ok normal lancar.,1,positif,netral,False,"negasi,aspek_ganda"
+a80bcd5e-de9b-4cfd-a3ef-5f56112f251a,"Maaf ya aku kasih bintang satu,karena saya mau ganti alamat Gmail di DANA, tidak bisa, error terus.. tidak bisa terhubung.. terima kasih..",1,negatif,netral,False,negasi
+df93f857-98bd-4445-82b4-43ae77b206fb,tolong percepat perbaikan saya mau liat aktivitas tapi gak bisa tolong segera d proses dengan cepat,1,netral,positif,False,"negasi,aspek_ganda"
+d282d698-f5c4-43d2-8d52-688e367dab2f,ini dana kenapayah transaksinya tidak kelihatan,5,positif,negatif,False,negasi
+c28d4618-90e8-4f50-bea2-7b53ce0a6f82,dana instan bisa diaktivasi,5,positif,negatif,False,ambiguitas_umum
+587040d9-5f19-4b59-a7c9-89337be0326e,"tiba tiba ada tagihan dana cicil, gaje",1,negatif,netral,False,ambiguitas_umum
+267fca2c-b2c2-4814-a43b-09b1f108cfa7,min dana lagi knp ya tadi saya abis tf trs ad bunyi gtu tapi di history ga ad tapi ke cancel tapi dananya blm balik juga,4,positif,netral,False,"negasi,aspek_ganda"
+6bb18c5c-63f2-4977-ac4d-e1d4efd4e5ef,dana hilang terus padahal cicilan gak ada kacau ni,4,netral,negatif,False,"negasi,aspek_ganda"
+828dff87-cb87-4d8f-a00a-70fec1b99738,untuk sementara segini dulu karna saya blm yakin keamanannya,4,positif,netral,False,ambiguitas_umum
+ae8e523d-aa18-4eea-9824-95b6fadad26a,"parah dana....dgn mudahnya bisa ganti pin tanpa di kaitkan dgn kode otp ke no TLP yg bersangkutan, gampang bgt di bobol nya, utk pengguna yg lain hati2 ya",1,negatif,positif,False,ambiguitas_umum
+4fba9785-7594-4f61-9cc2-7797f6c67fd6,limit dikit aja ketakutan,1,netral,negatif,False,ambiguitas_umum
+31a7507b-2027-41f2-8544-17a2bbe9bf8a,gara gara telat bayar dana icilnya gk nisa di pake lagi padahak udah lunas,3,netral,negatif,False,negasi
+c90b4aea-73a3-4d1e-977a-23bc5496d7cc,knp tda bisa terbuka detail transaksinya.. g jelas,3,netral,negatif,False,ambiguitas_umum
+5bfe3f2c-b025-428d-a10b-fb6e7d8329e0,"jaringan nya sangat buruk, dan keamanannya juga sangat kurang",1,negatif,positif,False,ambiguitas_umum
+b3da4807-b0ea-4f7d-975b-3f2f988e667f,"aku isi kuota di sini uangnnya ke ambil kuotanya ga masuk, udah chat provider di suruh tunggu 2hr sekarnag udah 2 hr gada apa apa,uang ga balik kuota ttp ga masuk gimana sih bikin kesel gamau lg ngisi disini, harusnya sih kasih bintang 1 tp kasian",2,negatif,netral,False,negasi
+fc2fea60-a1a8-4723-9ae4-e77bada961de,"benci banget ini aplikasi dana,Setiap mau masuk aplikasi selalu kepental / porce clos layar,selalu mental dari aplikasi,Tolong perbaiki lah dana, selalu kayak gitu",2,negatif,netral,False,ambiguitas_umum
+38d68dc4-577e-4f3d-a71d-a5da2020c3ab,"ini gnna laporan saya ko ga bisa saldo masih gede lagi udh laporan tapi ga di tanggapi pas di telepon call centernya malah ga aktip aneh,percumah suruh dm juga lama di tanggapi",1,negatif,netral,False,"negasi,aspek_ganda"
+a7ccb603-8657-4aef-962a-f465d5c6a972,"puas banget pake dana cuman gak bisa buat pinjaman saldo,pdahal limit gua dahgede",5,netral,positif,False,"negasi,aspek_ganda"
+fb05c2c2-8adf-4619-9312-9a9360062bb1,gjls kadang,3,netral,positif,False,ambiguitas_umum
+cca0e4ec-4dcd-47dc-b3b6-64f52c5e46da,"aplikasi bobrok tapi jangan mencuri uang pengguna woi, saldo ku udah kepotong tpi di sblah katanya gk masuk, makin update makin ancurrr su",1,negatif,netral,False,"negasi,aspek_ganda"
+808049f7-008f-4bbb-a1ac-f1b78f42b1ca,emang enak bgt kirim kemana aja pake dana gampang mantap...,5,netral,positif,False,ambiguitas_umum
+279cb2c9-8f56-47d8-834c-92d9c13d2757,ngerik apk dana ini saldo saya 900rb hilang nggak tangung jawab sama sekali,1,negatif,netral,False,negasi
+61f2a414-2bcc-4a7a-88d0-c17e97082f57,"kalau pesanan nya gak bisa di proses jangan di berhasilkan di belakang, saya yang nomboki kalau sangkanya gak bisa beli, saya bikin transaksi baru trus yang di sangkanya gak berhasil ternyata berhasil",1,negatif,netral,False,negasi
+fbda8cf2-586c-43a3-8f60-3b74a3a86ca4,"kebanyakan gangguan, bug dan lain lain...sangat sering terjadi, harap segera perbaiki sebelum member pada pindah. terima kasih",1,netral,negatif,False,ambiguitas_umum
+317fe412-88e4-4150-a9a7-54a6f13f99be,update trs ga pernah ketinggalan tapi apa apa masih lemot kata gw mah perbaiki tuh apk nya bukan sibuk update event trs,1,negatif,netral,False,"negasi,aspek_ganda"
+7129e1fe-4091-4a35-847e-5b639c1ef11d,"saldo ada, tapi kenapa transaksi selalu gagal?????????????? sia sia dong duit saya di dana kalo bayar aja gabisa, saya sudah coba banyak kali tetap hasilnya sama TRANSAKSI GAGAL. KALO DISINI BISA TUNJUKKAN BUKTI, UDAH SAYA TUNJUKKAN.",2,netral,negatif,False,aspek_ganda
+f2ad01d6-8ea4-4ed6-9835-57d91853fc6b,"apl dana sangat membantu dan bagus banget buat transaksi keuangan tapi dua fitur dana malah menghilang tiba tiba dan gak muncul padahal sangat penting buat saya sudah tanya cs nya malah gak ngambung jawabannya dan gak memuaskan, tolong harus bagaimana yaa cara memunculkan dua fitur yang tiba tiba hilang itu",5,positif,netral,False,"negasi,aspek_ganda"
+ee05a37e-8d71-4092-ac1a-8ea53deccc55,"dana nih kadang kayak apa ya tolong lah kadang aku mau bayar udh masuk pas liat bukti transfer nya bermasalah, kayak gini tuh menyusahkan orang tau ga sih katanya di percaya",1,negatif,netral,False,negasi
+4f1ae5da-be4c-4148-a756-0c96e6eeb6ba,"VITUR #DONASI HAPUS SAJA TOH TIDAK LAGI BISA BERFUNGSI UNTUK KIRIM DONASI. KLIK ""KIRIM DONASI"" TIDAK BISA. JD APA GUNANYA VITUR DONASI",1,netral,negatif,False,negasi
+541c1244-c83f-4f56-a0ab-0e32e1d8a827,kembalikan dana instan w.. kenapa dibekukan sementara klo kerja yg bnr jangan kek gini korupsi lu kembalikan dana instan w cepatannnnn,3,netral,negatif,False,negasi
+591132f6-0aea-458c-8dc9-12feaeadf3f3,"buruk sekali pelayanannya, komplain dari awal skin snorlax nggak bisa diklaim sampek sekarang belum dibenerin. sudah 5x komplain jawabannya sama saja, suruh clear chace, suruh kirim screenrecording, dan case close sendiri tanpa penyelesaian.",1,netral,negatif,False,negasi
+434dbe0b-bd0b-4d72-b0e9-ff71a8610597,baru kali ini.mau transaksi muterrrrrr trus. bikin pusing...,3,netral,negatif,False,ambiguitas_umum
+941c6f4d-7d7b-4d84-bb80-a075156f0e83,"aplikasi paling jelek menurut ku, mending simpan uang di shope atau seqbang dah.",1,negatif,netral,False,ambiguitas_umum
+6a86692b-3940-4617-80d3-4a5d974fce72,memudahkan pembayaran online tidak ribet dan sangat cepat,5,netral,positif,False,negasi
+456e35d7-7a95-42f2-9f93-3e682f0ec22f,"transfer ke bank lain kena biaya admin 500+2500= 3000,padahal transfer cuma 11 RB jadi total menjadi 14 RB..aplikasi lain SDH gratis spt gopay,seabank,superbank ..parah nih dana, ketinggalan zaman atau cari untung terlalu besar..alias biaya tersembunyi tapi terang terangan 😁😁",2,negatif,netral,False,aspek_ganda
+d5d00f2b-9e9a-43b5-aa8e-eb0c682a20d8,dana gangguan transaksi udh kepotong dana nya tapi blom masuk di aplikasi nya,5,positif,negatif,False,aspek_ganda
+21187b7f-1d72-4648-9aec-52e1ab3688b2,dua hari ini aplikasi ini AKTIVITASnya tidak berfungsi. jadi tidak tahu utk melihat uang keluar dan masuk.,3,netral,negatif,False,negasi
+3985bd71-cb6a-4a5f-bcf9-fe99d33dffd4,"aneh limit dana cicil masih di bekukan, padahal transaksi rutin pembayaran juga lancar",1,positif,netral,False,aspek_ganda
+7a5c4c01-2fec-4cc4-bbf5-60ef3e7f7736,Aplikasi dana saya tidak mau di buka,5,positif,negatif,False,negasi
+5fcdba08-f188-49a6-bcbc-3245f32f0af7,"aku abis transaksi menggunakan qriss jam 22.30an tadi untuk bayar di shoope aku beli 2 item dengan harganya up 200+ di dana sudah pembayaran berhasil dan saldo terpotong tapi di shoope nya masih tulisan belum dibayar, ini kenapa dana? aku tidak mau bayar2x karena kesalahan kalian!!",1,negatif,netral,False,"negasi,aspek_ganda"
+f9e55cb6-e7c8-4d41-94d5-cf7b6bb1c750,"busuk sekali apk dana ini ke amanan kurang, limit terlalu sedikit",1,negatif,positif,False,ambiguitas_umum
+c34789b0-bba3-4648-a39c-e291f882ea69,"ini aplikasi kenapa suka ngelag ya? padahal jaringan bagus,kadang juga pas di scrol ga mauu,makin aneh aja ni aplikasi!",1,positif,netral,False,"negasi,aspek_ganda"
+7ee2c038-11bc-4a84-a956-33bfbe401f08,dari kemaren GK bisa login dana,3,netral,negatif,False,negasi
+20fa6ee7-f030-442b-89b2-89bf5810b016,"24 Nov 2026 sudah bisa. Terima kasih🙏. Kemarin👉Setelah saya update terakhir (16-19 Nov 2026), kok saya tidak bisa akses menu ""Aktivitas"" dan ""RincianTransaksi"" ? Mengapa itu ? (HP saya Poco X3 Pro)❌",5,netral,negatif,False,negasi
+71360c9d-2e58-4a36-b5e6-a186a0cbd390,parah dana transfer uang ga masuk riwayat tidak ada tapi saldo kepotong aplikasi setan......yg blom pakai ga usah pakai,1,netral,negatif,False,"negasi,aspek_ganda"
+2e37279c-4c08-4b64-af5e-16a4cbf88deb,tolong ya kalo ada yang mau menghapus akun diusahakan secepat mungkin jangan lama².....saya udah hapus akun nunggu konfirmasi udah hampir 2 bulan...,1,negatif,netral,False,negasi
+095fb081-2548-4c36-b145-09bef5643bab,kenapa tidak bisa transaksi sudah berapa kali tdk bisa transaksi dana itu saya butuhkan untuk tebus obat orang tua saya dasar aplikasi gak ada hati muraninya,1,netral,negatif,False,negasi
+d29897ac-1635-4ce7-8d6b-5a9432dc4f82,"npa jdi jlk bgt si dana,, top up gamsuk²udh 3hri pdahal statusnya berhasil,, minta bantuan ke dana nya malah gada solusi nya kesel bgt",3,positif,netral,False,ambiguitas_umum
+0c0183b5-f858-47f3-af0c-8a8c3c039b81,suka nge bug sendiri kadang lgi mau tf apk keluar keluar sendiri,1,netral,negatif,False,ambiguitas_umum
+da370a57-be84-4339-8569-8e76868c155c,"ke close mulu kalo udh pembayaran gimna nih dana, makin rusak aja sistem nya",5,netral,negatif,False,ambiguitas_umum
+e4cb0077-e85a-4a85-bf2a-0c6656744733,"meskipun masih ada beberapa bug yang belum diperbaiki, tapi gw gak ngeluh tuh",5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+475425af-61cd-43dc-9d23-48be04475a49,"apk nya lagi miskin, masa isi saldo ga masuk un instal aja, ganti pake apk sebelah, apk nya bangkrut",1,netral,negatif,False,negasi
+2c81c77c-4cef-48d0-bf7e-eca6bc091688,"Aplikasi dana digital yang paling sering Bermasalah.. Saya saranin buat semua, mending pakai Aplikasi lain saja",1,netral,negatif,False,ambiguitas_umum
+0d98051b-0dda-4ba0-b14d-0bfb52987f42,tidak ada menu dana herogo,1,netral,negatif,False,negasi
+2a05804b-eb60-4aad-b825-f11191179a26,"Kenapa Aplikasi Beta Selalu Penuh,Mohon Tambahkan Quota Untuk Sistem Beta Nya",5,positif,negatif,False,ambiguitas_umum
+2a60b785-07de-42cd-86ac-14b53e56a006,bangkrut lu?,1,negatif,positif,False,ambiguitas_umum
+af385034-7354-47c5-ab6a-12b1c77c2ec6,setiap hari setiap jam kami selalu mendapatkan notifikasi mengenai alipay alipay sungguh sangat mengganggu kami. tolong hentikan promo alipay alipay inii trimakasih,1,negatif,positif,False,ambiguitas_umum
+727940da-0050-4c10-8669-73d9a2624612,"dana ini kenapa sih, ngetransfer tulisannya berhasil tetapi saat di cek di tujuan malah tidak ada. ini maksudnya gimana coba, itu uang loh",1,netral,negatif,False,"negasi,aspek_ganda"
+1154ab01-a5a8-44a4-b562-34785cabc92e,perbaiki aplikasi dana,1,negatif,positif,False,ambiguitas_umum
+39759903-69b9-4adc-a329-04b4b6668301,dana kenapa si ada bacaan saldo di proses mlu kalo kita kita lewat qris padahal udah 5 hri lebih pdhl duitnya lg butuh malah ngendep di proses kocak bngt dah,3,netral,negatif,False,aspek_ganda
+ea3a7b14-e56d-4862-ade5-362acac842bb,padahal mukanya sama tapi ko ga bisa sih verifikasi wajahnha bikin kesel,1,negatif,netral,False,"negasi,aspek_ganda"
+65633482-1bd6-46b5-9c63-4bc141de2e61,apk apa kayak gini senak nya narik saldo padahal ngak ada pembayaran lain sekali di tarik 50ribu,5,positif,netral,False,aspek_ganda
+c2bf942c-d675-46f3-8feb-fa57c7875412,sering bufring gak mau masuk detail,3,netral,negatif,False,negasi
+4a2a09b9-0a82-4ff8-a96b-e0a2768d9d83,fitur dana instant sudah ada knp belum bisa di pakai padhal udah semua persyaratan,5,positif,negatif,False,negasi
+35ad1a8b-f37c-41b9-aeb5-f059bfd2a335,"Makin kesini makin ga jelas. Transaksi dua kali, masukin nomor sebelum mulai transaksi udah di cek dua kali nomornya udah bener, tapi pas selesai transaksi dan di cek nomor tujuan ga sesuai sama yang ditulis dan bahkan ga masuk sama sekali. Gimana si..",2,negatif,netral,False,"negasi,aspek_ganda"
+5dac5bfe-ca13-4fa4-bfe4-bb7fa36ed0eb,potongan trus,4,positif,negatif,False,ambiguitas_umum
+b0faebc8-f153-447a-b898-0b5ae1a9c36f,"aplikasi celeh tiap hari update bukanya tambah baik malah ngebug semua udah hampir 1 bulan semua menu ngak bisa digunain, seharusnya developer kalo ada masalah pada sistem nya harus ada pemberitahuan dong kepada pengguna biar ngak pada panik mana semua pusat laporan ngak ada yang bisa dihubungi.",1,negatif,netral,False,ambiguitas_umum
+b83bb8b1-7c42-48d6-96b2-d6695d884d19,aplikasinya bagus dan tanpa bug dan iklan. yang minusnya hanya di dana cicil ada limit tapi dibekukan 😮‍💨,5,netral,positif,False,aspek_ganda
+f8f9b88f-5c37-4fa6-ad7f-427e1bb6d876,"saya kecewa karena saya sudah sering dan sudah lama pakai dana tapi dana cicil saya di tolak terus padahal saya tidak punya tagihan apapun bahkan sudah memenuhi semua kategori untuk menggunakan dana cicil, mohon perbaiki sistemnya agar dapat melayani dengan baik",1,negatif,netral,False,"negasi,aspek_ganda"
+710b62f9-c73e-4095-871d-6f5506dd2773,gw bli kuota mau bayar pake dana eh malah suruh ada internet kan gw mau bli kuota baru ada internet nya,1,negatif,netral,False,ambiguitas_umum
+0c9c7505-46b9-4fdf-8b62-6c9fc98320fd,"semakin hari semakin besar jumlah RAM nya, padahal ada 3GB lebih untuk ruang update, dan cuma butuh 250MB. Tapi harus hapus lagi dan lagi. Untuk hal lain okelah. BTW, harga pulsa listrik agak mehong yaa",5,positif,netral,False,aspek_ganda
+f988823a-199a-4339-8309-d609dadb460a,saya kasih 4 bintang dullu sampai masalah aktifitas di akun dana saya bisa di akses lagi. karna bukan di satu akun aja saya tidak bisa akses ke aktifitas nya. kalau buat yang lain lancar aja tapi pas mau cek aktifitas malah gak bisa dan ini udah lebih dari seminggu.udah lapor gak da perubahan,4,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+84e6767f-6d02-45bc-945f-44ce1862301a,dana cicil kadang bisa kadang dibekukan padahal pembayaran lancar aneh,1,positif,netral,False,aspek_ganda
+31094e16-3746-4876-aad4-a496d789b656,afk sih bgus cman gbsa pkai dana cicil jdi gk guna,1,negatif,positif,False,negasi
+7ffbce28-1f7a-4e8b-8462-60221334eb76,pasti setiap update ada aja gangguan,4,netral,negatif,False,ambiguitas_umum
+14e52419-e7f1-461d-8fe7-66ae62f62d5e,dana selau terhenti,3,netral,positif,False,ambiguitas_umum
+a443e8ae-14f7-4922-8834-4abec5f0dcb7,aplikasi banyak gangguan hamuy,3,netral,negatif,False,ambiguitas_umum
+7ef7dfe4-e0f9-4b9d-9922-b21d53131379,"dana anehh,buruk,jelek,mau top up ke El wallet malah GK bisa terus duitnya udah hilangg yang ada disaldoo,harus nunggu 3 hari baru dikonfirmasi lagiiii,buat orang tambah susah ajaa,bikin kerjaan tambah ribettt kalo kek gini siapa yang mau tanggung jawab coba apa lagi uangnya dibutuhkan sekarangg.tolong diperbarukan lagiiiiiii",1,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+2481c56e-37a8-4ff2-8c43-62c4a09db22c,sangattt burukk,1,negatif,positif,False,ambiguitas_umum
+4a4e621d-adb6-4e72-a325-49df6e5cc801,Notifikasi promo dll udah dimatiin langsung dari aplikasinya tapi kok masih muncul?? maksa banget buat buka dah,3,netral,negatif,False,aspek_ganda
+470dfc85-97fb-4c76-ba99-364da3e0eab5,saya kurang puas menggunakan aplikasi dana karena saat saya ingin top up saldo untuk X7 Game malah terus mengalami kendala padahal Wi-Fi lancar² saja terus sekalinya mau bayar proses pembayaran malah gagal padahal belum ngapa-ngapain kena dibatasi sama pembayaran gagal,1,positif,netral,False,"negasi,aspek_ganda"
+6ac2e185-fd8f-4606-bfa8-149e5ccd845c,disaat mau cepat selalu gangguan... parah makin banyak pelanggan malah menurun kualitas pelayanan,1,netral,negatif,False,ambiguitas_umum
+3df7e731-14d3-4471-b1ca-f90613b7f4af,"terlalu banyak maintainance nya,tidak bisa tf dan qris beberapa kali",1,negatif,netral,False,negasi
+68addf92-261d-4b87-ab91-192a0780d597,"min tolong perbaiki lagi apk nya mau x error jaringan padahal kuota masih ada.sering saat mau bayar listrik gak bisa ,tolong di up lgi min",5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+78dad9b3-ea7e-4019-a920-eceea7326071,"udh brpa hari dana cicil gak bisa d buka ,,bgtund upgrade Mlah skarang gak ada dana cicil,,bgmana bisa byar klau GK ada,,jgn salahkan kita nanti d kira GK mau bayar ,,brpa hari Mlah hilang coba perbaiki terima kasih",2,netral,negatif,False,negasi
+fafda997-e978-454b-ba73-3ac20abc1974,kenapa sekarang dana ga bisa diandalkan. padahal aplikasi dana hampir di pake semua orang di dalam negri.mudah aman. sekarang lebih sering gangguan. dikit dikit ga bisa transfer dikit dikit gangguan. jadi ga jelas gini.,1,positif,negatif,False,"negasi,aspek_ganda"
+32fd37db-b288-40a9-b604-7a6523e0a515,suka eror tidak bisa melihat aktivitas,1,negatif,netral,False,negasi
+73900d21-a4e5-464e-9170-4c309041384e,"aplikasinya jadi bobrok banget, semua menu di persusah",5,positif,negatif,False,ambiguitas_umum
+719d3866-14d3-468c-944d-d996b8211c10,pakai dana enak tidak ribet,5,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+0c731943-1a0a-43e9-ae5c-97a5af5678c1,"gimana caranya. saya masuk ke akun saya.sedangkan no saya sudah tidak aktif.harusbmasuk kn otp. ketika permintaan ganti no tapi tidak bisa lngsung masuk ke akun walaupun smua prosedur sudah saya jalankan seperti scan wajah,no pin dan otp dari no baru trsebut mohon bantuan nya",1,negatif,netral,False,"negasi,aspek_ganda"
+23729f65-aeea-4516-ac68-1b6cb23e5653,"dana cicil sudah di bayar lunas tapi tidk bisa di gunakan,mendingan sekalian hapus aaja itu dana cicil min",1,negatif,netral,False,aspek_ganda
+955d6a69-5b43-4ebf-9fd0-9fddf6a38219,"Tolong dibenerin aplikasinya,semakin lemot aja pdhl banyak yang menggunakan",2,netral,negatif,False,ambiguitas_umum
+0f905aeb-46d7-4829-a0e5-19df8f8e238d,"Aplikasi makin lama makin aneh. Dana cicil sudah dilunasi tepat waktu tiba² pas mau butuh dipake malah gabisa dengan alasan ""Limit Dibekukan Sementara"" padahal gak pernah telat bayar , Limit juga belum kepake sama sekali",1,negatif,netral,False,"negasi,aspek_ganda"
+cece68d9-bb50-437d-9380-5fbea4ce5816,Saya kasih bintang noll karena dana melakukan penipuan saya melakukan transaksi qris lewat dana riwayat transaksi berhasil tapi uang saya tidak masuk di rekening bank atau merchant sudah buat laporan sudah 1 Minggu TDK ada tanggapan dasar aplikasi penipuan saya akan buat laporan ke OJK bahwa dana melakukan pencurian dan penipuan.,1,negatif,netral,False,"negasi,aspek_ganda"
+e19c0e39-840e-4922-8091-06fcdbf6935e,mengapa sering kali gangguan kalau mau kirim jadi gk nyaman dan menunda nunda waktu tranfer,4,positif,netral,False,negasi
+8985127b-2592-41a9-b1bd-0fe31d1b5c90,Semakin hari aplikasi ini semakin tidak jelas..jangan pernah simpan uang dengan nominal besar. gangguan tiba2 menghilang,1,negatif,netral,False,negasi
+207c3687-5014-408f-87e9-df79841f661e,"aplikasi payah sampah niru niru shopee, berat banget, bukannya mempermudah mempersusah yallah, ampun pindah ke gopay aja dah.",1,negatif,netral,False,ambiguitas_umum
+b564355c-be44-4d54-8a9b-4aa40e82463f,"Bisa Daptar Dana Cicil tapi tidak ada cara menonaktifkan nya kembali , payah",1,netral,negatif,False,"negasi,aspek_ganda"
+418d274e-50cf-488b-9142-659f50287164,"Saya menggunakan Samsung Galaxy Tab A11+ SM-X230, Android 16, Play Protect tersertifikasi. Namun Google Play menyatakan perangkat tidak kompatibel untuk aplikasi DANA. Mohon konfirmasi dukungan perangkat ini. saya chat diana: jawabannya belum ada informasi masalah kompatibel. kirim email. suruh telpon cs. telpon cs jawabannya suruh restart tetep belum bisa.mohon bantuan",5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+6d54d24c-3d4e-435f-b97f-6ff7d3da9c81,saya tf pake qris Rp 60040 tapi tidak tercatat di mutasi keluar. tapi saldo saya sudah berkurang. dan uangnya pun blum diterima penerima yg saya tf. di dana saya tiba2 riwayatnya hikang semua. gimana doang?? tolonglah dibantu,1,negatif,netral,False,"negasi,aspek_ganda"
+8012e2ef-df16-4cb2-b6cb-883e004a2f2f,"APLIKASI SAMPAH! JANGAN DOWNLOAD KALO GAMAU KEHILANGAN UANG DISINI! UANG SAYA GABISA DI PAKE, PADAHAL ISI SALDO ADA 50RB",1,negatif,netral,False,"negasi,aspek_ganda"
+151d594d-cb8b-4cfa-9da2-f57739484099,sering ngeeg,4,positif,negatif,False,ambiguitas_umum
+61d76715-89c6-4a42-987a-b1062e9a3a11,"kenapa detail transaksi nya tidak muncul padahal udah hapus cache, restart hp dan sinyal udah lancar + 5G kenapa tidak mau terbuka detail transaksinya",1,positif,netral,False,"negasi,aspek_ganda"
+f2e4be0a-d533-4014-b108-b9e462072322,"aku mau klaim A+rewards roblox, tapi kok loadingnya lama banget, padahal jaringan nya stabil, mohon diperbaiki ya.",3,netral,negatif,False,aspek_ganda
+098c7ddd-7966-4a6c-aa6c-2e5fb39bb766,"mau verif rasanya kayak pengen pecahin kepala, udah bener masukin data sesuai KK, tetep gabisa, apcb ni apk gajelas, udah verifikasi foto ini itu tetep ditolak badahal udah pas, bangke buang aja ni apk",1,netral,negatif,False,ambiguitas_umum
+43c8554a-b43d-42a1-897c-bb1ca58643c0,lamaa bangett perbaikannya ngeselin bgt cok,1,negatif,positif,False,ambiguitas_umum
+9900082e-0c34-4eae-a313-54675d6f0844,tolong lah sekarang kok mau buka dana cicil dan mau ngecek riwayat transaksi aja kok gak bisa selalu stuck terus..gimana ini..tolong beri penjelasan,2,netral,negatif,False,negasi
+110cfaf0-8c42-4b78-b447-db49449ff077,menu dana cicil hilang,5,positif,negatif,False,ambiguitas_umum
+b46fba04-f85c-44dc-870f-22cc00c2297d,sangat puas tapi kok dana Cicil dikasih 25rb aja,4,netral,positif,False,aspek_ganda
+d0d607fc-295f-403d-89bc-acc195961ae4,pengalaman gua pas lagi di rumah sakit nganterin sepupu berobat gak bawa uang untung ada dana!,5,positif,negatif,False,negasi
+ebcd475e-f40f-4ec4-a8e8-0ac62976da33,"DANA, bagus...tapi tolong tingkatkan kapasitasnya aja,",5,netral,positif,False,aspek_ganda
+1ce4ac51-577a-41b8-b4e5-8cfee3754636,saya hanya kecewa saja alasannya ya ............?,1,netral,negatif,False,ambiguitas_umum
+a2a243ba-7bb1-46d7-aa4e-ea152265f863,"malam ini saya sangat ecewa , saya transaksi sampai 3x selalu gagal tapi saldo saya terpotong sebanyak Rp.450.000, dan siapa yg bertanggung jawab dengan ini , jika tidak ada itikad baik dari apk dana saya akan spam dan kasih rating bintang 1 untuk apk ini dan tidak akan mengubah keputusan saya sebelum saldo saya di kembalikan",1,netral,negatif,False,"negasi,aspek_ganda"
+fe527d2b-837d-4553-b7be-abf1a6cb1e76,"enak banget ada dana ini gak pusing"" mau TF",5,positif,netral,False,negasi
+38354e8e-7d19-4d2e-aa38-ff4085e3424b,"JANGAN COBA COBA GUNAKAN APLIKASI DANA INI,SEKARANG APK DANA INI UDH BERANI MENCURI SALDO TANPA IZIN ,,,DANA PENCURI ,CAPEK KERJA BUAT BELI MAKAN MALAH DI CURI SANA APK DANA YANG GAK ADA TANGGUNG JAWAB",1,netral,negatif,False,negasi
+c5a8fda3-bdd9-42a9-ac66-34416bd16d49,bikin emosi uang tiba2 kepotong 2 aja greget bgt bikin emosi orang,1,netral,negatif,False,ambiguitas_umum
+0b79bce5-ef34-4763-9690-87fa85490c9f,"tidak menerima kode otp, sinyal bagus, email aktif, no hp aktif, udah berbagai cara tetep gabisa... tolong diperbaiki, ada banyak saldo di akun itu",1,positif,netral,False,negasi
+ab137015-3feb-4186-8d2f-6e16839cf4b6,dana makin ga jelas transaksi 4X dana kepotong tapi yg di kirim ga ada masuk saldo.tolonglah pervaiki dan ganti kerugian customer,1,netral,negatif,False,"negasi,aspek_ganda"
+8147153f-e48b-4fd3-a14b-39ae4be36745,"saya baru saja melakukan transaksi qris,tapi saldo saya sudah terpotong dan saya ingin cek aktivitas transaksi saya tapi mengalami error di panel aktivitasnya",2,netral,negatif,False,aspek_ganda
+d51c66e1-d005-4073-91d5-9bfc2f6299e9,"semua hadiah di dana bersifat undian, pengundian tidak live, tau tau sudah ada pemenang, cuma iming2 doang agar bertransaksi di sini",1,negatif,netral,False,"negasi,aspek_ganda"
+99ad43a4-f4d2-4200-a00e-4b42cabc3b3e,kenapa dana bisa hilang uang km,3,netral,negatif,False,ambiguitas_umum
+a4446e32-ca14-4bc7-a4d9-2e1dd951c36a,"ka gimana caranya naikin limit dacil ya . padahal tidak pernah telat dan sering pakai apliksi dana .,",5,positif,negatif,False,"negasi,aspek_ganda"
+b822e89d-c7b3-4978-8878-35ef83d979ce,gak rumit prosesnya cepat dan bisa dapat pinjaman lagi,5,netral,positif,False,negasi
+efc8fc73-c921-4b26-af0b-03b4ee243424,mantap dan luas biasa,5,netral,positif,False,ambiguitas_umum
+e4789c22-a4a2-44d2-ad7b-30a51acecc3a,"notifikasi alipay nya spam, sering banget muncul",5,positif,negatif,False,ambiguitas_umum
+61a81b6c-920e-4ba0-9e0a-0d924d3a124d,ganguan terus,3,netral,negatif,False,ambiguitas_umum
+994bc17f-7a08-4487-a2d4-9d2d3f6b2601,mudahan selama pakai DANA akan aman2 aja,5,netral,positif,False,ambiguitas_umum
+b16f2079-6e5d-4543-b828-13b819b03533,"aplikasinya makin ke sini makin ke sana mulai gak jelas, mau bayar tagihan listrik aja menunya gak bisa di buka",5,netral,negatif,False,negasi
+106d1222-46fe-4b4c-b810-2fc68b2c6fd3,"sering kali transaksi beli paket data, data tidak masuk, tapi saldo berkurang, gak bisa kembali saldonya",1,negatif,netral,False,"negasi,aspek_ganda"
+8b64fd0f-1c80-4640-b444-9587c5bdd338,"anjirrr lakh baru sekarang dana gini amat dana cicil udah sering d pake belum telat jatuh tempo sebelum hari H nya udah lunas, pas mau d pake LG malah GK bisa di bekukan padahal GK ada yg salah kacow🤦",1,negatif,netral,False,"negasi,aspek_ganda"
+c978bcfb-a301-4b1a-918f-f3cdc91a7574,gajelas liat bukti transaksi aja bermasalah mulu kacaw,1,netral,negatif,False,ambiguitas_umum
+a785348e-0a30-4121-acda-06cbb93657bb,knapa dana cicil saya tidak bisa di gunakan kembali padahal tidak mempunyai tagihan yang lain,1,negatif,netral,False,"negasi,aspek_ganda"
+3388c54e-91ee-4c4a-9dff-fc0c0acefe80,tolong buat dana dibuat bisa transver saldo kesesama akun dana untuk akun yang tidak primium karena saya masi pelajar dan saya tidak ada orangtua sehingga tidak bisa urus ktp makasih,3,netral,negatif,False,negasi
+47692c5e-a123-465f-9906-8c313a9db49d,mohon jangan keseringan minta opdet,5,positif,negatif,False,negasi
+c88a4367-ea9b-4b92-aaed-64c4c4f6175d,kenapa hp saya dana nya ridak bs di buka ya kak.tolong di bantu ya.?,3,netral,positif,False,ambiguitas_umum
+39fa414e-bf22-4db7-8de9-6c681cba5cfa,Kenapa di app dana saya ada aktivitas tapi saat di klik GK muncul apa apa hanya warna putih aja. Dan ada dana cicil tapi di klik juga GK bisa ? ngeblank putih semua,1,netral,negatif,False,"negasi,aspek_ganda"
+fc6febd0-1c8c-4fd7-b18e-3cbd1c9ba583,Ko dana saya kga bisa ke buka ya knp,5,positif,negatif,False,ambiguitas_umum
+9be10bf7-4fc9-4794-9a62-8e9f1f9934ad,"muak error mulu, sistem sedang sibuk, sibuk apaan dahh lagi kerja kahh, dari kemarin kemarin gitu mulu,, sibuk sibuk giliran dana orang lain bagus, ga error",1,netral,negatif,False,negasi
+2255b0e0-fafb-4dcf-96ef-5762f0e5ac85,kbanyakan praturan,1,negatif,positif,False,ambiguitas_umum
+26661159-2f4e-4775-950c-9507d7219d4f,kenapa sekarang tidak bisa bayar pake kartu kredit padahal dulu bisa apa memang gak diperbolehkan yah skrg,2,negatif,netral,False,"negasi,aspek_ganda"
+97813de2-c5e5-47ea-bdcb-bd6239aacda9,ini dana cicil saya ko masih di bekukan padahal udah saya bayar lunas loh dan udah saya chat pia gmail tetep gk ada respon.,1,negatif,netral,False,"negasi,aspek_ganda"
+d2d3d463-18a1-4361-a765-aae0def7c55e,"ada aktivitas mencurigakan ni aplikasi sepertinya ada saldo berkurang sampai2 menu aktivitas tidak dapat dibuka padahal jaringan sangat bagus sekali, saran yang mau download pikir dua kali lagi.",1,positif,netral,False,"negasi,aspek_ganda"
+c5652e45-8ca2-48fb-b643-4c13eace3367,dana Selalu sigap dalam transfer,5,positif,negatif,False,ambiguitas_umum
+b83e1adf-c50c-45d7-9aae-df9f469d0941,Alhamdulillah dengan sering transfer dengan bank yang berbeda cukup ekonomis dan lancar terima kasih,2,positif,netral,False,ambiguitas_umum
+527eb68e-fd57-48e2-ac05-f449582c9942,"tolong tambahkan verifikasi ada berapa pilihan seperti lewat email atau nomor wa, SMS, masalahnya nomor masih aktif tapi email nya hilang disuruh login lewat email jadi gak bisa masuk ke akun dana tolong lah di perbaiki 🤬🤬🤬",1,negatif,netral,False,"negasi,aspek_ganda"
+b039fe6f-606d-4776-b874-bfb7973f96d1,percuma bayar dana cicil .buat pajangan doang dana cicil ga bisa dioake,1,negatif,netral,False,negasi
+02fd7457-805d-4ef5-aa8a-a104624be057,apakah gangguan dana hari ini,5,positif,negatif,False,ambiguitas_umum
+3b9f593b-fac7-4ced-a123-fc5b35a67efd,semakin menjijikkan,1,negatif,positif,False,ambiguitas_umum
+e397c88b-0870-437e-a180-4abca3e00549,kok bisa saldo dipotong tapi transaksi bermasalah uangnya pun hilang. tolonglah udah sering x kena begini,1,negatif,netral,False,aspek_ganda
+e82f1e4e-2d07-4792-91f0-4733be0ad8bc,kurang,1,negatif,positif,False,ambiguitas_umum
+d7dead55-2639-439b-976a-ba789927e713,"Aplikasi DANA saat di Update langsung kacau,. Saya Mengirim Uang 200 rbu, di Saldo Saya Terpotong Sesuai Nominal 200 rbu, tapi di Tunggu 2 jam Uangnya belum Masuk Ke Penerima,. Tolong kembalikan uang saya dan saya akan Uninstal Apk ini dan Cari Apk Lain.",1,negatif,netral,False,"negasi,aspek_ganda"
+c297320a-470c-41b6-aed6-64d374aeb9b9,dana ini sebernya mau nya ap sih dana instan gak bisa di tarik padahal bayar tepat waktu dana cicil juga limit ad tapi gak bisa di pakai parah emang,2,negatif,netral,False,"negasi,aspek_ganda"
+d8fb0bb2-2bfd-4135-8d26-fa68277619bd,dana cicil dibekukan setelah bayar tagihan 🤣,2,negatif,netral,False,ambiguitas_umum
+d4dbc58c-474d-4247-b939-5a29514982b9,setelah di update bukannya makin bagus malah makin busuk apk dana sekarang.,1,positif,netral,False,ambiguitas_umum
+8fcd938a-23c4-4245-9f5b-d15e73358421,gimana sih fitur dana cicil dan dana instan nya udah ada tapi dana cicil nya gada limit nya . tolong dong solusi nya ini supaya dana cicil nya keluar limit nya,5,positif,netral,False,aspek_ganda
+d32fcd41-f642-4330-b522-a53226c0161a,Lalot sekali.,3,netral,positif,False,ambiguitas_umum
+d5b18bfd-d146-4f64-8b83-c379c1822f7c,"gampang banget ilang duit orang di sini,",1,negatif,positif,False,ambiguitas_umum
+e89067bf-f030-4abc-9551-9e88b34d5fa9,uang saya hilang di dompet digital atau dana,1,negatif,positif,False,ambiguitas_umum
+e7570a38-afa3-4c05-9f50-6c4d75b47b0e,"aplikasi yg bagus untuk mem0ermudah transaksi tetapi ada sedikit kendala pada sistem seperti eror pasa transaksi/transaksi tidak masuk,bug pada history, dll",4,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+9a52d3b4-4241-49fc-8ea8-bc56e47b7380,apk gajelas dulu verif wajah pke wajah saya namun skrng gabisa buat login mana bru keisi saldo mau komplen juga gajelas verif pke ktp juga gbisa jujur sangat tidak rekomend gada tanggung jawab sama sekali!,1,negatif,netral,False,"negasi,aspek_ganda"
+ce2d7b20-e606-4243-b53a-052ce86a387e,"dana cicil tidak dapat di gunakan padahal sudah di lunasi semua,kalau telat dikit wajar aja sih yang penting di lunasi",1,netral,negatif,False,"negasi,aspek_ganda"
+5accc158-6fa2-4bcf-80dc-266a757ef23e,"gangguan tidak pernah ada pemberitahuan. tau tau gak bisa transaksi. merugikan banget kalau lagi penting malah tidak bisa buat transaksi dan tanpa ada pemberitahuan. live chat yg bales cuman BOT, bangke emang. ngacau kerjaan aja.",1,negatif,netral,False,"negasi,aspek_ganda"
+e8742903-0614-4c56-be21-06c563b54c6c,TDK BLH di bjk,5,positif,negatif,False,negasi
+f25be9af-cf40-4ca8-b083-f90201733d62,"kamera nya gelap, padahal apk bank atau yg lain normal cuma apk ini makin ksini makin ribet andai bisa kirim gambar perbedaan camera saat facecame dana dan gopay",2,negatif,netral,False,aspek_ganda
+2a142937-e327-413b-9338-2ba72499bea1,"udh 2x uang di dana hilang,, uninstall aja lah,, kacau",1,netral,negatif,False,ambiguitas_umum
+2f45f0f7-f391-46ce-b03f-e51fd4227233,top up dana 100 ribu di Alfamart sudah ada struk nota tapi belum masuk sangat kecewa,1,netral,positif,False,"negasi,aspek_ganda"
+e7c8f82b-b256-4fa1-af5b-f61a102b143c,"saya habis beli pulsa disini, tapi kenapa pulsanya belum masuk yaa???",1,negatif,netral,False,"negasi,aspek_ganda"
+dd50d6e7-b7d8-4dc8-81ec-75ca3ed8b84f,"Sangat buruk di keamanan, Device hilang meskipun hanya pernah login tidak ada simcard atau WA tetep bisa login, meskipun mengaktifkan Biometrik,ganti sandi perangkat lama tetap bisa login, Lapor cs malah ga bisa apa2, kalo bisa mines bintang 10K untuk keamanan",1,negatif,netral,False,"negasi,aspek_ganda"
+6fef0b7c-1271-4f66-a0c6-c716a515b752,jelek bngt apk ini gjls mau tarik tunai ga bisa alesan nya Mlah ke sinyal pdhl sinyal bagus,1,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+5ea18014-da67-408f-97d1-b43928c9cbf6,saya kasi bintang 5.. mudah2 Han GK ngula kayak kemarin,5,positif,netral,False,negasi
+0627f323-fd7e-439c-b180-c4ca566a1524,sedikit komplain kalo semisal ada perbaikan di pertengahan malam kenapa jangan masih di jam 8 sampe jam 10 mlama gt hadeh,3,netral,negatif,False,negasi
+b0c20d52-a459-46bf-a64e-0622e44f48f7,kirim ewalet saldo udh di potong tapi belum ke terima klau kirim ewalet 10000 bisa tapi 290 hilng aneh mending saldo blik lagi kalau ga...,1,negatif,netral,False,"negasi,aspek_ganda"
+2a642a96-8171-4b9d-b8c5-fde8cd4c44c8,bagus...TPI nunggu dana instan ko lama ya...,5,netral,positif,False,ambiguitas_umum
+f58bf9ae-63b1-4156-b96a-f8b397aef9fc,"aplikasi tidak bagus, melakukan blokir akun sepihak. padahal disitu ada saldo saya. tolong kembalikan hak pengguna. mengambil saldo nasabah tanpa ada solusi",1,positif,netral,False,"negasi,aspek_ganda"
+abab16d0-58db-4b8c-a20d-f7e8089948a8,"beli voucher steam tidak bisa digunakan, padahal sudah memenuhi syarat dan ketentuan, ini sama saja penipuan 👎",1,negatif,netral,False,"negasi,aspek_ganda"
+5ed886ad-f8a6-412e-b299-2f8213a1a75c,maaf ini kenapa dengan dana instan. soalnya gangguan saat mau penarikan.,3,netral,negatif,False,ambiguitas_umum
+e9fe5254-d490-46ea-944a-906bff3be2e7,kenapa gak bisah dana cicil ku,1,negatif,netral,False,negasi
+40c531ad-8930-46e4-b7b9-39bb7849fb51,parah aplikasi dana ini uang saya hilang begitu saja,5,netral,negatif,False,ambiguitas_umum
+a5696e49-9c5e-4087-bf29-6a8d77b50ea3,suka eror gak bisa ngirim bukti transaksi nya,2,negatif,netral,False,negasi
+f5e7411e-34b4-40f9-a809-dd0f594002c8,"Kenapa aplikasi dana sekarang agak berat ,mau beli pulsa aja susah ga mau terbuka begitu juga dengan bayar listrik dan aktivasi ga mau terbuka",5,netral,negatif,False,negasi
+6081f8ec-c2bc-4ff4-a2ac-a0aee3ddfe36,kenapa aktivitasku tidak muncul dan pesan tanda top hilang mohon kerja samanya,4,positif,negatif,False,negasi
+12f4a351-910e-4b3c-9b89-893dcb7a728a,apaan ini dana cicil limitnya gak bisa dipake ..saya kasih ranting 5 biar kebaca,5,negatif,netral,False,"negasi,sarkasme_atau_mismatch"
+1cd91d99-b763-4775-afcf-9f2a8a6859e1,apa ini alpikasi Dana banyak kali gamgguan nya.. njirrr,3,netral,negatif,False,ambiguitas_umum
+3afebcd2-9b24-4a44-8448-ab4c0c352fec,jarang sekali maintenence tapi sekalinya maintenence lama sekali sampe bingung mau bayar makan gak ada uang cash,5,negatif,netral,False,"negasi,aspek_ganda,sarkasme_atau_mismatch"
+e56abc3d-bfe8-4c28-8165-ffe4c118e7bd,"Kalau dahulu awal tahun 2000an DANA bisa menjadi fitur wallet di BBM mengapa sekarang DANA tidak menambahkan fitur Chat (messenger) ala BBM, dan WeChat, itu revolusioner karena basis pelanggan sudah ada. Saya tunggu, karena saya pelanggan DANA sejak awal bersama BBM merah putih kala itu. cek info awal berdiri DANA 20an tahun yang lalu.",5,positif,netral,False,negasi
+532b8821-71c9-4c3a-a57f-2ae6e2059a26,"gangguan terus,tolong lah perbaiki kalo gini terus bakal hilang pengguna dana",3,netral,negatif,False,ambiguitas_umum
+83a95cbe-087c-4d66-9445-2e741b5e107a,"saya mau top up Dana pakai aplikasinya. Tapi, setelah klik menu Top Up Tidak muncul pilihan menu selanjutnya. Sinyal Telkomsel saya bagus. Apakah Dana sedang Maintenance?...",1,positif,netral,False,"negasi,aspek_ganda"
+8f844559-f7ab-46aa-a52d-ec79d4ca8de0,"katanya lvl 1 dpt 1jt, sudah lvl lebih tp ga dapat",1,negatif,netral,False,negasi
+c3dc6889-045b-42e3-b54f-96eed0f65730,"Gu heran ini bos... rasanya gu gk pernah beli token pake cicil,, kok ada tunggakan gu ??Konfirmasi donk...!!!",1,negatif,netral,False,negasi
+aa6bd970-95ec-41ce-a002-f5e459e07309,selalu gagal buat narik dana instan.. sudah 3 bulan ga bisa2 padahal ga ada tunggakan.. gmn ini,1,netral,negatif,False,"negasi,aspek_ganda"
+5165efd9-1728-415d-be96-c61b26de32f9,kalo error bilang error jangan alasan jaringan tidak stabil. padahal jaringan saya bagus. kenapa dana sekarang aneh. coba di perbaiki sistem nya.,5,positif,netral,False,"negasi,aspek_ganda"
+14ed6cf8-81b5-4e64-9707-eecf33e4be08,woi apalah kenapa ini aplikasi nya saldo sudah terpotong liat detail transakasi aja gabisa lihat riwayat transaksi juga ga bisa,2,netral,negatif,False,negasi
+a35fbd2c-d556-4442-bdb8-7db52fe4417d,kenapa dana cicil saya nggk bisa di aktivasi ya min tolong di bantu min.,5,positif,negatif,False,ambiguitas_umum
+fcc5655e-5018-489d-8c43-f27f6aa9f448,tolong dibantu saya tadi transaksi pikak penerima blum nerima tapi saldo saya hilang,3,netral,positif,False,aspek_ganda
+f8e2a381-fdbe-41e7-aa6d-346bc3f447e5,aplikasi nya jelek. transaksi lemot . buat yg lain jangan pakai dana. mending pakai E wallet yg lain aja lebih cepat respon,1,negatif,netral,False,negasi
+cf38ee01-6a58-44b0-bfa3-fb5404fcf5c9,sering pending,4,positif,negatif,False,ambiguitas_umum
+0fda9049-c9f3-4c89-a9fc-a436d7eaa289,"saya sudah melunasi dana cicil sudah 5 kali pinjam gak pernah telatt,, tapii limitt nya masih sama 100 payahh akh gak pernah naikkkkk 100 teruss🤦🤦🤦🤦🤨",5,positif,negatif,False,negasi
+04f5ad74-bf60-4db8-9228-9613bd67e8b2,"2X transaksi tapi tidak masuk, pengiriman sukses saldo terpotong, paraaah merugikan , aktifitas tidak bisa di buka",1,netral,negatif,False,"negasi,aspek_ganda"
+cef88446-c7ac-4afb-8cc9-2e5cca606f6b,apk nya sangat memembantu sta untu transaksi dana dengan cepat gak pake ribet.......,5,netral,positif,False,negasi
+31defeea-3f9a-4181-b66b-88aa1d549316,saldo tiba² terpotong setelah di cek kok ada pembayaran ke playstore (yt) di cek keseluruhan gaada indikasi aplikasi berlangganan gimana itu apakah memang ada permainan atau apa,1,negatif,netral,False,ambiguitas_umum
+357e8556-6d5d-4506-84fc-79f4a28ec067,dana saya gk ada tombol pengaturan nya,5,positif,negatif,False,negasi
+692fa821-9bd2-40ba-bf36-40386de46f10,update melulu kurang kerjaan kalii ya bikin penuh memori katanya mempermudah tapi jadi ogah belat belit aplikasi apa ini,1,negatif,netral,False,aspek_ganda
+b0ba0fd9-35e0-460a-a808-3b710c9eb33f,yas,2,negatif,positif,False,ambiguitas_umum
+bad686f3-862c-433d-b675-5ed0834928ce,buset ini notif alipay+ muncul Mulu terlalu sering,3,netral,negatif,False,ambiguitas_umum
+54a76730-e76d-4b4e-a97d-386f774c0c50,ini gimana sih tiba tiba gangguan mana uang udak ke kirim kena potong saldo tapi uangnya ga ada masuk,1,netral,negatif,False,"negasi,aspek_ganda"
+2cb3cf16-f59c-4230-9d80-2e79a8cf6bae,aplikasi bagus tapi saya kehilangan saldo sebesar 200 padahal saya tidak punya tagihan,1,positif,netral,False,"negasi,aspek_ganda"
+ef8d2f73-4e11-4d49-b40d-d823f0ff6549,admin kepotong,3,netral,positif,False,ambiguitas_umum
+b3e7cfe6-245b-4d14-8a55-f82cdf2d10a0,"update mulu, tp bot nya kga D update,, mlah makin tolol... cs bot kga membantu sama sekali",1,positif,netral,False,ambiguitas_umum
+2baf768e-4467-4fe3-a7c5-7ef9b0f78e2b,tf nga masuk yaAllah,1,negatif,positif,False,ambiguitas_umum
+12f2188d-c950-4c2e-890d-1df28b3a4a2f,"dana cicil di bekukan padahal sudah lunas dan sering transaksi, bagaimana ini pihak dana coba tolong hilangkan pembekuan karena limit masih ada",3,netral,negatif,False,aspek_ganda
+9f664672-87f7-496c-bf38-98d246adfe46,tolong aktif kan dana cicil sya dong..walau pun byar terlambat tp kan terbyar smua,5,positif,negatif,False,ambiguitas_umum
+89271f3d-e928-4cda-a370-086672477918,memudahkan untuk transfer dan terima uang gk perlu ribet.gratis tanpa ada admin.,4,negatif,positif,False,"negasi,sarkasme_atau_mismatch"
+3cec8fc7-e5b4-40e8-af5e-0ba3b84386cd,"tolong penjelasan DRI pihak dana, bagaimna bsa uang saya 50,k hilang bgtu saja, sya mau mntak pertanggung jwaban dr pihak aplikasi dana, sya mau uang sya d gnti.",1,netral,negatif,False,ambiguitas_umum
+af039fff-7cac-4177-a9df-83c0b29565f2,ya hp saya sering panas trus,5,positif,negatif,False,ambiguitas_umum
+09ebc846-db8f-4525-bf4c-8cb4fa0bfcc0,aktifitas nya ga bs di buka,3,netral,negatif,False,negasi
+794713ef-5272-4189-8d9d-6cdf49d407a5,"KENAPA SERING EROR/SIBUK SISTEMNYA ?!! 😤. UDAH NGGA JELAS BANGET !!! JADI NGGA NYAMAN LAGI PAKAI DANA SEKARANG !! & Tolong Jangan Kebanyakan Notifikasi ngga Penting terlalu sering, Ganggu banget !!",1,netral,negatif,False,negasi
+7f8cd914-c589-43f4-b38b-61a426df4309,mohon dana agar di percepat gangguan nya,1,negatif,positif,False,ambiguitas_umum
+2347b917-e56b-4626-9780-821d2dd02832,faham kan apa itu bintang 5,5,positif,negatif,False,ambiguitas_umum
+fd5112f4-2b7f-4e3f-8173-fbc53d67a97b,gercep 👍,2,negatif,positif,False,ambiguitas_umum
+123c2711-e03d-4a57-ae60-86cbdb224751,dana ku ada yg nga bisa login ada salldo nya nomer hilang kendala otp,5,positif,negatif,False,ambiguitas_umum
+9cec160c-70d7-436c-8d9a-6e168b6d56ad,kirim ke BRI ada cas,2,negatif,positif,False,ambiguitas_umum
+637e7b5e-ae15-4067-bc0c-75d56792e318,ini dana kenapa??saya transaksi qris saldo berkurang tapi transaksinya tidak berhasil????,2,negatif,netral,False,"negasi,aspek_ganda"
+153b3fea-3293-4726-9e71-5034f99c6f70,ada gangguan saya ingin menarik dana tapi tidak bisa bukan cuma saya tapi semuanya tolong,2,negatif,netral,False,"negasi,aspek_ganda"
+3ef81fa7-09ea-4231-a124-c25e9b7cbca7,app dana saya tidak bisa di buka ada tulisan dana terhenti tolong kasih tau cara nya,1,negatif,positif,False,negasi
+261b01dd-93f1-4b9f-a729-4c310ec644c3,"gw lagi belanja pembayaran qris malah saldo ke potong tapi tidak ada pembayaran, makin kacau ini aplikasi",1,netral,negatif,False,"negasi,aspek_ganda"
+c76c5f9f-9bec-433f-9e51-6f780d2ee0d9,"lama bngt prosesnya? udh 3 hari loh, astagaa, butuh bnget lagi ini pulsa nya, malah ke tunda. stress bngt. knp si, batalin aja batalin gue bilang klu gabisa, knp harus lanjut proses, ga becusn't bngt.",1,netral,negatif,False,negasi
+431b4a9d-5b02-406a-8739-a59a6d49a74b,kirim tanpa apgred,3,netral,positif,False,ambiguitas_umum
+fa09b644-5efa-4322-9109-8587b3d26ff2,kasi bintang 5 supaya di notis Wee apa ni dana uang ku hilang 100rb,5,positif,netral,False,ambiguitas_umum
+b001b6cf-3e0c-4f16-842f-3505a82a1a44,pelayanan nya kurang baik,1,negatif,positif,False,ambiguitas_umum
+386a8d85-6377-4f6a-a7ae-8fc8ff4cffee,"kirim uang eror, trsper ke orang blm masuk, cek transaksi eror, cahaya diana eror cukup terkhir ne buat kalian yg mau pakek dana Jagan lg sebelum menyesal. saya udah jadi korban tapi tidak ada ganti rugi dari dana",1,netral,negatif,False,"negasi,aspek_ganda"
+bf77adf2-234a-4dcd-b81d-c65d17579a70,baik dan simple ga dalam transaksi apapun,5,positif,netral,False,negasi
+5f040f7e-861b-491a-9c60-58f488699458,udah login tapi ga ada fitur logout nya terus dana cicil yang udah terdaftar fiturnya hilang juga.mohon di perbaiki,2,netral,negatif,False,"negasi,aspek_ganda"
+cde055b5-039a-41b2-87bc-b98e64de5176,kenapa pada saat ngirim uang tidak bisa langsung ke kontak / nomor telepon yg ada di hp kita?,3,negatif,netral,False,negasi
+edf0137d-75e2-4b4a-826a-5d8f5f67abd0,"aplikasinya terlalu berat, sudah update pun buka menu lama kali stuck di loading aja",1,netral,negatif,False,ambiguitas_umum
+0a9ea695-b780-438c-84a4-a26adeed78ee,saya tadi transaksi via qr kenapa keterangan nya berhasil tapi ga ada masuk² juga??? pas liat transaksi malah eror!!,1,netral,negatif,False,"negasi,aspek_ganda"
+101c385b-d389-441f-ace4-89ce462f0b26,"uang saya hilang di aplikasi dana ini aplikasi tdk menjamin keamanan uang yg ada di dlm ny, bisa"" ny saya yg punya akun saya yg tdk bisa memverifikasi wajah.",1,negatif,netral,False,negasi
+9783b296-d373-4330-a311-b55bc85dbb08,"sudah tidak bisa top up, alasan akun",1,netral,positif,False,negasi
+c04b19aa-65e0-4247-a640-679171f5191b,"mudah error, bukti transaksi nya sering hilang",1,netral,negatif,False,ambiguitas_umum
+39330c86-c9d0-404c-bc71-20638a1b9a2b,apk tidak word id sering ganggu an tapi pembayaran tetap di potong ganti ke gopay aja,1,netral,negatif,False,"negasi,aspek_ganda"
+8382a775-2fc5-4aef-9b6f-8d6b137b4630,"buat transaksi pembayaran tidak bisa, tapi saldo tetep kepotong . tolong segera diperbaiki, saldo dana tidak bisa dibuat transaksi pembayaran",1,negatif,netral,False,"negasi,aspek_ganda"
+b016d4da-261b-46cd-8aec-600798809eb2,dana nya belom terkirim ke bang,1,negatif,positif,False,ambiguitas_umum
+421080d1-a7d5-4af0-94ab-24feaade5ac2,solusi ewalet terbaik,5,positif,netral,False,ambiguitas_umum
+da0ed754-67f6-4d2e-b226-da18a9cb7c52,transaksi saya kok bisa hilang semua ya,3,netral,negatif,False,ambiguitas_umum
+ca645e98-ed7c-4415-b0b9-e72f7b5e23c6,bru 100rb aja di bekukan payah dana udh di lunasin ga bisa di pake lagi,1,negatif,netral,False,negasi

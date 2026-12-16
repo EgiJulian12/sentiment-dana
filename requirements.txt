@@ -3,6 +3,7 @@ numpy
 matplotlib
 seaborn
 scikit-learn
+imbalanced-learn
 nltk
 Sastrawi
 wordcloud
@@ -16,3 +17,4 @@ accelerate
 torch
 safetensors
 joblib
+streamlit
