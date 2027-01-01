@@ -2386,6 +2386,20 @@
       }
     }
 
+    function resolveFigureSrc(rawUrl) {
+      const s = String(rawUrl || "").trim();
+      if (!s) return "";
+      if (/^https?:\/\//i.test(s)) return s;
+      const normalized = s.startsWith("/api/figures/")
+        ? s
+        : s.startsWith("eda/") || s.startsWith("outputs/figures/")
+          ? `/api/figures/${s.replace(/^outputs\/figures\//, "")}`
+          : s.startsWith("/")
+            ? `/api/figures${s}`
+            : `/api/figures/${s}`;
+      return `${API_BASE}${normalized}`;
+    }
+
     function renderFigureCards(items, targetId) {
       const target = document.getElementById(targetId);
       if (!target) return;
@@ -2393,20 +2407,25 @@
         target.innerHTML = `<div class="empty-state" style="grid-column:1/-1">${icon("search")}<br/>Tidak ada grafik yang cocok.</div>`;
         return;
       }
-      target.innerHTML = items.map(fig => `
-        <button type="button" onclick="openModal('${escapeAttr(fig.url)}', '${escapeAttr(fig.title || fig.name)}', '${escapeAttr(fig.notebook || fig.name)}')" class="fig-card" aria-label="Perbesar grafik ${escapeAttr(fig.title || fig.name)}">
+      target.innerHTML = items.map(fig => {
+        const src = resolveFigureSrc(fig.url);
+        const title = fig.title || fig.name;
+        const label = fig.notebook || fig.name;
+        return `
+        <button type="button" onclick="openModal('${escapeAttr(src)}', '${escapeAttr(title)}', '${escapeAttr(label)}')" class="fig-card" aria-label="Perbesar grafik ${escapeAttr(title)}">
           <div class="fig-thumb">
-            <img src="${escapeAttr(fig.url)}" loading="lazy" alt="${escapeAttr(fig.title || fig.name)}" onerror="this.style.display='none'" />
+            <img src="${escapeAttr(src)}" loading="lazy" alt="${escapeAttr(title)}" onerror="this.remove();this.parentElement.insertAdjacentHTML('afterbegin','<span class=fig-fallback>Gambar gagal dimuat</span>')" />
             <span class="zoom">${icon("zoom")}</span>
           </div>
           <div class="fig-meta">
             <div>
-              <div class="t">${escapeHtml(fig.title || fig.name)}</div>
+              <div class="t">${escapeHtml(title)}</div>
               <span class="s">${escapeHtml(fig.name)}</span>
             </div>
             <span class="nbook">${escapeHtml(fig.notebook || "notebook")}</span>
           </div>
-        </button>`).join("");
+        </button>`;
+      }).join("");
     }
 
     function filterFigures() {
