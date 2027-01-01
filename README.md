@@ -1,88 +1,282 @@
-# Analisis Sentimen Ulasan Aplikasi DANA (VoC Sentiment Intelligence)
+<div align="center">
 
-Proyek Akhir Mata Kuliah **Natural Language Processing (NLP)** — S1 Teknik Informatika STT Cipasung.
+<!-- Header Banner via capsule-render (GitHub-safe) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:072440,50:118EEA,100:0ea5e9&height=210&section=header&text=Sentimen%20DANA%20NLP&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=End-to-End%20Sentiment%20Intelligence%20%E2%80%A2%20SVM%20(TF-IDF)%20vs%20IndoBERT&descSize=17&descAlignY=60&descColor=dbeafe" width="100%" alt="Sentimen DANA NLP Banner"/>
 
-## 1. Deskripsi Masalah & Tujuan
-Ulasan pengguna aplikasi dompet digital **DANA** (`id.dana`) di Google Play Store mengandung ribuan masukan harian berupa keluhan transaksi, kendala login/OTP, bug aplikasi, hingga pujian fitur. Proyek ini membangun sistem analisis sentimen **3 kelas** (`negatif`, `netral`, `positif`) secara *end-to-end*—mulai dari akuisisi data, terjemahan EN→ID, *smart sentiment labeling* berbasis negasi, hingga **perbandingan dua model**:
-1. **Support Vector Machine (SVM) + TF-IDF** — `LinearSVC` dengan TF-IDF Word 1–2 gram, fitur leksikon sentimen (`zx_*`), dan bias OOF.
-2. **IndoBERT fine-tuned** — `indobert-lite-base-p1` di-*fine-tune* end-to-end dengan weighted CrossEntropyLoss dan bias validasi.
+<p>
+  <a href="https://sentiment-dana-4h8m.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-Vercel-118EEA?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo"/></a>
+  <img src="https://img.shields.io/badge/Accuracy-93.18%25-10B981?style=for-the-badge" alt="Accuracy 93.18%"/>
+  <img src="https://img.shields.io/badge/Macro--F1-0.8134-0ea5e9?style=for-the-badge" alt="Macro-F1 0.8134"/>
+  <img src="https://img.shields.io/badge/FastAPI-Serverless-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
+  <img src="https://img.shields.io/badge/Python-3.11-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11"/>
+</p>
 
-Seluruh kode berada di dalam notebook (tanpa modul `.py` terpisah) agar setiap tahap terdokumentasi dan dapat direproduksi.
+<p>
+  <strong>Baca nada ulasan aplikasi dompet digital DANA di Google Play Store dalam satu tarikan napas.</strong><br/>
+  Dari <code>23.336</code> ulasan mentah penuh bahasa gaul &amp; negasi, hingga model produksi <code>1,05 MB</code> dengan paritas inferensi <code>100%</code>.
+</p>
 
-## 2. Sumber Dataset
-- **Sumber:** Google Play Store (`id.dana`, bahasa Indonesia `lang="id"`, `country="id"`) menggunakan `google-play-scraper`.
-- **Volume Data:**
-  - Data mentah penuh: **23.336 ulasan** (`dataset/raw/dana_reviews_1bulan_full.csv`).
-  - Setelah pembersihan dan deduplikasi: **15.713 ulasan unik** (`dataset/processed/dana_reviews_preprocessed.csv`).
-  - Dataset final siap latih (bebas duplikat `text_svm` & bebas *data leakage*): **14.731 ulasan** (`dataset/final/train.csv`: **11.784** | `dataset/final/test.csv`: **2.947**).
-- **Distribusi label final (dataset processed 15.713 ulasan):** `negatif` 8.664, `positif` 6.510, `netral` 539 (train: 6.782 / 4.585 / 417; test: 1.696 / 1.147 / 104) setelah terjemahan EN→ID (kamus Tahap 5: 350 → 642 entri kata + 128 → 188 frasa), labeling sadar-negasi, normalisasi reduplikasi, negasi kata negatif → netral (`tidak jelek` → netral), dan ragam negasi/slang (`kaga`, `ngk`, `gabisa`, dll.) dinormalkan sebelum pencocokan leksikon.
+<p>
+  <a href="#-sorotan-utama">Sorotan</a> •
+  <a href="#-arsitektur-pipeline">Arsitektur</a> •
+  <a href="#-arena-komparasi-model">Komparasi Model</a> •
+  <a href="#-galeri-visual--audit">Galeri Audit</a> •
+  <a href="#-api--deployment">API &amp; Web</a> •
+  <a href="#-menjalankan-secara-lokal">Quickstart</a> •
+  <a href="#-tim-pengembang">Tim</a>
+</p>
 
-## 3. Struktur Proyek
+</div>
+
+---
+
+## 📊 Snapshot Proyek
+
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <h3>23.336</h3>
+      <sub><b>Ulasan Mentah</b><br/>Google Play <code>id.dana</code><br/>14 Nov – 14 Des 2026</sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>14.731</h3>
+      <sub><b>Data Final Bersih</b><br/><code>11.784</code> train · <code>2.947</code> test<br/><i>Zero data leakage</i></sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>93,18%</h3>
+      <sub><b>Akurasi Model Final</b><br/><code>SVM_TFIDF_Tuned</code><br/>Macro-F1 <code>0,8134</code></sub>
+    </td>
+    <td align="center" width="25%">
+      <h3>1,05 MB</h3>
+      <sub><b>Bobot Artefak Produksi</b><br/>45× lebih ringan dari IndoBERT<br/><i>100% Parity API vs Notebook</i></sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+  <a href="https://sentiment-dana-4h8m.vercel.app/">
+    <img src="outputs/figures/screenshot_dashboard.png" alt="Dashboard Web Sentimen DANA" width="92%"/>
+  </a>
+  <br/>
+  <sub><b>Dashboard Interaktif FastAPI + Vercel</b> — Uji tunggal &amp; batch, highlight kata leksikon, deteksi aspek, metrik evaluasi, dan ringkasan EDA.</sub>
+</div>
+
+---
+
+## 💡 Sorotan Utama
+
+Ulasan aplikasi dompet digital di Indonesia sangat singkat (**median 4 kata**), sarat bahasa gaul (`gk`, `lemot`, `apk`), campuran Inggris–Indonesia, dan sering kali **rating bintangnya tidak selaras dengan isi teks** (`9,41%` ulasan bintang 4–5 ternyata memuat keluhan). Proyek ini memecahkan tantangan tersebut lewat empat pilar:
+
+| Pilar | Inovasi yang Diterapkan | Dampak Terukur |
+| :--- | :--- | :--- |
+| **Smart Labeling Sadar-Negasi** | Kamus EN→ID (`642` kata, `188` frasa), leksikon (`71+` / `234-` / `41~`), jendela negasi 3-token, dan normalisasi reduplikasi | Mengoreksi `1.277` kasus (`8,13%`) *mismatch* antara rating bintang dan teks ulasan |
+| **Suntikan Marker Leksikon (`zx_*`)** | Menambahkan token penanda polaritas & struktur kalimat (`zx_pos_k`, `zx_dom_neg`, `zx_ada_negasi`, dll.) ke ruang TF-IDF | Studi ablasi membuktikan `zx_*` mendongkrak **Macro-F1 +0,1087** (`0,6971 → 0,8058`) |
+| **Anti-Leakage & Reproduksi Ketat** | Deduplikasi berlapis sebelum split, satu sumber kamus (`preprocessing_config.json`), serta *freeze* SHA-256 artefak | **0 overlap** train–test, **0,0** selisih IDF refit, dan **100%** paritas prediksi teks mentah API vs notebook |
+| **Guard Anti-Halusinasi & Threshold** | Ambang keyakinan `0,50` + penyaring input kosong, simbol, & luar domain (`tidak_diketahui` / `ragu_perlu_review`) | Pada *coverage* efektif `90,36%`, akurasi prediksi lolos melonjak menjadi **96,09%** |
+
+---
+
+## 🧭 Arsitektur Pipeline
+
+```mermaid
+flowchart LR
+    A["1. Scraping<br/>google-play-scraper<br/>23.336 ulasan"] --> B["2. Deduplikasi & EN→ID<br/>15.713 unik<br/>642 kata · 188 frasa"]
+    B --> C["3. Smart Labeling<br/>Leksikon + Negasi 3-token<br/>8.664 Neg · 6.510 Pos · 539 Neu"]
+    C --> D["4. Preprocessing & Split<br/>Cleaning · Slang · Proteksi 14 Kata<br/>11.784 Train / 2.947 Test"]
+    D --> E["5a. SVM + TF-IDF<br/>16.266 vocab + zx_*<br/>LinearSVC C=1.0 + Bias OOF"]
+    D --> F["5b. IndoBERT Lite<br/>indobert-lite-base-p1<br/>4 Epoch CPU + Weighted CE"]
+    E --> G["6. Evaluasi & Freeze<br/>Macro-F1 0,8134 vs 0,8020<br/>SHA-256 Verified"]
+    F --> G
+    G --> H["7. Deployment<br/>FastAPI + Vercel<br/>Guard & Threshold 0,50"]
+
+    style A fill:#072440,stroke:#118EEA,color:#fff
+    style E fill:#118EEA,stroke:#072440,color:#fff
+    style F fill:#334155,stroke:#64748B,color:#fff
+    style G fill:#10B981,stroke:#065F46,color:#fff
+    style H fill:#0F172A,stroke:#118EEA,color:#fff
+```
+
+> **Dua Representasi Teks:**
+> - `text_svm` — melewati pembersihan penuh (*cleaning*, normalisasi `59` slang, *stopword removal* dengan proteksi `14` kata negasi/penguat/pertentangan, serta *stemming* Sastrawi ber-cache).
+> - `text_indobert` — melewati terjemahan EN→ID dan pembersihan ringan agar konteks urutan kata tetap utuh untuk *transformer*.
+
+---
+
+## 🏆 Arena Komparasi Model
+
+Evaluasi dilakukan secara adil pada **2.947 data uji yang identik**, tanpa menyentuh label uji saat pemilihan hiperparameter maupun penyetelan bias kelas.
+
+### Ringkasan Head-to-Head
+
+| Model | Konfigurasi Utama | Accuracy | Precision Macro | Recall Macro | Macro-F1 | Netral-F1 | Ukuran Artefak |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 🥇 **SVM + TF-IDF** (`SVM_TFIDF_Tuned`) | `LinearSVC (C=1.0)` · TF-IDF `(1,2)` · `zx_*` · Bias OOF `{0,0; -0,35; 0,0}` | **0,9318** | **0,9448** | 0,7645 | **0,8134** | **0,5616** | **± 1,05 MB** |
+| 🥈 **IndoBERT Fine-Tuned** (`IndoBERT_Finetuned_Tuned`) | `indobert-lite-base-p1` · `4 epoch` · Weighted CE (`netral 9,427`) · Bias Val | 0,9196 | 0,8016 | **0,8036** | 0,8020 | 0,5421 | ± 47,45 MB |
+| **Selisih (SVM vs IndoBERT)** | *Keunggulan model final terpilih* | **+0,0122** | **+0,1432** | -0,0391 | **+0,0113** | **+0,0196** | **45× lebih ringan** |
+
+### Performa per Kelas Sentimen
+
+| Kelas (`Support`) | SVM Precision | SVM Recall | SVM F1 | IndoBERT Precision | IndoBERT Recall | IndoBERT F1 |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| 🔴 **Negatif** (`1.696`) | **0,9399** | **0,9593** | **0,9495** | 0,9223 | 0,9587 | 0,9402 |
+| 🟡 **Netral** (`104`) | **0,9762** | 0,3942 | **0,5616** | 0,5273 | **0,5577** | 0,5421 |
+| 🟢 **Positif** (`1.147`) | 0,9182 | **0,9398** | **0,9289** | **0,9553** | 0,8945 | 0,9239 |
+
+> **Insight Kunci:**
+> Kedua model sepakat pada **91,25%** prediksi (`2.610` sama-sama benar). **SVM** sangat presisi dan konservatif saat menebak kelas netral (*Precision* `0,9762`), sedangkan **IndoBERT** lebih berani menangkap kelas minoritas (*Recall* `0,5577`). Karena keunggulan akurasi, Macro-F1, interpretabilitas bobot fitur, serta efisiensi *serverless*, **`SVM_TFIDF_Tuned`** ditetapkan sebagai model produksi.
+
+---
+
+## 🔬 Galeri Visual & Audit
+
+<details>
+<summary><b>Klik untuk membuka grafik EDA, Confusion Matrix, Top Fitur, dan Error Analysis</b></summary>
+<br/>
+
+| Exploratory Data Analysis | Perbandingan Akhir Model |
+| :---: | :---: |
+| <img src="outputs/figures/eda/distribusi_rating.png" alt="Distribusi Rating" width="100%"/> | <img src="outputs/figures/final_model_comparison.png" alt="Perbandingan Model" width="100%"/> |
+| **Distribusi Rating Ulasan** (Bintang 5 `56,16%`, Bintang 1 `28,20%`) | **Macro-F1 & Netral-F1** (SVM vs IndoBERT) |
+
+| Confusion Matrix — SVM + TF-IDF | Confusion Matrix — IndoBERT Fine-Tuned |
+| :---: | :---: |
+| <img src="outputs/figures/confusion_matrix_classic_best.png" alt="CM SVM" width="100%"/> | <img src="outputs/figures/confusion_matrix_indobert.png" alt="CM IndoBERT" width="100%"/> |
+| `2.746` benar · `201` salah (`93,18%`) | `2.710` benar · `237` salah (`91,96%`) |
+
+| Bobot Fitur Teratas SVM | Distribusi Kategori Error SVM (`201` kasus) |
+| :---: | :---: |
+| <img src="outputs/figures/top_features_classic.png" alt="Top Features SVM" width="100%"/> | <img src="outputs/figures/error_category_distribution.png" alt="Error Analysis" width="100%"/> |
+| Penanda `zx_*` mendominasi pemisah kelas | `54,73%` Ambiguitas · `32,34%` Negasi · `24,38%` Aspek Ganda |
+
+**Ringkasan Audit Penguatan (Notebook 07–09):**
+- **5-Fold CV & Bootstrap 95% CI:** Macro-F1 `0,8193 ± 0,0182` · CI `[0,7813 – 0,8474]` · *Learning curve* melandai stabil di `75–100%` data latih.
+- **Kalibrasi Probabilitas:** Kalibrasi *sigmoid* menekan `ECE` dari `0,0809 → 0,0120` dan `Brier Score` dari `0,1291 → 0,1132`.
+- **Artefak Beku (SHA-256):**
+  - `models/classic/best_classic_pipeline.joblib` (`1.049.007` byte · `9adffb3118f2168fb9f232b280f83d7903eaac32cec473c3c1685adff6436f25`)
+  - `outputs/config/preprocessing_config.json` (`30.520` byte · `23afb78f85340b45465f43ee205a74e6e6c26e7c19afec1c838dab9f6f27d6ff`)
+  - Manifest lengkap: [`outputs/metrics/final_artifact_manifest.json`](outputs/metrics/final_artifact_manifest.json)
+
+</details>
+
+---
+
+## 🌐 API & Deployment
+
+Aplikasi di-*deploy* sebagai *serverless function* **Vercel** melalui [`api/index.py`](api/index.py) + [`vercel.json`](vercel.json) dengan antarmuka web statis di [`public/index.html`](public/index.html).
+
+| Method | Endpoint | Fungsi |
+| :--- | :--- | :--- |
+| `GET` | `/api/health` | Status model aktif, jumlah kosakata TF-IDF, dan ringkasan verifikasi |
+| `POST` | `/api/predict` | Prediksi sentimen satu ulasan, probabilitas kelas, *confidence*, aspek, & token leksikon |
+| `POST` | `/api/predict/batch` | Prediksi massal hingga **100 ulasan** sekaligus |
+| `GET` | `/api/metrics` | Mengambil tabel metrik dan *classification report* terbaru |
+| `GET` | `/api/figures-list` & `/api/figures/{path}` | Daftar dan berkas grafik evaluasi |
+| `GET` | `/api/eda-summary` | Ringkasan statistik EDA dataset |
+| `POST` | `/api/chat` | Asisten ringkas seputar model, *threshold*, *pipeline*, dan sesi |
+
+### Contoh Request Inferensi
+
+```bash
+curl -X POST "https://sentiment-dana-4h8m.vercel.app/api/predict" \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Top up saldo cepat banget, tapi pas bayar QRIS sempat gagal"}'
+```
+
+---
+
+## 🚀 Menjalankan Secara Lokal
+
+### 1. Menjalankan Web Dashboard & API
+```bash
+# Aktifkan virtual environment dan instal dependensi ringan API
+pip install -r requirements-vercel.txt
+
+# Jalankan server FastAPI lokal
+uvicorn api.index:app --reload --port 8000
+```
+Buka **`http://localhost:8000`** di browser untuk menggunakan dashboard interaktif.
+
+### 2. Reproduksi Pipeline Notebook (`01` → `09`)
+```bash
+pip install -r requirements.txt
+```
+Jalankan notebook di folder [`notebooks/`](notebooks) secara berurutan:
+1. `01_data_collection.ipynb` — *Scraping* Google Play Store & validasi awal
+2. `02_eda.ipynb` — Analisis eksploratif panjang teks, rating, & frekuensi kata
+3. `03_preprocessing.ipynb` — Terjemahan EN→ID, *smart labeling*, *cleaning*, & split `80:20`
+4. `04_classic_models.ipynb` — Pelatihan `LinearSVC`, *GridSearchCV*, & *tuning* bias OOF
+5. `05_indobert.ipynb` — *Fine-tuning* `indobenchmark/indobert-lite-base-p1` (*local cache*)
+6. `06_evaluation_error_analysis.ipynb` — Perbandingan model, *error analysis*, & paritas inferensi
+7. `07_label_audit.ipynb` — Audit kualitas label, verifikasi *anti-leakage*, & *gold subset*
+8. `08_tahap3_evaluasi_robustness.ipynb` — 5-fold CV, *bootstrap CI*, ablasi `zx_*`, kalibrasi, & OOD
+9. `09_tahap4_finalisasi.ipynb` — Seleksi model final & *freeze* SHA-256 ke manifest
+
+---
+
+## 📂 Struktur Repositori
+
+<details>
+<summary><b>Lihat struktur direktori lengkap proyek</b></summary>
+
 ```text
 sentiment-dana/
+├── api/
+│   └── index.py                        # FastAPI serverless entrypoint
+├── public/
+│   └── index.html                      # Dashboard web interaktif (Prediksi, Batch, Evaluasi, EDA)
 ├── dataset/
-│   ├── raw/                  # Hasil scraping mentah Google Play
-│   ├── processed/            # Hasil EDA & preprocessing (termasuk content_en hasil terjemahan)
-│   ├── final/                # Split train.csv & test.csv bebas leakage
-│   └── gold/                 # Gold subset anotasi manual (blind + key)
+│   ├── raw/dana_reviews_1bulan_full.csv
+│   ├── processed/
+│   │   ├── dana_reviews_eda.csv
+│   │   └── dana_reviews_preprocessed.csv
+│   ├── final/
+│   │   ├── train.csv                   # 11.784 ulasan latih (bebas leakage)
+│   │   └── test.csv                    # 2.947 ulasan uji
+│   └── gold/                           # Template 200 sampel gold subset untuk anotasi manual
+├── models/
+│   ├── classic/best_classic_pipeline.joblib
+│   └── indobert/
+│       ├── indobert_finetuned/
+│       └── indobert_head.joblib
 ├── notebooks/
 │   ├── 01_data_collection.ipynb
 │   ├── 02_eda.ipynb
-│   ├── 03_preprocessing.ipynb        # Terjemahan EN→ID, labeling negasi, cleaning, normalisasi, stopword, stemming, split
-│   ├── 04_classic_models.ipynb       # SVM (LinearSVC) + TF-IDF Word + fitur leksikon, tuning C, bias OOF, analisis overfitting
-│   ├── 05_indobert.ipynb             # Fine-tuning IndoBERT Lite (sequence classification, weighted CE, val 10%, bias validasi)
-│   ├── 06_evaluation_error_analysis.ipynb  # Perbandingan SVM (TF-IDF) vs IndoBERT, error analysis, verifikasi inferensi
-│   ├── 07_label_audit.ipynb          # Audit kualitas label, verifikasi anti-leakage, pembuatan & evaluasi gold subset
-│   ├── 08_tahap3_evaluasi_robustness.ipynb  # Learning curve, CV & bootstrap CI, ablation leksikon, audit confusion, sarkasme v2, kalibrasi & confidence, robustness
-│   └── 09_tahap4_finalisasi.ipynb    # Pemilihan model final (SVM vs IndoBERT), keputusan bias OOF, freeze SHA-256 artefak, verifikasi teks mentah vs fitur training
-├── models/
-│   ├── classic/              # best_classic_pipeline.joblib (dict: pipeline + classes + bias + model_name)
-│   └── indobert/             # indobert_finetuned/ (model + tokenizer) & indobert_head.joblib (metadata model_dir, labels, bias, best_epoch)
+│   ├── 03_preprocessing.ipynb
+│   ├── 04_classic_models.ipynb
+│   ├── 05_indobert.ipynb
+│   ├── 06_evaluation_error_analysis.ipynb
+│   ├── 07_label_audit.ipynb
+│   ├── 08_tahap3_evaluasi_robustness.ipynb
+│   └── 09_tahap4_finalisasi.ipynb
 ├── outputs/
-│   ├── config/               # preprocessing_config.json (kamus terjemahan, leksikon, normalisasi) — sumber tunggal dari notebook 03
-│   ├── figures/              # Grafik EDA, perbandingan model, confusion matrix, top fitur, error analysis
-│   ├── logs/                 # Log eksekusi notebook (nb03–nb09)
-│   └── metrics/              # Tabel metrik JSON/CSV, error analysis, manifest freeze & seleksi model final
-├── docs/                     # Spesifikasi tugas besar, laporan akhir (.docx), template laporan (.pdf)
-├── api/                      # FastAPI serverless entry (Vercel): /api/predict, /api/predict/batch, /api/metrics, /api/figures, /api/chat
-├── public/                   # Frontend dashboard (index.html)
-├── vercel.json               # Rewrite /api/* ke api/index
-├── requirements.txt          # Dependensi notebook + API dengan versi terkunci
-├── requirements-vercel.txt   # Dependensi ringan untuk deploy Vercel
+│   ├── config/preprocessing_config.json
+│   ├── figures/                        # Grafik EDA, komparasi, CM, top fitur, error analysis
+│   ├── logs/                           # Log eksekusi notebook nb03–nb09
+│   └── metrics/                        # Metrik CSV/JSON & final_artifact_manifest.json
+├── docs/
+│   ├── ANALISIS SENTIMEN ULASAN PENGGUNA APLIKASI DANA - KELOMPOK 1 - IFVIIA.pdf
+│   └── Presentasi-NLP-Kelompok 1.pptx
+├── vercel.json                         # Rewrite /api/* -> api/index.py
+├── requirements.txt                    # Dependensi lengkap notebook + API
+├── requirements-vercel.txt             # Dependensi ringan deployment Vercel
 └── README.md
 ```
 
-## 4. Ringkasan Performa Model (Test Set = 2.947 Ulasan)
-Perbandingan final hanya melibatkan **dua model** pada test set yang sama:
+</details>
 
-| Model | Accuracy | Macro-F1 | Netral-F1 |
-|---|---:|---:|---:|
-| **SVM + TF-IDF** (`SVM_TFIDF_Tuned`: LinearSVC + TF-IDF Word 1–2 gram + leksikon `zx_*` + bias OOF) | **0.9318** | **0.8134** | **0.5616** |
-| IndoBERT fine-tuned (`IndoBERT_Finetuned_Tuned`: `indobert-lite-base-p1`, 4 epoch CPU, weighted CE + bias validasi) | 0.9196 | 0.8020 | 0.5421 |
+---
 
-**Kesimpulan:** **SVM + TF-IDF lebih baik** daripada IndoBERT fine-tuned pada test set — unggul **+0,0113 Macro-F1**, **+0,0122 Accuracy**, dan **+0,0196 Netral-F1** — sehingga `SVM_TFIDF_Tuned` ditetapkan sebagai model final. Versi tanpa bias: SVM (Acc 0,9291 | Macro-F1 0,8058 | Netral-F1 0,5368) dan IndoBERT (Acc 0,9111 | Macro-F1 0,7894 | Netral-F1 0,5115).
+## 👥 Tim Pengembang
 
-**Catatan Tahap 2–5:** audit label (Notebook 07) memperbaiki `top`/`gelisah` di `POSITIVE_WORDS` dan *tie* mengikuti rating; audit Tahap 5 memperbaiki kamus EN→ID (kata negatif/slang/kontraksi: `shit`, `sucks`, `awful`, `garbage`, `fuck`, `wtf`, `stupid`, `dumb`, `idiot`, dll. — 350 → 642 entri kata, 128 → 188 frasa), menambah normalisasi reduplikasi (`jelek jelek` → `jelek`, `tiba-tiba`/`tiba2` → `tiba tiba`), menghitung negasi kata negatif sebagai **netral** (`tidak jelek`, `gak gagal`), memindahkan `tidak bagus` ke negatif, menormalkan ragam negasi/slang (`kaga`, `ngk`, `ndak`, `tida`, `gabisa`, `gbs`), serta melengkapi leksikon negatif/positif/netral (71 positif, 234 negatif, 41 netral). Seluruh pipeline dijalankan ulang 03 → 09.
-**Penguatan evaluasi (Notebook 08):** 5-fold CV Macro-F1 0,8193 ± 0,0182; bootstrap 95% CI test [0,7813; 0,8474]; learning curve plateau di 75–100% data; ablation leksikon Δ Macro-F1 +0,1087 (tanpa token `zx_*` jatuh ke 0,6971); kalibrasi raw Brier 0,1291 / ECE 0,0809; threshold confidence 0,50 → coverage test 92,11% (2.714/2.947; 233 baris perlu review) dengan Accuracy covered 0,9558 dan Macro-F1 covered 0,8734; setelah digabung guard anti-halusinasi (50 abstain) coverage efektif 90,36% (2.663 baris) dengan Accuracy 0,9609 dan Macro-F1 0,8736 (284 baris perlu review/abstain). Anti-leakage lulus: overlap train–test = 0 di semua representasi teks dan TF-IDF tersimpan identik dengan refit khusus train (vocab 16.266, maks selisih IDF 0,0). Gold subset 200 sampel (80/80/40) siap dianotasi manual di `dataset/gold/`.
-**Finalisasi (Notebook 09, Tahap 4):** model final `SVM_TFIDF_Tuned` dipilih karena Macro-F1 tertinggi di antara SVM (TF-IDF) dan IndoBERT (+0,0113 Macro-F1). Keputusan bias OOF: pada OOF train 5-fold bias menaikkan Macro-F1 0,7996 → 0,8198; di test bias mengubah 44 baris (Accuracy 0,9318 vs 0,9291, Macro-F1 +0,0075). Artefak dibekukan: `models/classic/best_classic_pipeline.joblib` (1.049.007 byte; SHA-256 `9adffb3118f2168fb9f232b280f83d7903eaac32cec473c3c1685adff6436f25`) dan `outputs/config/preprocessing_config.json` (30.520 byte; SHA-256 `23afb78f85340b45465f43ee205a74e6e6c26e7c19afec1c838dab9f6f27d6ff`); manifest lengkap di `outputs/metrics/final_artifact_manifest.json`. Verifikasi end-to-end: prediksi dari teks mentah identik **100%** dengan prediksi atas fitur training (`text_svm` + marker leksikon) pada 2.947/2.947 baris (0 ketidakcocokan representasi & prediksi); metrik test tereproduksi persis dari teks mentah; guard abstain 50 baris (1,70%).
+Proyek Tugas Besar Mata Kuliah **Pemrosesan Teks dan Suara Bahasa Alami (NLP)** — Program Studi Informatika, **Sekolah Tinggi Teknologi Cipasung** (Kelas Reguler **IFVIIA**, 2026).  
+**Dosen Pengampu:** Sinta Siti Nuriah, S.Kom.
 
-## 5. Cara Menjalankan Secara Lokal
-```bash
-# 1. Aktifkan virtual environment & instal dependensi
-pip install -r requirements.txt
+| Anggota | NIM | Peran | Fokus Utama |
+| :--- | :---: | :--- | :--- |
+| **Egi Julian** | `10223025` | *Data & Preprocessing Engineer* | Scraping, EDA, terjemahan EN→ID, *smart labeling*, *cleaning*, & split bebas *leakage* (`nb 01–03`) |
+| **Akmal Nursalim** | `10223102` | *Modeling & Experiment Lead* | Pelatihan SVM + TF-IDF, *fine-tuning* IndoBERT, evaluasi, *error analysis*, & finalisasi (`nb 04–09`) |
+| **Tri Resnawati** | `10222047` | *Deployment & Application Developer* | API FastAPI serverless, dashboard web, integrasi artefak, & dokumentasi deployment |
 
-# 2. Jalankan notebook berurutan dari folder notebooks/
-#    01 -> 02 -> 03 -> 04 -> 05 -> 06 -> 07 -> 08 -> 09
-#    (08 membaca artefak model klasik dari 04 dan threshold confidence untuk uji robustness di 06)
-#    (09 hanya membaca artefak dari 04 + config dari 03, membekukan SHA-256, dan menulis manifest tanpa melatih ulang model)
-#    (notebook 05 membutuhkan model indobenchmark/indobert-lite-base-p1 di cache Hugging Face lokal)
-```
-
-## 6. Alur Kode
-- **Terjemahan EN→ID, labeling, dan preprocessing** (`translate_en`, `analyze_text`, `smart_sentiment_labeling`, `clean_text`, `normalize_text`, `remove_stopwords`, `light_stemming`, `preprocess_for_svm`) didefinisikan di `notebooks/03_preprocessing.ipynb`. Kamus/leksikon juga disimpan ke `outputs/config/preprocessing_config.json` sebagai sumber tunggal yang dipakai notebook 04 dan 06.
-- **Training model SVM + TF-IDF** ada di `notebooks/04_classic_models.ipynb` (fitur leksikon sebagai marker token, tuning `C` LinearSVC, threshold bias OOF, analisis overfitting, menyimpan `models/classic/best_classic_pipeline.joblib`).
-- **Training IndoBERT** ada di `notebooks/05_indobert.ipynb` (fine-tuning end-to-end `indobert-lite-base-p1` 4 epoch pada CPU dengan weighted CrossEntropyLoss, split validasi stratified 10%, pemilihan epoch terbaik berdasarkan Macro-F1 validasi, dan tuning bias kelas pada validasi; menyimpan `models/indobert/indobert_finetuned/` + metadata di `models/indobert/indobert_head.joblib`).
-- **Evaluasi, error analysis, verifikasi inferensi end-to-end, dan uji robustness** ada di `notebooks/06_evaluation_error_analysis.ipynb` (perbandingan SVM (TF-IDF) vs IndoBERT, memuat artefak model + bias, memastikan prediksi teks mentah identik 100% dengan prediksi atas fitur training, kategori error sarkasme eksplisit, serta uji konsistensi EN↔ID, input aneh/OOD, dan threshold confidence).
-- **Penguatan evaluasi & robustness (Tahap 3)** ada di `notebooks/08_tahap3_evaluasi_robustness.ipynb` (learning curve, 5-fold CV mean±std, bootstrap 95% CI, ablation leksikon dengan vs tanpa token `zx_*`, audit 30 contoh confusion `positif → negatif`, error analysis sarkasme eksplisit v2, kalibrasi Brier/ECE + reliability diagram, threshold confidence `ragu_perlu_review`, serta uji robustness EN↔ID dan input OOD).
-- **Audit kualitas label, anti-leakage, dan gold subset** ada di `notebooks/07_label_audit.ipynb` (distribusi confidence/mismatch, asal label netral, overlap train-test multi-representasi, verifikasi TF-IDF fit hanya pada train, serta pembuatan 200 sampel gold subset untuk anotasi manual dan template evaluasinya).
-- **Finalisasi model & artefak (Tahap 4)** ada di `notebooks/09_tahap4_finalisasi.ipynb` (pemilihan model final antara SVM (TF-IDF) dan IndoBERT, keputusan bias OOF vs baseline tanpa bias, freeze SHA-256 pipeline + config ke `outputs/metrics/final_artifact_manifest.json`, serta verifikasi prediksi teks mentah identik 100% dengan fitur training pada seluruh test set).
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:072440,50:118EEA,100:0ea5e9&height=100&section=footer" width="100%" alt="Footer Wave"/>
+</div>
