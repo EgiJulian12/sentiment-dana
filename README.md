@@ -273,9 +273,9 @@ Proyek Tugas Besar Mata Kuliah **Pemrosesan Teks dan Suara Bahasa Alami (NLP)** 
 
 | Anggota | NIM | Peran | Fokus Utama |
 | :--- | :---: | :--- | :--- |
-| **Egi Julian** | `10223025` | *Data & Preprocessing Engineer* | Scraping, EDA, terjemahan EN→ID, *smart labeling*, *cleaning*, & split bebas *leakage* (`nb 01–03`) |
-| **Akmal Nursalim** | `10223102` | *Modeling & Experiment Lead* | Pelatihan SVM + TF-IDF, *fine-tuning* IndoBERT, evaluasi, *error analysis*, & finalisasi (`nb 04–09`) |
-| **Tri Resnawati** | `10222047` | *Deployment & Application Developer* | API FastAPI serverless, dashboard web, integrasi artefak, & dokumentasi deployment |
+| **Egi Julian** | `10223025` | *Data & Preprocessing Engineer, Modeling & Experiment Lead* | Scraping, EDA, terjemahan EN→ID, *smart labeling*, *cleaning*, & split bebas *leakage* (`nb 01–03`); pelatihan SVM + TF-IDF, *fine-tuning* IndoBERT, evaluasi, *error analysis*, & finalisasi artefak (`nb 04–09`) |
+| **Akmal Nursalim** | `10223102` | *Deployment & Application Developer* | Pengembangan API FastAPI *serverless*, *dashboard* web interaktif, integrasi artefak model & konfigurasi *preprocessing*, serta dokumentasi *deployment* (`api/index.py`, `public/index.html`, `vercel.json`) |
+| **Tri Resnawati** | `10222047` | *Documentation & Report Lead* | Penyusunan laporan akhir tugas besar, integrasi tabel metrik, grafik evaluasi & *screenshot* kode notebook, penyuntingan tata bahasa & konsistensi data, serta pembuatan slide presentasi (`docs/`) |
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:072440,50:118EEA,100:0ea5e9&height=100&section=footer" width="100%" alt="Footer Wave"/>
